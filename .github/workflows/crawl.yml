@@ -1,0 +1,48 @@
+name: crawl
+
+on:
+  schedule:
+    - cron: "17 22,3,9 * * *"   # JST 7:17 / 12:17 / 18:17
+  workflow_dispatch:
+    inputs:
+      probe:
+        description: "詳細ページURL（パース確認用・空なら通常実行）"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: crawl
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      - name: probe
+        if: ${{ inputs.probe != '' && inputs.probe != null }}
+        run: python run.py --probe "${{ inputs.probe }}"
+
+      - name: crawl
+        if: ${{ inputs.probe == '' || inputs.probe == null }}
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: python run.py
+
+      - name: commit
+        if: ${{ inputs.probe == '' || inputs.probe == null }}
+        run: |
+          git config user.name "kensho-bot"
+          git config user.email "kensho-bot@users.noreply.github.com"
+          git add state docs
+          git diff --cached --quiet || git commit -m "update $(date -u +%FT%TZ)"
+          git push
