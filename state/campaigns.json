@@ -109,8 +109,8 @@
   "winners": null,
   "value_yen": null,
   "avg_value_yen": null,
-  "score": 7.35,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-03",
   "notified": false
  },
@@ -134,8 +134,8 @@
   "winners": 20,
   "value_yen": null,
   "avg_value_yen": 300,
-  "score": 9.04,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-03",
   "notified": false
  },
@@ -157,8 +157,8 @@
   "winners": null,
   "value_yen": 10000,
   "avg_value_yen": 10000,
-  "score": 10.5,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-03",
   "notified": false
  },
@@ -272,7 +272,7 @@
   "winners": 20005,
   "value_yen": 3000,
   "avg_value_yen": 300,
-  "score": 14.5,
+  "score": 15.0,
   "excluded_reason": "",
   "first_seen": "2026-12-03",
   "notified": false
@@ -826,7 +826,7 @@
   "winners": 13,
   "value_yen": 3000,
   "avg_value_yen": 2653,
-  "score": 10.55,
+  "score": 11.05,
   "excluded_reason": "",
   "first_seen": "2026-12-03",
   "notified": false
@@ -895,7 +895,7 @@
   "winners": 777,
   "value_yen": 10000,
   "avg_value_yen": 3000,
-  "score": 14.18,
+  "score": 14.68,
   "excluded_reason": "",
   "first_seen": "2026-12-03",
   "notified": false
@@ -1150,7 +1150,7 @@
   "winners": 5,
   "value_yen": 60000,
   "avg_value_yen": 60000,
-  "score": 13.2,
+  "score": 13.7,
   "excluded_reason": "",
   "first_seen": "2026-12-03",
   "notified": false
@@ -1293,6 +1293,75 @@
   "score": 12.59,
   "excluded_reason": "",
   "first_seen": "2026-12-03",
+  "notified": false
+ },
+ "koubo:393107": {
+  "id": "koubo:393107",
+  "url": "https://koubo.jp/contest/393107",
+  "title": "新菱冷熱さわやかキャンペーン",
+  "organizer": "SHINRYO",
+  "prize": "東京ディズニーリゾートパークチケット",
+  "content": "クイズに答えてご応募いただいた方の中から抽選で ・東京ディズニーリゾートパークチケット or ・新菱冷熱オリジナル東京ディズニーリゾート卓上カレンダー をプレゼント♪",
+  "method_text": "◆応募方法 応募概要をご確認いただき、ページ下部の「同意して応募する」ボタンから、応募専用ページでクイズの答えと必要事項をご入力いただきご応募ください。 応募完了後、ご登録いただいたメールアドレス宛に「応募完了メール」をお送りします。ドメイン指定受信など迷惑メール対策をしている方は、「@shinryo.com」からのメールが受信できるように設定をご確認ください。 ご応募はお一人様1回のみとさせていただきます。 ◆応募締切 2026年12月4日(金)14:00まで",
+  "eligibility": "日本国内在住で、かつ連絡先が日本国内の方",
+  "registration": "不要",
+  "deadline": "2026-12-04",
+  "entry_url": "https://www.shinryo.com/sponsor/cp14/",
+  "methods": [
+   "web"
+  ],
+  "winners": 1,
+  "value_yen": null,
+  "avg_value_yen": 300,
+  "score": 6.6,
+  "excluded_reason": "",
+  "first_seen": "2026-12-04",
+  "notified": false
+ },
+ "koubo:401545": {
+  "id": "koubo:401545",
+  "url": "https://koubo.jp/contest/401545",
+  "title": "絵本ナビ 大感謝祭",
+  "organizer": "(株)絵本ナビ",
+  "prize": "アラジン スチーム式加湿器 ほか",
+  "content": "第1弾では、クリスマスギフトにぴったりのブック&グッズが、第2弾では、新年や新生活をワクワク気分で迎える応援ブック&グッズがズラリ!今欲しい注目のアイテムばかりです。 ※ダブルチャンスもあり! 応募いただいた方から抽選で1名様にAmazon ギフトカード「1万円分」当たる!",
+  "method_text": "【第1弾】クリスマスプレゼント 応募期間:2026年11月5日(木)~12月4日(金) ◆応募方法 応募期間をご確認のうえ、第1弾・第2弾それぞれ専用のフォームからご応募ください。",
+  "eligibility": "※本キャンペーンは、日本国内にお住まいの方を対象としております。",
+  "registration": "不要",
+  "deadline": "2026-12-04",
+  "entry_url": "https://www.ehonnavi.net/pages/kanshasai_2026/",
+  "methods": [
+   "web"
+  ],
+  "winners": 1,
+  "value_yen": 10000,
+  "avg_value_yen": 1500,
+  "score": 8.54,
+  "excluded_reason": "",
+  "first_seen": "2026-12-04",
+  "notified": false
+ },
+ "koubo:410619": {
+  "id": "koubo:410619",
+  "url": "https://koubo.jp/contest/410619",
+  "title": "フォロワー10万人ありがとうブラックフライデー プレゼントキャンペーン",
+  "organizer": "パナソニック",
+  "prize": "プロダクトデザイナー #深澤直人 氏との コラボレーションシリーズ MODIFY[モディファイ]ペンダントライト SLB15172B",
+  "content": "みなさまのおかげでフォロワーが10万人に! いつも投稿を応援してくださり本当にありがとうございます! 感謝を込めて... ブラックフライデーキャンペーンを開催🎉 ご参加の方の中から 抽選で計2名様に下記の 人気のペンダントライトをプレゼントします🎁",
+  "method_text": "【応募方法】 ✅STEP1 パナソニックのあかりと電気設備(@panasonic.denkisetsubi )をフォロー ✅STEP2 この投稿に「いいね👍」 ✅STEP3 お気に入りの投稿 or 今後このアカウントに期待することをコメントして応募完了! ■コメント例 「Aを希望!まあるいMODIFYの投稿がお気に入りです」 「Bが欲しい。あかりへのこだわりをもっと知りたいです」など 【応募締め切り】 2026年12月4日(金) みなさま、ぜひご応募ください!",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-04",
+  "entry_url": "https://www.instagram.com/panasonic.denkisetsubi/p/Dfg2kc-jFZq/",
+  "methods": [
+   "instagram"
+  ],
+  "winners": 2,
+  "value_yen": null,
+  "avg_value_yen": 300,
+  "score": 7.05,
+  "excluded_reason": "",
+  "first_seen": "2026-12-04",
   "notified": false
  }
 }
