@@ -149,8 +149,20 @@ def parse_detail(html: str, url: str, today: date | None = None) -> Campaign:
     prize_text = " ".join([c.content, c.prize])
     c.winners = parse_winners(prize_text) or parse_winners(c.method_text)
     c.value_yen = estimate_value(" ".join([c.prize, c.content, c.title]))
-    c.avg_value_yen = average_value(prize_text, c.winners, c.value_yen)
+    c.avg_value_yen = (average_value(prize_text, None, None)
+                       or average_value(c.method_text, None, None)
+                       or _fallback_avg(c.winners, c.value_yen))
     return c
+
+
+def _fallback_avg(winners, top):
+    """賞ごとの内訳が読めんとき。当選が多いほど大半は下位賞やろうという保守的な見積もり
+    （上位賞が 3 本ある想定で、残りは 300 円扱い）。"""
+    if not top:
+        return None
+    if not winners or winners <= 3:
+        return top
+    return int((3 * top + (winners - 3) * 300) / winners)
 
 
 def _entry_url(soup, base, pairs, method_text, full_text) -> str:
@@ -176,7 +188,7 @@ def _all_values(text: str) -> list[int]:
     t = norm(text)
     vals = [int(float(n.replace(",", "")) * (10000 if man else 1)) for n, man in _YEN.findall(t)]
     for rx, v in _VALUE_HINTS:
-        if re.search(rx, t, re.I):
+        if re.search(rx, t, re.I) and (not vals or v >= 20000):
             vals.append(v)
             break
     return vals
@@ -187,13 +199,16 @@ def average_value(text: str, total_winners, top_value):
     「1等◯◯ 1名、2等△△ 100名」なら △△ の額に引っ張られるのが正しい。"""
     t = norm(text)
     t = re.sub(r"([0-9,]+|[一二三四五六七八九十百千]+)\s*組\s*(?:[0-9]+|[一二三四五六七八九十]+)\s*名", r"\1組", t)
-    pool, n_total, prev = 0, 0, 0
-    for m in _WIN.finditer(t):
+    ms = [m for m in _WIN.finditer(t) if (n := _to_int(m.group(1))) and n < 1_000_000]
+    if not ms:
+        return top_value
+    before = [t[(ms[i - 1].end() if i else 0):m.start()] for i, m in enumerate(ms)]
+    after = [t[m.end():(ms[i + 1].start() if i + 1 < len(ms) else len(t))] for i, m in enumerate(ms)]
+    hits = lambda segs: sum(bool(_all_values(x)) for x in segs)
+    segs = after if hits(after) > hits(before) else before
+    pool, n_total = 0, 0
+    for m, seg in zip(ms, segs):
         n = _to_int(m.group(1))
-        if not n or n >= 1_000_000:
-            continue
-        seg = t[prev:m.start()]
-        prev = m.end()
         vals = _all_values(seg)
         if not vals:
             v = 300  # 額が読めん賞（チケット・ノベルティ等）は控えめに
