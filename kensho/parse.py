@@ -149,7 +149,9 @@ def parse_detail(html: str, url: str, today: date | None = None) -> Campaign:
     prize_text = " ".join([c.content, c.prize])
     c.winners = parse_winners(prize_text) or parse_winners(c.method_text)
     c.value_yen = estimate_value(" ".join([c.prize, c.content, c.title]))
-    c.avg_value_yen = (average_value(prize_text, None, None)
+    # 募集内容に人数の内訳があればそっちだけ使う（賞の欄と足すと二重計上になる）
+    ev_text = c.content if parse_winners(c.content) else prize_text
+    c.avg_value_yen = (average_value(ev_text, None, None)
                        or average_value(c.method_text, None, None)
                        or _fallback_avg(c.winners, c.value_yen))
     return c
@@ -204,23 +206,30 @@ def average_value(text: str, total_winners, top_value):
         return top_value
     before = [t[(ms[i - 1].end() if i else 0):m.start()] for i, m in enumerate(ms)]
     after = [t[m.end():(ms[i + 1].start() if i + 1 < len(ms) else len(t))] for i, m in enumerate(ms)]
-    hits = lambda segs: sum(bool(_all_values(x)) for x in segs)
-    segs = after if hits(after) > hits(before) else before
-    pool, n_total = 0, 0
-    for m, seg in zip(ms, segs):
-        n = _to_int(m.group(1))
-        vals = _all_values(seg)
-        if not vals:
-            v = 300  # 額が読めん賞（チケット・ノベルティ等）は控えめに
-        elif "合計" in seg[-30:]:
-            v = min(vals)  # 「1等◯◯、2等△△を合計1,000名」→ 大半は下位賞
-        else:
-            v = max(vals)
-        pool += n * v
-        n_total += n
-    if n_total:
-        return int(pool / n_total)
-    return top_value
+    def calc(segs):
+        pool, n_total = 0, 0
+        for m, seg in zip(ms, segs):
+            n = _to_int(m.group(1))
+            vals = _all_values(seg)
+            if not vals:
+                v = 300  # 額が読めん賞（チケット・ノベルティ等）は控えめに
+            elif "総額" in seg:
+                v = max(vals) // n  # 「総額50万円分を136名に」→ 1人あたり
+            elif "合計" in seg[-30:]:
+                v = min(vals)  # 「1等◯◯、2等△△を合計1,000名」→ 大半は下位賞
+            else:
+                v = max(vals)
+            pool += n * v
+            n_total += n
+        return sum(bool(_all_values(x)) for x in segs), int(pool / n_total)
+
+    hb, vb = calc(before)
+    ha, va = calc(after)
+    # 額が多く読めた区切り方を採用。同点なら保守的に安い方
+    if ha != hb:
+        return va if ha > hb else vb
+    return min(va, vb)
+
 
 
 # ---------- 個別の抽出ロジック ----------
