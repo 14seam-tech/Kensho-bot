@@ -43,7 +43,8 @@ class Campaign:
     entry_url: str = ""               # 実際に応募する先（X のポスト等）
     methods: list[str] = field(default_factory=list)
     winners: int | None = None
-    value_yen: int | None = None
+    value_yen: int | None = None      # 一番いい賞の推定額（表示用）
+    avg_value_yen: int | None = None  # 1当選あたりの平均額（スコア用）
     score: float = 0.0
     excluded_reason: str = ""
 
@@ -141,21 +142,70 @@ def parse_detail(html: str, url: str, today: date | None = None) -> Campaign:
     dl = parse_deadline(_pick(pairs, "deadline") or _pick(pairs, "period") or c.method_text, today)
     c.deadline = dl.isoformat() if dl else None
 
-    src = _pick(pairs, "source_url") or c.method_text
-    m = re.search(r"https?://[^\s　「」()（）]+", src)
-    if m:
-        c.entry_url = m.group(0).split("#")[0]
-    else:
-        # ラベルに URL が無い場合、外部リンクから X/Instagram を優先して拾う
-        ext = [l for l in _find_links(soup, url) if "koubo.jp" not in l]
-        sns = [l for l in ext if re.search(r"(x|twitter|instagram)\.com/.+/(status|p)/", l)]
-        c.entry_url = (sns or [""])[0].split("#")[0]
+    c.entry_url = _entry_url(soup, url, pairs, c.method_text, full_text)
 
     blob = " ".join([c.method_text, c.content, c.prize, c.entry_url, full_text[:3000]])
     c.methods = classify_methods(c.method_text + " " + c.entry_url, blob)
-    c.winners = parse_winners(" ".join([c.content, c.prize, c.method_text]))
+    prize_text = " ".join([c.content, c.prize])
+    c.winners = parse_winners(prize_text) or parse_winners(c.method_text)
     c.value_yen = estimate_value(" ".join([c.prize, c.content, c.title]))
+    c.avg_value_yen = average_value(prize_text, c.winners, c.value_yen)
     return c
+
+
+def _entry_url(soup, base, pairs, method_text, full_text) -> str:
+    for a in soup.find_all("a", href=True):
+        if norm(a.get_text(" ")) in ("主催者サイト", "公式サイト", "応募はこちら"):
+            u = urljoin(base, a["href"])
+            if "koubo.jp" not in u:
+                return u.split("#")[0]
+    for txt in (_pick(pairs, "source_url"), full_text, method_text):
+        m = re.search(r"(?:出典|主催者サイト)\s*[:：]?\s*(https?://[^\s　「」()（）<>]+)", txt or "")
+        if m:
+            return m.group(1).split("#")[0]
+    m = re.search(r"https?://[^\s　「」()（）<>]+", method_text or "")
+    if m:
+        return m.group(0).split("#")[0]
+    ext = [urljoin(base, a["href"]) for a in soup.find_all("a", href=True)]
+    sns = [l for l in ext if re.search(r"(x|twitter|instagram)\.com/[^/]+/(status|p)/", l)
+           and "kouboguide" not in l]
+    return (sns or [""])[0].split("#")[0]
+
+
+def _all_values(text: str) -> list[int]:
+    t = norm(text)
+    vals = [int(float(n.replace(",", "")) * (10000 if man else 1)) for n, man in _YEN.findall(t)]
+    for rx, v in _VALUE_HINTS:
+        if re.search(rx, t, re.I):
+            vals.append(v)
+            break
+    return vals
+
+
+def average_value(text: str, total_winners, top_value):
+    """賞ごとに「人数×額」を足して総人数で割る＝1当選あたりの平均額。
+    「1等◯◯ 1名、2等△△ 100名」なら △△ の額に引っ張られるのが正しい。"""
+    t = norm(text)
+    t = re.sub(r"([0-9,]+|[一二三四五六七八九十百千]+)\s*組\s*(?:[0-9]+|[一二三四五六七八九十]+)\s*名", r"\1組", t)
+    pool, n_total, prev = 0, 0, 0
+    for m in _WIN.finditer(t):
+        n = _to_int(m.group(1))
+        if not n or n >= 1_000_000:
+            continue
+        seg = t[prev:m.start()]
+        prev = m.end()
+        vals = _all_values(seg)
+        if not vals:
+            v = 300  # 額が読めん賞（チケット・ノベルティ等）は控えめに
+        elif "合計" in seg[-30:]:
+            v = min(vals)  # 「1等◯◯、2等△△を合計1,000名」→ 大半は下位賞
+        else:
+            v = max(vals)
+        pool += n * v
+        n_total += n
+    if n_total:
+        return int(pool / n_total)
+    return top_value
 
 
 # ---------- 個別の抽出ロジック ----------

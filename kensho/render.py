@@ -19,14 +19,15 @@ def render_index(items: list[dict]) -> str:
         title = html.escape((c.get("prize") or c.get("title") or "")[:80])
         org = html.escape(c.get("organizer") or "")
         w = f'{c["winners"]:,}名' if c.get("winners") else "人数?"
-        v = f'¥{c["value_yen"]:,}' if c.get("value_yen") else "額?"
+        v = (f'平均¥{c["avg_value_yen"]:,}' if c.get("avg_value_yen") else (f'¥{c["value_yen"]:,}' if c.get("value_yen") else "額?"))
         dl = html.escape(c.get("deadline") or "?")
+        es = {"success": " ✅応募済", "filled": " 📝入力済"}.get(c.get("entry_status", ""), "")
         rows.append(f"""
 <li data-m="{' '.join(c['methods'])}">
   <div class="sc">{c['score']:.1f}</div>
   <div class="bd">
     <a class="ttl" href="{link}" target="_blank" rel="noopener">{title}</a>
-    <div class="meta">{m} {w}・{v}・〆{dl}</div>
+    <div class="meta">{m} {w}・{v}・〆{dl}{es}</div>
     <div class="org">{org} · <a href="{html.escape(c['url'])}" target="_blank" rel="noopener">詳細</a></div>
   </div>
 </li>""")

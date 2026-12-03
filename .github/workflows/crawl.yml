@@ -19,7 +19,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -37,6 +37,16 @@ jobs:
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
         run: python run.py
+
+      - name: autoentry
+        if: ${{ inputs.probe == '' || inputs.probe == null }}
+        env:
+          KENSHO_PROFILE: ${{ secrets.KENSHO_PROFILE }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: |
+          if [ -z "$KENSHO_PROFILE" ]; then echo "KENSHO_PROFILE 未設定なので自動応募はスキップ"; exit 0; fi
+          python -m playwright install --with-deps chromium > /dev/null
+          python run.py --autoentry
 
       - name: commit
         if: ${{ inputs.probe == '' || inputs.probe == null }}

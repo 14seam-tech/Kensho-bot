@@ -1,0 +1,25 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><title>応募フォーム</title></head><body>
+<h1>年末プレゼントキャンペーン 応募フォーム</h1>
+<form id="f" onsubmit="event.preventDefault(); if(!this.checkValidity()){return;} sessionStorage.setItem('d', JSON.stringify(Object.fromEntries(new FormData(this)))); location.href='confirm.html';">
+<table>
+<tr><th>お名前 <span>必須</span></th><td>姓 <input name="last_name" required> 名 <input name="first_name" required></td></tr>
+<tr><th>フリガナ <span>必須</span></th><td>セイ <input name="last_kana" required> メイ <input name="first_kana" required></td></tr>
+<tr><th>郵便番号</th><td><input name="zip1" maxlength="3" required>-<input name="zip2" maxlength="4" required></td></tr>
+<tr><th>都道府県</th><td><select name="pref" required><option value="">選択してください</option><option value="27">大阪府</option><option value="13">東京都</option></select></td></tr>
+<tr><th>市区町村</th><td><input name="city" required></td></tr>
+<tr><th>番地</th><td><input name="addr" required></td></tr>
+<tr><th>建物名</th><td><input name="building"></td></tr>
+<tr><th>電話番号</th><td><input name="tel" type="tel" required></td></tr>
+<tr><th>メールアドレス</th><td><input name="email" type="email" required></td></tr>
+<tr><th>メールアドレス（確認）</th><td><input name="email_confirm" type="email" required></td></tr>
+<tr><th>生年月日</th><td>
+<select name="by" required><option value="">--</option><option>1990</option><option>1991</option><option>1992</option><option>1993</option><option>1994</option><option>1995</option><option>1996</option><option>1997</option><option>1998</option><option>1999</option><option>2000</option><option>2001</option><option>2002</option></select>年
+<select name="bm" required><option value="">--</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option></select>月
+<select name="bd" required><option value="">--</option><script>for(let i=1;i<=31;i++)document.write('<option>'+i+'</option>')</script></select>日</td></tr>
+<tr><th>性別</th><td><label><input type="radio" name="sex" value="m" required>男性</label><label><input type="radio" name="sex" value="f">女性</label></td></tr>
+<tr><th>この商品を知っていますか？ 必須</th><td><label><input type="radio" name="q1" value="yes" required>はい</label><label><input type="radio" name="q1" value="no">いいえ</label></td></tr>
+<tr><th>メルマガ</th><td><label><input type="checkbox" name="news">受け取る</label></td></tr>
+<tr><th>規約</th><td><label><input type="checkbox" name="agree" required>応募規約に同意する</label></td></tr>
+</table>
+<button type="submit">入力内容を確認する</button>
+</form></body></html>

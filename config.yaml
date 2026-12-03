@@ -17,7 +17,7 @@ http:
 # スコアリング（数字が大きいほど優先）
 scoring:
   weight_winners: 2.0      # log10(当選人数+1) にかける
-  weight_value: 2.5        # log10(賞品の推定額+1) にかける
+  weight_value: 2.5        # log10(1当選あたりの平均額+1) にかける
   deadline_soon_days: 3    # 締切がこの日数以内なら加点
   deadline_soon_bonus: 0.5
   # 応募方法ごとの手間ペナルティ（大きいほど不利）
@@ -51,3 +51,11 @@ scoring:
 notify:
   top_n: 15                # 1回の通知で流す最大件数
   # Discord の Webhook URL は GitHub Secrets の DISCORD_WEBHOOK_URL に入れる
+
+# Webフォーム自動応募
+autoentry:
+  enabled: true
+  submit: false            # 最初は false（入力だけしてスクショを Discord に送る）。中身OKなら true に
+  max_per_run: 5           # 1回の実行で応募する上限
+  min_score: 8.0           # このスコア以上だけ自動応募
+  answer_unknown_choices: true   # アンケートの選択式は先頭の選択肢を選ぶ（自由記述は答えずスキップ）

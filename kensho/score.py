@@ -25,7 +25,7 @@ def score(c: Campaign, cfg: dict, today: date | None = None) -> Campaign:
         return c
 
     winners = c.winners or 1
-    value = c.value_yen or 500
+    value = c.avg_value_yen or c.value_yen or 500
 
     sc = s["weight_winners"] * math.log10(winners + 1)
     sc += s["weight_value"] * math.log10(value + 1)

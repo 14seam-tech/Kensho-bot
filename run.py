@@ -3,6 +3,7 @@
   python run.py                 # 収集 → スコアリング → 保存 → 通知
   python run.py --no-notify     # 通知なし
   python run.py --probe URL     # 詳細ページ1件のパース結果を表示（レイアウト変更時の確認用）
+  python run.py --autoentry     # Webフォーム懸賞に自動応募（KENSHO_PROFILE が必要）
 """
 from __future__ import annotations
 
@@ -14,7 +15,7 @@ from pathlib import Path
 import yaml
 
 from kensho.fetch import PoliteFetcher
-from kensho.notify import send_discord
+from kensho.notify import send_discord, send_discord_file
 from kensho.parse import extract_detail_links, parse_detail, Campaign, _label_map
 from kensho.render import render_index
 from kensho.score import score
@@ -80,6 +81,7 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--no-notify", action="store_true")
     ap.add_argument("--probe")
+    ap.add_argument("--autoentry", action="store_true")
     args = ap.parse_args()
 
     cfg = yaml.safe_load((ROOT / "config.yaml").read_text(encoding="utf-8"))
@@ -109,6 +111,10 @@ def main() -> None:
         print(json.dumps(c.to_dict(), ensure_ascii=False, indent=1))
         return
 
+    if args.autoentry:
+        autoentry(cfg, today)
+        return
+
     state = load_state()
     new_ids = crawl(cfg, state, today)
     rescore_all(cfg, state, today)
@@ -132,6 +138,42 @@ def main() -> None:
             state[d["id"]]["notified"] = True
         save_state(state)
         print(f"Discord 通知 {len(fresh)}件")
+
+
+SNS_RX = r"(x|twitter|instagram|facebook|tiktok|line)\.(com|me)|lin\.ee|apps\.apple|play\.google"
+STATUS_JA = {"success": "✅ 応募完了", "filled": "📝 入力のみ（送信OFF）", "skip_captcha": "⛔ CAPTCHAあり",
+             "skip_login": "⛔ ログイン必要", "skip_file": "⛔ ファイル添付", "skip_freetext": "⛔ 自由記述あり",
+             "no_form": "❓ フォーム見つからず", "error": "⚠️ エラー", "unknown": "❓ 完了未確認"}
+
+
+def autoentry(cfg: dict, today: date) -> None:
+    import re
+    from kensho.autoentry import load_profile, run_batch
+    ac = cfg["autoentry"]
+    if not ac.get("enabled"):
+        print("autoentry 無効")
+        return
+    state = load_state()
+    cands = [d for d in state.values()
+             if not d.get("excluded_reason") and "web" in d["methods"]
+             and d.get("entry_url") and not re.search(SNS_RX, d["entry_url"])
+             and "必要" not in (d.get("registration") or "")
+             and d["score"] >= ac["min_score"]
+             # 送信OFF時の「入力のみ」は送信ONにしたら再挑戦させる
+             and (not d.get("entry_status") or (ac["submit"] and d["entry_status"] == "filled"))]
+    cands.sort(key=lambda d: d["score"], reverse=True)
+    cands = cands[: ac["max_per_run"]]
+    print(f"[autoentry] 候補 {len(cands)}件（送信 {'ON' if ac['submit'] else 'OFF'}）")
+    if not cands:
+        return
+    prof = load_profile()
+    results = run_batch(cands, prof, ac, ROOT / "out" / "screens")
+    for it, r in results:
+        st = state[it["id"]]
+        st.update(entry_status=r.status, entry_note=r.note, entry_at=today.isoformat())
+        title = (it.get("prize") or it.get("title") or "")[:40]
+        send_discord_file(f"{STATUS_JA.get(r.status, r.status)}｜{title}\n{r.note}\n<{it['entry_url']}>", r.screenshot)
+    save_state(state)
 
 
 if __name__ == "__main__":
