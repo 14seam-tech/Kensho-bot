@@ -95,6 +95,15 @@ def main() -> None:
         print("== ラベル ==")
         for k, v in _label_map(BeautifulSoup(page, "html.parser")).items():
             print(f"  {k}: {v[:80]}")
+        soup = BeautifulSoup(page, "html.parser")
+        print("== 外部リンク ==")
+        for a in soup.find_all("a", href=True):
+            if a["href"].startswith("http") and "koubo.jp" not in a["href"]:
+                print(f"  [{' '.join(a.get_text(' ').split())[:30]}] {a['href'][:120]}")
+        import re as _re
+        print("== 出典まわり ==")
+        for m in _re.finditer(r"(出典|主催者サイト|公式サイト).{0,120}", " ".join(soup.get_text(" ").split())):
+            print("  " + m.group(0))
         c = score(parse_detail(page, args.probe, today), cfg, today)
         print("== パース結果 ==")
         print(json.dumps(c.to_dict(), ensure_ascii=False, indent=1))
