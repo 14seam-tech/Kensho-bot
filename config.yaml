@@ -4,7 +4,6 @@
 sources:
   - name: koubo
     list_urls:
-      - https://koubo.jp/category/present
       - https://koubo.jp/category/present/luxury
       - https://koubo.jp/category/present/gift-certificate
     detail_url_regex: '^https://koubo\.jp/contest/\d+$'
