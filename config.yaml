@@ -1,0 +1,54 @@
+# 懸賞BOT 設定
+# ---------------------------------------------
+# 収集元。robots.txt で禁止されてるパス（koubo.jp の /contest/list?*）は使わへん。
+sources:
+  - name: koubo
+    list_urls:
+      - https://koubo.jp/category/present
+      - https://koubo.jp/category/present/luxury
+      - https://koubo.jp/category/present/gift-certificate
+    detail_url_regex: '^https://koubo\.jp/contest/\d+$'
+    max_details_per_run: 60      # 1回の実行で詳細ページを開く上限
+    request_interval_sec: 3      # サーバーに優しく
+
+http:
+  user_agent: "kensho-bot/0.1 (personal use; contact: set-your-email@example.com)"
+  timeout_sec: 20
+
+# スコアリング（数字が大きいほど優先）
+scoring:
+  weight_winners: 2.0      # log10(当選人数+1) にかける
+  weight_value: 2.5        # log10(賞品の推定額+1) にかける
+  deadline_soon_days: 3    # 締切がこの日数以内なら加点
+  deadline_soon_bonus: 0.5
+  # 応募方法ごとの手間ペナルティ（大きいほど不利）
+  effort_penalty:
+    web: 0.5
+    x: 0.3
+    instagram: 0.6
+    line: 0.4
+    postcard: 2.0
+    unknown: 1.0
+  member_registration_penalty: 0.7   # 会員登録が必要
+  quiz_penalty: 0.2                  # クイズ・アンケート
+  # 以下を含む懸賞は除外（購入必須・作品制作が必要など）
+  exclude_keywords:
+    - レシート
+    - 購入者
+    - ご購入
+    - 応募券
+    - バーコード
+    - 作品
+    - 川柳
+    - 写真を投稿
+    - イラスト
+    - エッセイ
+    - 論文
+    - 小説
+  # 応募方法で除外（例: postcard を外したいならここに追加）
+  exclude_methods: []
+  min_score: 3.0           # これ未満は通知しない
+
+notify:
+  top_n: 15                # 1回の通知で流す最大件数
+  # Discord の Webhook URL は GitHub Secrets の DISCORD_WEBHOOK_URL に入れる
