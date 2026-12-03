@@ -117,12 +117,13 @@ def parse_detail(html: str, url: str, today: date | None = None) -> Campaign:
     pairs = _label_map(soup)
     full_text = norm(soup.get_text(" "))
 
+    # h1 がサイト名のことがあるので、<title> の「|」より前を優先
     title = ""
-    h1 = soup.find("h1")
-    if h1:
-        title = norm(h1.get_text(" "))
-    elif soup.title:
-        title = norm(soup.title.get_text())
+    if soup.title:
+        title = norm(re.split(r"\s*[|｜]\s*", soup.title.get_text())[0])
+    if not title or "Koubo" in title or "公募/コンテスト" in title:
+        h1 = soup.find("h1")
+        title = norm(h1.get_text(" ")) if h1 else ""
 
     cid = re.sub(r"\D", "", url.rsplit("/", 1)[-1]) or url
     c = Campaign(
@@ -148,7 +149,7 @@ def parse_detail(html: str, url: str, today: date | None = None) -> Campaign:
         # ラベルに URL が無い場合、外部リンクから X/Instagram を優先して拾う
         ext = [l for l in _find_links(soup, url) if "koubo.jp" not in l]
         sns = [l for l in ext if re.search(r"(x|twitter|instagram)\.com/.+/(status|p)/", l)]
-        c.entry_url = (sns or [""])[0]
+        c.entry_url = (sns or [""])[0].split("#")[0]
 
     blob = " ".join([c.method_text, c.content, c.prize, c.entry_url, full_text[:3000]])
     c.methods = classify_methods(c.method_text + " " + c.entry_url, blob)
