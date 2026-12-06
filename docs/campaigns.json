@@ -69,29 +69,6 @@
   "notified": false
  },
  {
-  "id": "koubo:412589",
-  "url": "https://koubo.jp/contest/412589",
-  "title": "PITAKAブラックフライデーキャンペーン",
-  "organizer": "PITAKA-Japan",
-  "prize": "iPhone Duo256GB",
-  "content": "特別に抽選で14名様にプレゼント🎁iPhone Duoを手に入れるチャンスをお見逃しなく!",
-  "method_text": "💡応募方法 1 @PITAKA_Japan をフォロー 2 本投稿をいいね & RT 3コメントまたは引用ポストの形式で「今年のブラックフライデーで、あなたが一番気になったPITAKA製品」をシェア 年に一度のビッグセール、皆さんは何を狙ってる?👀 11月27日から12月7日まで、年に一度のビッグセールを思いっきり楽しみましょう!",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-06",
-  "entry_url": "https://x.com/PITAKA_Japan/status/2126158905550180754",
-  "methods": [
-   "x"
-  ],
-  "winners": 14,
-  "value_yen": 60000,
-  "avg_value_yen": 60000,
-  "score": 14.5,
-  "excluded_reason": "",
-  "first_seen": "2026-12-06",
-  "notified": false
- },
- {
   "id": "koubo:415081",
   "url": "https://koubo.jp/contest/415081",
   "title": "年末プレゼントリレー第6弾",
@@ -179,52 +156,6 @@
   "value_yen": 500000,
   "avg_value_yen": 12745,
   "score": 13.41,
-  "excluded_reason": "",
-  "first_seen": "2026-12-03",
-  "notified": false
- },
- {
-  "id": "koubo:389005",
-  "url": "https://koubo.jp/contest/389005",
-  "title": "<ウエルシアグループ ブラックフライデーキャンペーン>",
-  "organizer": "ウエルシアグループ公式",
-  "prize": "Nintendo Switch 2",
-  "content": "/ 抽選で2名様に 「Nintendo Switch 2」が当たる🎁 \\",
-  "method_text": "▼応募方法 1@welcia_jpをフォロー 2この投稿をリポスト 🔥🖤当選確率UP🖤🔥 ハッシュタグ 【早いぞウエルシアのブラックフライデー】を リプライor引用ポストで当選確率2倍✨",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-06",
-  "entry_url": "https://x.com/welcia_jp/status/2107003856492339493",
-  "methods": [
-   "x"
-  ],
-  "winners": 2,
-  "value_yen": 60000,
-  "avg_value_yen": 60000,
-  "score": 13.1,
-  "excluded_reason": "",
-  "first_seen": "2026-12-06",
-  "notified": false
- },
- {
-  "id": "koubo:400463",
-  "url": "https://koubo.jp/contest/400463",
-  "title": "宿泊チケット プレゼントキャンペーン 第2弾",
-  "organizer": "豊後高田市長崎鼻ヴィラリゾート",
-  "prize": "長崎鼻ヴィラリゾート 1泊ペア宿泊チケット",
-  "content": "長崎鼻ヴィラリゾート ペア宿泊チケットを2組様にプレゼント 大分県豊後高田市・長崎鼻。 目の前に広がる海と豊かな自然に包まれながら、 日常を離れて、ゆったりと過ごす特別な時間。 長崎鼻ヴィラリゾートでは、 宿泊チケットプレゼントキャンペーン 第2弾を開催いたします。 今回は抽選で2組様に、 ペアでご利用いただける 1泊宿泊チケットをプレゼント。 冬から春へ。 季節とともに表情を変える長崎鼻で、 大切な人と、心ほどける時間をお過ごしください。",
-  "method_text": "【応募方法】 1 長崎鼻ヴィラリゾート公式Instagram@nagasakibana_villa_resort をフォロー 2 この投稿に「いいね!」 3 コメント欄に「長崎鼻ヴィラリゾートで、誰とどんな時間を過ごしたいか」をご投稿ください。 〈コメント例〉 「夫婦で海を眺めながらゆっくり過ごしたい」 「大切な人と非日常の時間を楽しみたい」 「友人と自然の中でリフレッシュしたい」 【応募期間】 2026年10月3日(土)~12月6日(日)23:59まで",
-  "eligibility": "ご応募は、日本国内にお住まいの成人の方に限ります。",
-  "registration": "不要",
-  "deadline": "2026-12-06",
-  "entry_url": "https://www.instagram.com/nagasakibana_villa_resort/p/DeAnYI8iWa3/",
-  "methods": [
-   "instagram"
-  ],
-  "winners": 4,
-  "value_yen": 50000,
-  "avg_value_yen": 50000,
-  "score": 13.05,
   "excluded_reason": "",
   "first_seen": "2026-12-03",
   "notified": false
@@ -319,6 +250,29 @@
   "score": 12.59,
   "excluded_reason": "",
   "first_seen": "2026-12-03",
+  "notified": false
+ },
+ {
+  "id": "koubo:388403",
+  "url": "https://koubo.jp/contest/388403",
+  "title": "ブラックフライデーキャンペーン",
+  "organizer": "ウエルシア薬局株式会社",
+  "prize": "Nintendo Switch2",
+  "content": "ウエルシアグループ対象店舗で対象商品3点以上かつ5,000円(税込)以上購入で Nintendo Switch2 が当たる!他キャンペーンも同時開催中!",
+  "method_text": "商品購入 ウエルシア薬局株式会社",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-07",
+  "entry_url": "https://m.e-welcia.com/drug/202610_blackfriday_cp?utm_source=out&utm_medium=sweepstakes&utm_campaign=202610_blackfriday_cp_039",
+  "methods": [
+   "web"
+  ],
+  "winners": null,
+  "value_yen": 60000,
+  "avg_value_yen": 60000,
+  "score": 12.55,
+  "excluded_reason": "",
+  "first_seen": "2026-12-07",
   "notified": false
  },
  {
@@ -485,29 +439,6 @@
   "notified": false
  },
  {
-  "id": "koubo:380892",
-  "url": "https://koubo.jp/contest/380892",
-  "title": "CREA プレゼント",
-  "organizer": "文藝春秋",
-  "prize": "BLUETTI「AORA 10」ミントグリーン 22,500円(希望小売価格)",
-  "content": "BLUETTIのポータブル電源「AORA 10」をCREA2026秋号の読者の中から1名様にプレゼントします。 5年以上にわたりポータブル電源とクリーンエネルギー分野で信頼と実績を築いてきたパイオニア・BLUETTIのポータブル電源 「AORA 10」。 BLUETTI史上最小・最軽量のモデルでありながら、日常からアウトドア、防災まで幅広く活躍できる“ミニサイズ×高出力×安心性能”を兼ね備えた新しいエントリーモデルです。 従来の同容量のモバイルバッテリーや小型ポータブル電源では、「機内持ち込みができない」「AC出力がなく使えるシーンが限られる」「ライトやディスプレイがなく屋外で不便」という悩みも。 そんな声に応えてくれる「AORA 10」は、わずか1.8kgの軽量設計ながら200W出力(ピーク300W/最大400W)を実現。LEDライトと視認性の高いディスプレイ画面を搭載し、スマートフォンやノートPC、小型家電まで安心して使用できます。「モバイルバッテリーでは足りない」というユーザの声に応える一台です。",
-  "method_text": "応募フォームにお進みいただき、必要事項をご記入の上、ご応募ください。 ※応募に際し、CREA秋号「1冊まるごと人生相談」に記載されているパスワードの入力が必要です。",
-  "eligibility": "応募に際し、CREA秋号「1冊まるごと人生相談」に記載されているパスワードの入力が必要です。",
-  "registration": "必要",
-  "deadline": "2026-12-06",
-  "entry_url": "https://crea.bunshun.jp/articles/-/59693",
-  "methods": [
-   "web"
-  ],
-  "winners": 1,
-  "value_yen": 60000,
-  "avg_value_yen": 60000,
-  "score": 11.85,
-  "excluded_reason": "",
-  "first_seen": "2026-12-06",
-  "notified": false
- },
- {
   "id": "koubo:415095",
   "url": "https://koubo.jp/contest/415095",
   "title": "Visa eギフト抽選 フォロー&引用リポストキャンペーン",
@@ -554,6 +485,29 @@
   "notified": false
  },
  {
+  "id": "koubo:411549",
+  "url": "https://koubo.jp/contest/411549",
+  "title": "あなたはどの「おふろタイプ」?【OFRO診断 】プレゼントキャンペーン",
+  "organizer": "ニフティ温泉",
+  "prize": "Amazonギフトカード 30,000円分",
+  "content": "\\プレゼントキャンペーン🎁/ #OFRO診断 の結果をシェアして、 💰最大30,000円分💰の電子ギフトを当てよう♪",
+  "method_text": "1⃣ @niftyonsen をフォロー 2⃣ 結果をシェア ⚠️2026/12/24(木)23:59まで",
+  "eligibility": "<応募条件> Xアカウントをお持ちであること ニフティ温泉X公式アカウント(@niftyonsen)をフォローしていること キャンペーン期間中にOFRO診断を行うこと キャンペーン期間中に診断結果ページの「Xでシェア」ボタンから診断結果を投稿すること 日本国内にお住まいであること",
+  "registration": "不要",
+  "deadline": "2026-12-24",
+  "entry_url": "https://x.com/niftyonsen/status/2125778064273506349",
+  "methods": [
+   "x"
+  ],
+  "winners": null,
+  "value_yen": 30000,
+  "avg_value_yen": 30000,
+  "score": 11.49,
+  "excluded_reason": "",
+  "first_seen": "2026-12-07",
+  "notified": false
+ },
+ {
   "id": "koubo:416371",
   "url": "https://koubo.jp/contest/416371",
   "title": "セイムスの年末“LINE”大抽選会 友だち限定キャンペーン",
@@ -572,29 +526,6 @@
   "value_yen": 60000,
   "avg_value_yen": 200,
   "score": 11.36,
-  "excluded_reason": "",
-  "first_seen": "2026-12-03",
-  "notified": false
- },
- {
-  "id": "koubo:413887",
-  "url": "https://koubo.jp/contest/413887",
-  "title": "HMV公式X アンケートプレゼントキャンペーン",
-  "organizer": "株式会社ローソンエンタテインメント",
-  "prize": "えらべるPay1万円分",
-  "content": "フォロー&リポスト&アンケートにご回答いただいた方の中から抽選で、《3名様にえらべるPay1万円分》をプレゼント🎁",
-  "method_text": "応募期間 2026年12月6日(日) 23:59まで 応募方法 1 @HMV_Japan をフォロー 2 対象ポストをリポスト 3 アンケートへのご回答",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-06",
-  "entry_url": "https://x.com/HMV_Japan/status/2120357863671373973",
-  "methods": [
-   "x"
-  ],
-  "winners": 3,
-  "value_yen": 10000,
-  "avg_value_yen": 10000,
-  "score": 11.2,
   "excluded_reason": "",
   "first_seen": "2026-12-03",
   "notified": false
@@ -715,6 +646,52 @@
   "notified": false
  },
  {
+  "id": "koubo:402767",
+  "url": "https://koubo.jp/contest/402767",
+  "title": "11月11日はハウスの日 創業祭キャンペーン!",
+  "organizer": "ハウス食品グループ",
+  "prize": "ミライハウス創業祭セット (GABAN® スパイスコンプリートセット)",
+  "content": "日頃のご愛顧に感謝を込めて、昔から愛されている商品やミライハウスならではの商品をプレゼントします。",
+  "method_text": "会員登録後ご応募ください。",
+  "eligibility": "・会員登録が必要です。 ・お一人様1回限りとさせていただきます。 ・ご応募後の、内容の修正・取り消しはできません。 ・ハウス食品グループの社員、その家族並びに関係者はご応募できません。仮にご応募をいただいた場合もご応募は無効とさせていただきます。 ・ご応募に際し、必要な通信機器・ソフトウェア、さらにその他必要となる回線利用の契約と接続及び画像の送信を含む応募に必要な行為は、すべて応募者の費用と責任においてご応募いただき、弊社は一切の対応をいたしかねますのでご了承ください。 ・ご当選者様は個人情報の入力が必要となります。",
+  "registration": "必要",
+  "deadline": "2026-12-07",
+  "entry_url": "https://comeon-house.jp/activity/miraihouse2611/",
+  "methods": [
+   "web"
+  ],
+  "winners": null,
+  "value_yen": 20000,
+  "avg_value_yen": 20000,
+  "score": 10.65,
+  "excluded_reason": "",
+  "first_seen": "2026-12-07",
+  "notified": false
+ },
+ {
+  "id": "koubo:400589",
+  "url": "https://koubo.jp/contest/400589",
+  "title": "\\教えてください/ 冬に食べたい!おすすめのシチュー♪",
+  "organizer": "カモンハウス/ハウス食品グループ",
+  "prize": "ハウス食品製品詰め合わせ 抽選で10名様",
+  "content": "11月を迎えて、「あたたかいシチューが食べたい!」という方は多いのではないでしょうか。 皆さんのオススメのシチューを教えてください。旬の素材🦐の活用や野菜🥦🥔たっぷりの栄養バランス、この材料の組み合わせは我が家のテッパン!などなど...。 投稿いただいた方の中から、抽選で10名様に「ハウス食品製品詰め合わせ」をプレゼントします!「今夜はシチュー🍲にしよう♪」と笑顔になる投稿をお待ちしています。 <コメントの投稿例> ●甘みが増した「白菜」をたっぷり使うクリームシチューがおすすめです。多めに作って、翌日はチャウダーで楽しみます! ●冬と言えば、やはり「牡蠣」ですね。家族みんなが大好きなブロッコリーとの組み合わせでおいしくいただきます。 ●パイシチューです。冷凍のパイシートを使うと意外と簡単です。ビーフシチューで作ると「ごちそう感」倍増です♪ 投稿締切:2026年12月7日(月)13時まで",
+  "method_text": "ハウス食品グループコミュニティサイト「カモンハウス」に会員登録orログインして、「オススメのシチュー」をコメントしてください。",
+  "eligibility": "資格不問",
+  "registration": "必要",
+  "deadline": "2026-12-07",
+  "entry_url": "https://comeon-house.jp/talk/detail/?id=110&cid=news_talk110",
+  "methods": [
+   "web"
+  ],
+  "winners": 20,
+  "value_yen": 3000,
+  "avg_value_yen": 3000,
+  "score": 10.64,
+  "excluded_reason": "",
+  "first_seen": "2026-12-07",
+  "notified": false
+ },
+ {
   "id": "koubo:401116",
   "url": "https://koubo.jp/contest/401116",
   "title": "アメリカンポーク100kg山分け!ごちポサンタキャンペーン",
@@ -832,6 +809,29 @@
   "notified": false
  },
  {
+  "id": "koubo:411867",
+  "url": "https://koubo.jp/contest/411867",
+  "title": "『ON THE CORNER』情報解禁! プレゼントキャンペーン",
+  "organizer": "渋谷スペイン坂編集室",
+  "prize": "オリジナル図書カード(1万円分)",
+  "content": "デジタル全盛の時代に、あえて紙で。 渋谷スペイン坂編集室から、新しいマンガ雑誌が誕生します。 その発表を記念して、特別なプレゼントをご用意しました。 あなたの「偏愛するマンガ」を教えてください。",
+  "method_text": "公式Instagramをフォロー。 キャンペーン投稿に、あなたの「偏愛するマンガ」をコメント。",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-11",
+  "entry_url": "https://www.instagram.com/p/Df06Xm6jJ6z/",
+  "methods": [
+   "instagram"
+  ],
+  "winners": null,
+  "value_yen": 10000,
+  "avg_value_yen": 10000,
+  "score": 10.0,
+  "excluded_reason": "",
+  "first_seen": "2026-12-07",
+  "notified": false
+ },
+ {
   "id": "koubo:416409",
   "url": "https://koubo.jp/contest/416409",
   "title": "FMVまいにち雑学クイズ 2026年 12月度キャンペーン",
@@ -901,6 +901,29 @@
   "notified": false
  },
  {
+  "id": "koubo:411542",
+  "url": "https://koubo.jp/contest/411542",
+  "title": "#スシロー × #可哀想に!コラボプレゼントキャンペーン",
+  "organizer": "株式会社あきんどスシロー",
+  "prize": "デジタルお食事券1万円分",
+  "content": "抽選で20名さまにデジタルお食事券が当たる🎁",
+  "method_text": "1⃣@akindosushirocoをフォロー📲 2⃣この投稿をいいね❤&リポスト🔃",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-27",
+  "entry_url": "https://x.com/akindosushiroco/status/2125371384838725673",
+  "methods": [
+   "x"
+  ],
+  "winners": 20,
+  "value_yen": 10000,
+  "avg_value_yen": 300,
+  "score": 8.54,
+  "excluded_reason": "",
+  "first_seen": "2026-12-07",
+  "notified": false
+ },
+ {
   "id": "koubo:416395",
   "url": "https://koubo.jp/contest/416395",
   "title": "クリスマスプレゼントキャンペーン",
@@ -919,7 +942,7 @@
   "winners": 12,
   "value_yen": null,
   "avg_value_yen": 300,
-  "score": 7.92,
+  "score": 8.42,
   "excluded_reason": "",
   "first_seen": "2026-12-04",
   "notified": false
