@@ -1847,5 +1847,51 @@
   "excluded_reason": "",
   "first_seen": "2026-12-07",
   "notified": false
+ },
+ "koubo:405443": {
+  "id": "koubo:405443",
+  "url": "https://koubo.jp/contest/405443",
+  "title": "「アビスチェア ブラック」プレゼント企画",
+  "organizer": "UJack",
+  "prize": "アビスチェア ブラック",
+  "content": "再入荷!今週は「アビスチェア ブラック」を2名様にプレゼント #その場で当たる🎁",
+  "method_text": "【応募方法】 ✅@UJack_JPをフォロー! ✅この投稿をいいね&リポスト! 締切12/07(月)の23:55まで",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-07",
+  "entry_url": "https://x.com/UJack_JP/status/2120384416560320536",
+  "methods": [
+   "x"
+  ],
+  "winners": 2,
+  "value_yen": 20000,
+  "avg_value_yen": 20000,
+  "score": 11.91,
+  "excluded_reason": "",
+  "first_seen": "2026-12-07",
+  "notified": false
+ },
+ "koubo:408220": {
+  "id": "koubo:408220",
+  "url": "https://koubo.jp/contest/408220",
+  "title": "Amazon全額還元抽選 フォロー&引用リポストキャンペーン",
+  "organizer": "株式会社ファミリーマート",
+  "prize": "Amazonギフトコード1万円分",
+  "content": "抽選で10名様に Amazonギフトコード1万円分をプレゼント✨",
+  "method_text": "1⃣@famima_nowをフォロー​ 2⃣この投稿を引用リポスト",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-07",
+  "entry_url": "https://x.com/famima_now/status/2122645929043857709",
+  "methods": [
+   "x"
+  ],
+  "winners": 10,
+  "value_yen": 10000,
+  "avg_value_yen": 10000,
+  "score": 12.28,
+  "excluded_reason": "",
+  "first_seen": "2026-12-07",
+  "notified": false
  }
 }
