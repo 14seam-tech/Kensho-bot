@@ -115,29 +115,6 @@
   "notified": false
  },
  {
-  "id": "koubo:402601",
-  "url": "https://koubo.jp/contest/402601",
-  "title": "「日本の名湯」40周年記念公式検定 日本のご名答キャンペーン",
-  "organizer": "アース製薬株式会社",
-  "prize": "日本の名湯公認地の21温泉地から選べる! ご当地温泉宿泊券 60,000円分 × 20組40名様​",
-  "content": "「日本の名湯」誕生から40年。 この日本を、この国の温泉を愛するみなさまなら、解けるはず。 日本の名湯公式検定 その名も「日本のご名答」。ここに誕生。 あなたは何問「ご名答」できるだろうか。 ご名答できたあなたに! 憧れの名湯旅館へご招待します。 キャンペーン期間:2026年11月9日(月)〜12月8日(水)",
-  "method_text": "STEP1 キャンペーンサイトから「日本のご名答」クイズに挑戦! ランダムに出題される全10問に答えて、結果画面で称号を獲得。 ↓ STEP2 称号獲得画面の「Xでシェアしてキャンペーンに参加」ボタンから、 称号画像とハッシュタグ(#日本の名湯 #日本のご名答)、公式アカウントへのメンション(@EarthOfficialJP)をつけてXで投稿。 (※詳細はキャンペーンサイトをご確認ください。)",
-  "eligibility": "※本キャンペーンの応募に際しては日本国内在住の場合のみ可能となります。 ※アース製薬株式会社の社員および関係者は応募できません。",
-  "registration": "不要",
-  "deadline": "2026-12-08",
-  "entry_url": "https://www.earth.jp/meito40thcp/",
-  "methods": [
-   "web"
-  ],
-  "winners": 20,
-  "value_yen": 60000,
-  "avg_value_yen": 60000,
-  "score": 14.39,
-  "excluded_reason": "",
-  "first_seen": "2026-12-08",
-  "notified": false
- },
- {
   "id": "koubo:415081",
   "url": "https://koubo.jp/contest/415081",
   "title": "年末プレゼントリレー第6弾",
@@ -854,29 +831,6 @@
   "notified": false
  },
  {
-  "id": "koubo:411553",
-  "url": "https://koubo.jp/contest/411553",
-  "title": "Hisense ブラックフライデーは、ハイセンスホワイト!キャンペーン",
-  "organizer": "ハイセンスジャパン株式会社",
-  "prize": "デジタルギフト10,000円分",
-  "content": "白い #冷蔵庫 で叶えたいことを選んで投稿で えらべるPayがその場で当たる🎁 #Hisense をつけて引用リポストでWチャンスも!",
-  "method_text": "1️⃣@hisense_japanをフォロー 2️⃣👇から選んでポスト 3️⃣画像クリックで抽選参加",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-08",
-  "entry_url": "https://x.com/hisense_japan/status/2125424246122000650",
-  "methods": [
-   "x"
-  ],
-  "winners": null,
-  "value_yen": 20000,
-  "avg_value_yen": 20000,
-  "score": 11.55,
-  "excluded_reason": "",
-  "first_seen": "2026-12-08",
-  "notified": false
- },
- {
   "id": "koubo:416626",
   "url": "https://koubo.jp/contest/416626",
   "title": "CLIPPER クリスマスプレゼントキャンペーン2026",
@@ -897,6 +851,30 @@
   "score": 11.51,
   "excluded_reason": "",
   "first_seen": "2026-12-04",
+  "notified": false
+ },
+ {
+  "id": "koubo:389434",
+  "url": "https://koubo.jp/contest/389434",
+  "title": "2026年「今年の漢字」-みんなで選ぶ、今年の一字。-",
+  "organizer": "公益財団法人 日本漢字能力検定協会",
+  "prize": "1万円",
+  "content": "あなたが考える「2026年の世相を表す漢字一字とその理由」をご応募ください。Webまたは、はがきでご応募いただいた方の中から、抽選で100名様に「今年の漢字」図書カードなどをプレゼントします。",
+  "method_text": "【Web】12月9日(水)18:00までに「今年の漢字」Webサイト( https://www.kanken.or.jp/kotoshinokanji/)にある応募フォームから2026年の世相を表す漢字一字とその理由をご応募ください。 【はがき】11月2日(火)から受け付けを開始いたします。12月4日(金)必着でお送りください。必要事項や宛先は、「今年の漢字」Webサイトをご確認ください。",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-09",
+  "entry_url": "https://www.kanken.or.jp/kotoshinokanji/",
+  "methods": [
+   "postcard",
+   "web"
+  ],
+  "winners": 100,
+  "value_yen": 10000,
+  "avg_value_yen": 1000,
+  "score": 11.51,
+  "excluded_reason": "",
+  "first_seen": "2026-12-09",
   "notified": false
  },
  {
@@ -1061,29 +1039,6 @@
   "notified": false
  },
  {
-  "id": "koubo:416402",
-  "url": "https://koubo.jp/contest/416402",
-  "title": "#原神Ver.7.2 リリース記念 キャンペーン!第5弾",
-  "organizer": "原神(Genshin)公式",
-  "prize": "Amazonギフトカード1万円分",
-  "content": "12月8日(火)23:59まで毎日参加可能! 🎁1万円分ギフトカードがその場で当たるチャンス!",
-  "method_text": "参加方法: 1@Genshin_7をフォロー 2本投稿をリポスト",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-08",
-  "entry_url": "https://x.com/Genshin_7",
-  "methods": [
-   "x"
-  ],
-  "winners": null,
-  "value_yen": 10000,
-  "avg_value_yen": 10000,
-  "score": 10.8,
-  "excluded_reason": "",
-  "first_seen": "2026-12-03",
-  "notified": false
- },
- {
   "id": "koubo:418705",
   "url": "https://koubo.jp/contest/418705",
   "title": "リゾート施設へご招待!プレゼントキャンペーン",
@@ -1127,6 +1082,29 @@
   "score": 10.75,
   "excluded_reason": "",
   "first_seen": "2026-12-08",
+  "notified": false
+ },
+ {
+  "id": "koubo:401985",
+  "url": "https://koubo.jp/contest/401985",
+  "title": "ESSEonline45周年記念プレゼントキャンペーン",
+  "organizer": "生活情報誌『ESSE』(エッセ)",
+  "prize": "パナソニック「かっさ EH-SP86」",
+  "content": "ESSE創刊45周年を記念して、12号連続の豪華プレゼント企画がスタート。今月はパナソニックの美容家電「かっさ EH-SP86」が当たります。どしどしご応募ください!",
+  "method_text": "【応募期限】 2026年12月9日(水)23:59 まで 【応募方法】 会員登録またはログインするとプレゼント応募フォームが表示されます",
+  "eligibility": "応募は日本国在住者(登録住所が日本国内)に限ります。 応募は満20歳以上の方に限ります。 ご応募には会員登録またはログインする必要があります",
+  "registration": "必要",
+  "deadline": "2026-12-09",
+  "entry_url": "https://esse-online.jp/articles/-/38619",
+  "methods": [
+   "web"
+  ],
+  "winners": null,
+  "value_yen": 20000,
+  "avg_value_yen": 20000,
+  "score": 10.65,
+  "excluded_reason": "",
+  "first_seen": "2026-12-09",
   "notified": false
  },
  {
@@ -1821,29 +1799,6 @@
   "value_yen": 300,
   "avg_value_yen": 300,
   "score": 6.8,
-  "excluded_reason": "",
-  "first_seen": "2026-12-08",
-  "notified": false
- },
- {
-  "id": "koubo:409943",
-  "url": "https://koubo.jp/contest/409943",
-  "title": "第9回シャープ家電プレゼントキャンペーン",
-  "organizer": "シャープ株式会社",
-  "prize": "加湿空気清浄機(KI-WX75-H)",
-  "content": "\\COCORO STORE公式Instagramアカウントのフォロー&本投稿へのいいねで/ SHARP「加湿空気清浄機(KI-WX75-H)」が1名様に当たる 抽選プレゼントキャンペーンを開催中です🎁✨ 応募締め切りは2026年12月8日(火)まで! たくさんのご応募をお待ちしております🙇‍♂️ 乾燥が気になるこれからの季節🍂 空気清浄はもちろん、パワフルな加湿で冬のお部屋を快適に✨ お部屋の空気の状態を見える化する「AIモニター」も搭載しています。 皆さんは、冬のお部屋でどんなことが気になりますか?👀 「乾燥が気になる...」 「お部屋の空気をキレイにしたい!」 など、ぜひコメントで教えてください🙌",
-  "method_text": "【応募方法】 (1)@cocorostore_sharp_jp のフォロー (2)本投稿へのいいね 【キャンペーン期間】 2026年11月18日(水)~2026年12月8日(火)23:59",
-  "eligibility": "<応募資格> 本規約に同意いただいた方 ※非公開アカウント等でダイレクトメッセージを送信できない場合は応募を無効といたします。必ずダイレクトメッセージを受け取れるように設定ください。 ※Instagramの利用規約をご遵守のうえ、ご応募ください。ご応募いただいた方の中から、抽選の上、当選者1名を決定いたします。",
-  "registration": "不要",
-  "deadline": "2026-12-08",
-  "entry_url": "https://www.instagram.com/cocorostore_sharp_jp/p/Df3nxNUhqri/",
-  "methods": [
-   "instagram"
-  ],
-  "winners": 1,
-  "value_yen": 20000,
-  "avg_value_yen": 300,
-  "score": 6.7,
   "excluded_reason": "",
   "first_seen": "2026-12-08",
   "notified": false

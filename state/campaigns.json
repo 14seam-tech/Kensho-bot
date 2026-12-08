@@ -434,7 +434,7 @@
   "value_yen": null,
   "avg_value_yen": null,
   "score": -1.0,
-  "excluded_reason": "除外ワード: 作品",
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-03",
   "notified": false
  },
@@ -711,8 +711,8 @@
   "winners": null,
   "value_yen": 10000,
   "avg_value_yen": 10000,
-  "score": 10.8,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-03",
   "notified": false
  },
@@ -1912,8 +1912,8 @@
   "winners": 20,
   "value_yen": 60000,
   "avg_value_yen": 60000,
-  "score": 14.39,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-08",
   "notified": false
  },
@@ -1935,8 +1935,8 @@
   "winners": 1,
   "value_yen": 20000,
   "avg_value_yen": 300,
-  "score": 6.7,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-08",
   "notified": false
  },
@@ -2004,8 +2004,8 @@
   "winners": null,
   "value_yen": 20000,
   "avg_value_yen": 20000,
-  "score": 11.55,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-08",
   "notified": false
  },
@@ -2884,6 +2884,76 @@
   "score": 11.76,
   "excluded_reason": "",
   "first_seen": "2026-12-08",
+  "notified": false
+ },
+ "koubo:389434": {
+  "id": "koubo:389434",
+  "url": "https://koubo.jp/contest/389434",
+  "title": "2026年「今年の漢字」-みんなで選ぶ、今年の一字。-",
+  "organizer": "公益財団法人 日本漢字能力検定協会",
+  "prize": "1万円",
+  "content": "あなたが考える「2026年の世相を表す漢字一字とその理由」をご応募ください。Webまたは、はがきでご応募いただいた方の中から、抽選で100名様に「今年の漢字」図書カードなどをプレゼントします。",
+  "method_text": "【Web】12月9日(水)18:00までに「今年の漢字」Webサイト( https://www.kanken.or.jp/kotoshinokanji/)にある応募フォームから2026年の世相を表す漢字一字とその理由をご応募ください。 【はがき】11月2日(火)から受け付けを開始いたします。12月4日(金)必着でお送りください。必要事項や宛先は、「今年の漢字」Webサイトをご確認ください。",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-09",
+  "entry_url": "https://www.kanken.or.jp/kotoshinokanji/",
+  "methods": [
+   "postcard",
+   "web"
+  ],
+  "winners": 100,
+  "value_yen": 10000,
+  "avg_value_yen": 1000,
+  "score": 11.51,
+  "excluded_reason": "",
+  "first_seen": "2026-12-09",
+  "notified": false
+ },
+ "koubo:401985": {
+  "id": "koubo:401985",
+  "url": "https://koubo.jp/contest/401985",
+  "title": "ESSEonline45周年記念プレゼントキャンペーン",
+  "organizer": "生活情報誌『ESSE』(エッセ)",
+  "prize": "パナソニック「かっさ EH-SP86」",
+  "content": "ESSE創刊45周年を記念して、12号連続の豪華プレゼント企画がスタート。今月はパナソニックの美容家電「かっさ EH-SP86」が当たります。どしどしご応募ください!",
+  "method_text": "【応募期限】 2026年12月9日(水)23:59 まで 【応募方法】 会員登録またはログインするとプレゼント応募フォームが表示されます",
+  "eligibility": "応募は日本国在住者(登録住所が日本国内)に限ります。 応募は満20歳以上の方に限ります。 ご応募には会員登録またはログインする必要があります",
+  "registration": "必要",
+  "deadline": "2026-12-09",
+  "entry_url": "https://esse-online.jp/articles/-/38619",
+  "methods": [
+   "web"
+  ],
+  "winners": null,
+  "value_yen": 20000,
+  "avg_value_yen": 20000,
+  "score": 10.65,
+  "excluded_reason": "",
+  "first_seen": "2026-12-09",
+  "notified": false
+ },
+ "koubo:406007": {
+  "id": "koubo:406007",
+  "url": "https://koubo.jp/contest/406007",
+  "title": "<カナダビーフ肩ロースブロック1kg>プレゼントキャンペーン",
+  "organizer": "カナダビーフ国際機構",
+  "prize": "カナダ産牛肉「カナダビーフ」肩ロースブロック1kg(冷凍)",
+  "content": "カナダビーフ肩ロースブロック1kgを30名さまにプレゼント \\今年最後のプレゼントキャンペーンです!ぜひご応募ください/",
+  "method_text": "応募方法は超簡単! 1 当アカウント @canadabeefjpn をフォロー 2 この投稿に「いいね」 で応募完了♪ さ・ら・に... ✨️必見!当選確率をアップするには✨️ 『春・夏・秋・冬、どの季節のカナダに行きたいか』をコメントすると当選確率アップ! 楽しみたい食べ物や自然、観光名所、アクティビティなども、ぜひ書いてくださいね♪ ※大量の絵文字や改行、長文はご遠慮ください ※コメントはお1人さま1回まで 🔥応募期間:2026年12月9日(水)まで",
+  "eligibility": "🔥応募条件: 1)当アカウントをフォローの上、この投稿に「いいね」をしてくださった方 ※『春・夏・秋・冬、どの季節のカナダに行きたいか』をコメントすると当選確率アップ! 2)アカウントの設定が「公開」になっている方 3)日本国内にお住まいの方 4)当選した場合、賞品(カナダビーフ肩ロースブロック1kg)のお届けから1ヶ月以内に、ご自身のInstagramのフィード(カルーセルまたはリール)に、カナダビーフを使ったお料理の写真や動画を投稿してくださる方(ストーリーズのみへの投稿は除外)",
+  "registration": "不要",
+  "deadline": "2026-12-09",
+  "entry_url": "https://www.instagram.com/p/DfjzXDglJ1g/",
+  "methods": [
+   "instagram"
+  ],
+  "winners": 30,
+  "value_yen": 3000,
+  "avg_value_yen": 300,
+  "score": -1.0,
+  "excluded_reason": "除外ワード: 動画を投稿",
+  "first_seen": "2026-12-09",
   "notified": false
  }
 }
