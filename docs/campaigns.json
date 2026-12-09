@@ -115,6 +115,29 @@
   "notified": false
  },
  {
+  "id": "koubo:420757",
+  "url": "https://koubo.jp/contest/420757",
+  "title": "ZOZOCOSME AWARDS 2026 お気に入りキャンペーン",
+  "organizer": "ZOZO",
+  "prize": "ZOZOポイント最大10,000円分",
+  "content": "エントリーして、2026年ベスコスアイテムを 5件以上お気に入り登録すると、1,000名様に 最大10,000円分のポイントプレゼント!",
+  "method_text": "キャンペーン期間 2026年12月7日(月) 12:00~2026年12月13日(日) 23:59です。 参加方法 (1)ログインのうえ、キャンペーンページよりエントリー (2)エントリー後、期間中にZOZOCOSME AWARDS 2026の受賞商品の中からマイベストコスメを5点以上お気に入り登録",
+  "eligibility": "【キャンペーン条件】 以下の(1)・(2)は、いずれもキャンペーン期間内におこなう必要があります。 (1)ログインのうえ、キャンペーンページよりエントリーしている (2)エントリー後、期間中にZOZOCOSME AWARDS 2026の受賞商品の中からマイベストコスメを5点以上お気に入り登録している ※同一商品ページ内でのサイズ・カラー違いによる複数点のお気に入り登録は、登録数1点とカウントいたします。",
+  "registration": "必要",
+  "deadline": "2026-12-13",
+  "entry_url": "https://zozo.jp/event/cosme-bestseller/",
+  "methods": [
+   "web"
+  ],
+  "winners": 1000,
+  "value_yen": 10000,
+  "avg_value_yen": 10000,
+  "score": 14.8,
+  "excluded_reason": "",
+  "first_seen": "2026-12-09",
+  "notified": false
+ },
+ {
   "id": "koubo:415081",
   "url": "https://koubo.jp/contest/415081",
   "title": "年末プレゼントリレー第6弾",
@@ -227,6 +250,29 @@
   "score": 13.71,
   "excluded_reason": "",
   "first_seen": "2026-12-08",
+  "notified": false
+ },
+ {
+  "id": "koubo:420355",
+  "url": "https://koubo.jp/contest/420355",
+  "title": "「ガールズクリエイション」コラボ記念リポストキャンペーン",
+  "organizer": "ミストトレインガールズ公式",
+  "prize": "Amazonギフトカード番号最大1万円分",
+  "content": "抽選で100名様に最大10,000円分のAmazonギフトカード番号が当たるチャンス!🎯",
+  "method_text": "【応募方法】 1 @mist_staff をフォロー 2 この投稿をリポストする 3 https://present.social-camp.com/mist_staff/336353717953 でX連携して結果をチェック! ▼応募期間 12月13日(日)23:59まで",
+  "eligibility": "本キャンペーンへのご応募には、Xへの登録(無料)が必要です。X連携して、「 @mist_staff 」をフォローしたのち、指定の投稿をリポストすることで応募可能になります。複数のXアカウントで応募された場合、当選資格を無効とさせていただきます。景品の発送先は日本国内に限らせていただきますので、日本国内で賞品を受け取れる方のみご応募ください。未成年の方は、親権者の方が応募規約に同意いただいた上でキャンペーンの応募をお願いいたします。",
+  "registration": "不要",
+  "deadline": "2026-12-13",
+  "entry_url": "https://x.com/mist_staff/status/2129863719689797704",
+  "methods": [
+   "x"
+  ],
+  "winners": 100,
+  "value_yen": 10000,
+  "avg_value_yen": 10000,
+  "score": 13.71,
+  "excluded_reason": "",
+  "first_seen": "2026-12-09",
   "notified": false
  },
  {
@@ -414,6 +460,29 @@
   "notified": false
  },
  {
+  "id": "koubo:420670",
+  "url": "https://koubo.jp/contest/420670",
+  "title": "やみつきドット絵ローグライト『ガンズタワー』プレゼントキャンペーン",
+  "organizer": "ファミ通.com",
+  "prize": "Amazonギフトカード10万円分",
+  "content": "🎁Amazonギフトカード10万円分を抽選で1名様にプレゼント!",
+  "method_text": "1️⃣@GunzTowerJPと@famitsuをフォロー 2️⃣ https://famitsu.com/article/202611/94563で応募要項を確認 3️⃣「ガンズタワー」を付けてこの投稿を引用リポスト 応募締切:2026年12月17日23時59分まで",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-17",
+  "entry_url": "https://x.com/famitsu/status/2126251683676360865",
+  "methods": [
+   "x"
+  ],
+  "winners": 1,
+  "value_yen": 100000,
+  "avg_value_yen": 100000,
+  "score": 12.8,
+  "excluded_reason": "",
+  "first_seen": "2026-12-09",
+  "notified": false
+ },
+ {
   "id": "koubo:418080",
   "url": "https://koubo.jp/contest/418080",
   "title": "プチプラネットリリース記念キャンペーン",
@@ -434,6 +503,29 @@
   "score": 12.72,
   "excluded_reason": "",
   "first_seen": "2026-12-08",
+  "notified": false
+ },
+ {
+  "id": "koubo:420322",
+  "url": "https://koubo.jp/contest/420322",
+  "title": "アセットマネジメントOne会社設立10周年キャンペーン",
+  "organizer": "アセットマネジメントOne株式会社",
+  "prize": "Amazonギフトカードのコード 10万円分",
+  "content": "【Amazonギフトカード 10万円分が当たる!】 今回のキャンペーンはクイズ企画! 🔁Moreと思う方は リポスト 💖Mottoだと思う方は いいね クイズの答えはどっち? ヒントはアセットマネジメントOne公式サイトに掲載中👇 https://am-one.co.jp/pickup/onemore/",
+  "method_text": "\\応募は2ステップ/ 1️⃣ @AM_One_jp をフォロー 2️⃣ この投稿をいいねorリポスト",
+  "eligibility": "ご応募は日本国内にお住まいの方(国籍は問いません)で、本規約を理解し、同意のうえ期間内に所定の方法によりご応募いただける方に限ります。",
+  "registration": "不要",
+  "deadline": "2027-01-06",
+  "entry_url": "https://x.com/AM_One_jp",
+  "methods": [
+   "x"
+  ],
+  "winners": null,
+  "value_yen": 100000,
+  "avg_value_yen": 100000,
+  "score": 12.6,
+  "excluded_reason": "",
+  "first_seen": "2026-12-09",
   "notified": false
  },
  {
@@ -480,6 +572,29 @@
   "score": 12.58,
   "excluded_reason": "",
   "first_seen": "2026-12-08",
+  "notified": false
+ },
+ {
+  "id": "koubo:420371",
+  "url": "https://koubo.jp/contest/420371",
+  "title": "あなたの推し投稿を選んでシェアしよう!キャンペーン",
+  "organizer": "ZOZOTOWN",
+  "prize": "ZOZOポイント 10万円分",
+  "content": "抽選で1名様に 🎅 10万円分のZOZOポイントをプレゼント 🎄 ZOZOTOWN公式Instagramの中から あなたの“いちばん好きな投稿“を選んで コメント&再投稿するだけ📲💬",
+  "method_text": "▼参加方法▼ ❶ @zozotown をフォロー ❷ZOZOTOWN公式Instagramの好きなフィードorリール投稿にコメント ❸ その投稿を再投稿 応募〆切:12月31日(木)23:59まで🔔 みなさんの“推し投稿“のシェアお待ちしています🫶 ※ストーリーズ投稿は対象外 ※キャンペーン終了時点で公開されているフィードorリール投稿が対象となります。",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-31",
+  "entry_url": "https://www.instagram.com/zozotown/p/DgY9wLHkUH4/",
+  "methods": [
+   "instagram"
+  ],
+  "winners": 1,
+  "value_yen": 100000,
+  "avg_value_yen": 100000,
+  "score": 12.5,
+  "excluded_reason": "",
+  "first_seen": "2026-12-09",
   "notified": false
  },
  {
@@ -600,6 +715,29 @@
   "notified": false
  },
  {
+  "id": "koubo:420762",
+  "url": "https://koubo.jp/contest/420762",
+  "title": "『地下の魔王城』配信直前キャンペーン",
+  "organizer": "株式会社インゲーム",
+  "prize": "iPhone 17(256GB)",
+  "content": "\\iPhone 17が当たる📱/",
+  "method_text": "1@udcastle をフォロー 2この投稿をリポスト 📅12/13(日)23:59まで ※規約は画像をご確認ください",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-13",
+  "entry_url": "https://x.com/udcastle/status/2130225890529333593",
+  "methods": [
+   "x"
+  ],
+  "winners": null,
+  "value_yen": 60000,
+  "avg_value_yen": 60000,
+  "score": 12.25,
+  "excluded_reason": "",
+  "first_seen": "2026-12-09",
+  "notified": false
+ },
+ {
   "id": "koubo:414913",
   "url": "https://koubo.jp/contest/414913",
   "title": "やよい軒「年末の福袋感謝祭」",
@@ -643,6 +781,29 @@
   "score": 12.22,
   "excluded_reason": "",
   "first_seen": "2026-12-03",
+  "notified": false
+ },
+ {
+  "id": "koubo:420378",
+  "url": "https://koubo.jp/contest/420378",
+  "title": "Pontaの日フォロー&リポストキャンペーン",
+  "organizer": "Ponta",
+  "prize": "Pontaポイント5万ポイント",
+  "content": "合計800名様に 最大8,000Pontaポイントが 当たる!🎯",
+  "method_text": "▼応募方法 1このアカウントをフォロー 2この投稿をリポスト 3ハッシュタグ「Pontaの大掃除を終わらせろ」と8秒目のスクショをつけてリプライ",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-10",
+  "entry_url": "https://x.com/Ponta",
+  "methods": [
+   "x"
+  ],
+  "winners": 800,
+  "value_yen": null,
+  "avg_value_yen": 300,
+  "score": 12.2,
+  "excluded_reason": "",
+  "first_seen": "2026-12-09",
   "notified": false
  },
  {
@@ -690,6 +851,29 @@
   "score": 12.05,
   "excluded_reason": "",
   "first_seen": "2026-12-08",
+  "notified": false
+ },
+ {
+  "id": "koubo:420356",
+  "url": "https://koubo.jp/contest/420356",
+  "title": "『楽園追放 心のレゾナンス』 裏切り者は誰だ!?キャンペーン",
+  "organizer": "東映アニメーション株式会社",
+  "prize": "Amazonギフト券最大5万円分",
+  "content": "地球に潜む脅威”フォールン” ディーヴァのAI”シミュラクラ” は誰だ👤!?",
+  "method_text": "❶ @efp_officialをフォロー ❷本投稿をリポスト で裏切り者を予想せよ!",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-13",
+  "entry_url": "https://x.com/efp_official/status/2126654847793467532",
+  "methods": [
+   "x"
+  ],
+  "winners": null,
+  "value_yen": 50000,
+  "avg_value_yen": 50000,
+  "score": 12.05,
+  "excluded_reason": "",
+  "first_seen": "2026-12-09",
   "notified": false
  },
  {
@@ -808,6 +992,29 @@
   "notified": false
  },
  {
+  "id": "koubo:420291",
+  "url": "https://koubo.jp/contest/420291",
+  "title": "URBANANDキャンペーン",
+  "organizer": "urbanand",
+  "prize": "Amazonギフトカード1万円分",
+  "content": "みずみずしいうるおいケア✨ クーリーフ32 デルタ クーリングミストを10名様にプレゼント! Amazonギフトカード最大1万円分もその場で当たる❣️",
+  "method_text": "▼応募方法 1フォロー 2リポスト 3👇画像をクリック",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-25",
+  "entry_url": "https://x.com/urbanand_japan",
+  "methods": [
+   "x"
+  ],
+  "winners": 10,
+  "value_yen": 10000,
+  "avg_value_yen": 10000,
+  "score": 11.78,
+  "excluded_reason": "",
+  "first_seen": "2026-12-09",
+  "notified": false
+ },
+ {
   "id": "koubo:419598",
   "url": "https://koubo.jp/contest/419598",
   "title": "『白銀の城』リリース直前特別番組配信記念キャンペーン",
@@ -828,6 +1035,29 @@
   "score": 11.76,
   "excluded_reason": "",
   "first_seen": "2026-12-08",
+  "notified": false
+ },
+ {
+  "id": "koubo:420761",
+  "url": "https://koubo.jp/contest/420761",
+  "title": "エディオンアプリを登録して 簡単応募!えらべる Pay 最大 50,000 円分が当たるキャンペーン",
+  "organizer": "株式会社エディオン",
+  "prize": "えらべる Pay50,000 円分",
+  "content": "えらべる Pay 最大 50,000 円分が当たるチャンス! ご応募お待ちしております。",
+  "method_text": "キャンペーン期間: 2026 年 12 月 8 日(火)0:00~2027 年 1 月 8 日(金)23:59 .応募方法について 1エディオンアプリをインストールし、会員登録してください。(無料) 2エディオン LINE 公式アカウントから送付されたアンケートフォームにアクセスし、回答を入力してください。 3アンケートのご提出が完了すると、応募が完了となります。",
+  "eligibility": "・本キャンペーンへのご応募には、エディオンアプリへの登録(無料)とエディオンLINE 公式アカウントの友だち登録が必要です。 ・エディオン LINE 公式アカウントをブロックされないよう、ご注意ください。当選ご連絡時にブロックされていた場合、当選権利は失効となります。 ・アンケートの回答内容に不備があった場合、応募資格を失ってしまいますのでご注意ください。 ・弊社関係者及び本キャンペーン関係者の応募はできません。 ・ご応募は日本国内にお住まいの方に限らせていただきます。 ・未成年の方は、親権者の方が応募規約に同意いただいた上でキャンペーンの応募をお願いいたします。",
+  "registration": "不要",
+  "deadline": "2027-01-08",
+  "entry_url": "https://service-info.edion.jp/sale_noarchive/261208_linecp.html",
+  "methods": [
+   "line"
+  ],
+  "winners": null,
+  "value_yen": 50000,
+  "avg_value_yen": 50000,
+  "score": 11.75,
+  "excluded_reason": "",
+  "first_seen": "2026-12-09",
   "notified": false
  },
  {
@@ -947,6 +1177,29 @@
   "notified": false
  },
  {
+  "id": "koubo:420656",
+  "url": "https://koubo.jp/contest/420656",
+  "title": "魚の棚商店街 大漁旗フォトコンテスト 2026・2027",
+  "organizer": "魚の棚商店街",
+  "prize": "賞金3万円",
+  "content": "商店街を彩る迫力満点の大漁旗をスマホで撮って、Instagramに投稿しよう! 優秀賞にはなんと 30,000円 をプレゼント!!",
+  "method_text": "募集期間: 2026年12月15日(火)~2027年2月28日(日) 応募タグ: #魚の棚大漁旗2026フォトコン #魚の棚2026〜2027大漁旗 #魚の棚 #明石 #商店街 応募方法: 1 募集期間中に魚の棚商店街の大漁旗をスマートフォンで撮影してください。 2 ご自身のInstagramに、以下の指定ハッシュタグをすべて付けて投稿してください。 #魚の棚2026~2027大漁旗 #魚の棚 #明石 #商店街 #魚の棚大漁旗2026フォトコン(審査用検索タグ) ※「~」はタグの区切りになるため、審査用検索タグも必ず付けてください。",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2027-02-28",
+  "entry_url": "https://www.uonotana.or.jp/%E5%A4%A7%E6%BC%81%E6%97%97%E3%83%95%E3%82%A9%E3%83%88%E3%82%B3%E3%83%B3%E3%83%86%E3%82%B9%E3%83%88%E9%96%8B%E5%82%AC%EF%BC%81.html",
+  "methods": [
+   "instagram"
+  ],
+  "winners": null,
+  "value_yen": 30000,
+  "avg_value_yen": 30000,
+  "score": 11.19,
+  "excluded_reason": "",
+  "first_seen": "2026-12-09",
+  "notified": false
+ },
+ {
   "id": "koubo:409697",
   "url": "https://koubo.jp/contest/409697",
   "title": "セメダインC 米寿記念キャンペーン",
@@ -1039,6 +1292,29 @@
   "notified": false
  },
  {
+  "id": "koubo:420357",
+  "url": "https://koubo.jp/contest/420357",
+  "title": "推しをどこまでも追いかけよう フォロー&リポストキャンペーン",
+  "organizer": "プロバスケットボールリーグ Bリーグ所属「東京サンロッカーズ」",
+  "prize": "VISAギフトカード10,000円分",
+  "content": "抽選で3️⃣名様に「VISAギフトカード10,000円分」をプレゼント🎁",
+  "method_text": "📮応募方法 1 #東京サンロッカーズ 公式Xをフォロー 2 この投稿をリポスト🔁 ⏰応募期間 12/11(金) 23:59まで!",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-11",
+  "entry_url": "https://x.com/TokyoSunrockers/status/2129848396420657338",
+  "methods": [
+   "x"
+  ],
+  "winners": null,
+  "value_yen": 10000,
+  "avg_value_yen": 10000,
+  "score": 10.8,
+  "excluded_reason": "",
+  "first_seen": "2026-12-09",
+  "notified": false
+ },
+ {
   "id": "koubo:418705",
   "url": "https://koubo.jp/contest/418705",
   "title": "リゾート施設へご招待!プレゼントキャンペーン",
@@ -1082,6 +1358,52 @@
   "score": 10.75,
   "excluded_reason": "",
   "first_seen": "2026-12-08",
+  "notified": false
+ },
+ {
+  "id": "koubo:420163",
+  "url": "https://koubo.jp/contest/420163",
+  "title": "\\超豪華/クリスマスプレゼントキャンペーン",
+  "organizer": "オズモール編集部",
+  "prize": "<コレド室町>20,000円分の三井ショッピングパークアーバン・レイヤードお買物・お食事券",
+  "content": "クリスマスシーズンに向けて 毎週火曜日に、4週連続でプレゼントを実施!🎅 皆さんのご応募お待ちしております💨",
+  "method_text": "-------------応募方法-------------------------- 【Step1】 @ozmall_editors をフォロー 【Step2】こちらの投稿に「とっておき」とコメント 【Step3】届いたDMの「応募完了」ボタンをクリックして応募完了 ※DMが届かない方はフォローしているかを確認後、再度「プレゼント」とコメントしてください ■応募期間 2026年12月8日(火)10時~ 12月15日(火)9時59分まで",
+  "eligibility": "■応募条件 ・オズモール編集部公式Instagram(@ozmall_editors)をフォローの上、「#OZmallプレゼントキャンペーン」のこちらの投稿へ「とっておき」とコメント&届いたDMの「応募完了」ボタンのクリックが参加条件となります※アカウントが非公開の場合は対象外となります",
+  "registration": "不要",
+  "deadline": "2026-12-15",
+  "entry_url": "https://www.instagram.com/ozmall_editors/p/DgqxlnAoI1u/",
+  "methods": [
+   "instagram"
+  ],
+  "winners": null,
+  "value_yen": 20000,
+  "avg_value_yen": 20000,
+  "score": 10.75,
+  "excluded_reason": "",
+  "first_seen": "2026-12-09",
+  "notified": false
+ },
+ {
+  "id": "koubo:406543",
+  "url": "https://koubo.jp/contest/406543",
+  "title": "幻冬舎plus 13周年記念!読者アンケートキャンペーン",
+  "organizer": "幻冬舎plus",
+  "prize": "図書カードNEXT 2,000円分",
+  "content": "アンケートにお答えいただいた方の中から、抽選で20名様に図書カードNEXT 2,000円分をプレゼントいたします。",
+  "method_text": "応募フォームにメールアドレスを入力し、アンケートに回答のうえ送信",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-09",
+  "entry_url": "https://www.gentosha.jp/article/29919/",
+  "methods": [
+   "web"
+  ],
+  "winners": 20,
+  "value_yen": 2000,
+  "avg_value_yen": 2000,
+  "score": 10.7,
+  "excluded_reason": "",
+  "first_seen": "2026-12-09",
   "notified": false
  },
  {
@@ -1152,6 +1474,75 @@
   "score": 10.5,
   "excluded_reason": "",
   "first_seen": "2026-12-07",
+  "notified": false
+ },
+ {
+  "id": "koubo:420289",
+  "url": "https://koubo.jp/contest/420289",
+  "title": "KYRIA THERAPYキャンペーン",
+  "organizer": "KYRIA THERAPY キリアセラピー",
+  "prize": "Amazonギフトカード1万円分",
+  "content": "毎日の肌にうるおいを✨ サンクリーム・シートマスク・クリームの3点セットを抽選で10名様にプレゼント! Amazonギフトカード最大1万円分もその場で当たる",
+  "method_text": "▼応募方法 1フォロー 2リポスト 3👇画像をクリック",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-25",
+  "entry_url": "https://x.com/kyria_therapy_J",
+  "methods": [
+   "x"
+  ],
+  "winners": 10,
+  "value_yen": 10000,
+  "avg_value_yen": 3000,
+  "score": 10.48,
+  "excluded_reason": "",
+  "first_seen": "2026-12-09",
+  "notified": false
+ },
+ {
+  "id": "koubo:420292",
+  "url": "https://koubo.jp/contest/420292",
+  "title": "hasungminプレゼントキャンペーン",
+  "organizer": "hasungmin ハソンミン 日本公式",
+  "prize": "Amazonギフトカード1万円分",
+  "content": "毎日をもっと快適に💗 ベスト ブラ&ショーツ3種セットを10名様にプレゼント! Amazonギフトカード最大1万円分もその場で当たる❣️",
+  "method_text": "▼応募方法 1フォロー 2リポスト 3👇画像をクリック",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-25",
+  "entry_url": "http://x.com/hasungminJP",
+  "methods": [
+   "x"
+  ],
+  "winners": 10,
+  "value_yen": 10000,
+  "avg_value_yen": 3000,
+  "score": 10.48,
+  "excluded_reason": "",
+  "first_seen": "2026-12-09",
+  "notified": false
+ },
+ {
+  "id": "koubo:420290",
+  "url": "https://koubo.jp/contest/420290",
+  "title": "EARTHATキャンペーン",
+  "organizer": "EARTHAT",
+  "prize": "Amazonギフトカード1万円分",
+  "content": "乾燥が気になる冬の肌に✨ うるおいバリア&水光肌ケアセットを10名様にプレゼント! Amazonギフトカード最大1万円分もその場で当たる❣️",
+  "method_text": "▼応募方法 1フォロー 2リポスト 3👇画像をクリック",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-25",
+  "entry_url": "https://x.com/EARTHAT_JP",
+  "methods": [
+   "x"
+  ],
+  "winners": 10,
+  "value_yen": 10000,
+  "avg_value_yen": 3000,
+  "score": 10.48,
+  "excluded_reason": "",
+  "first_seen": "2026-12-09",
   "notified": false
  },
  {
@@ -1267,6 +1658,29 @@
   "score": 10.3,
   "excluded_reason": "",
   "first_seen": "2026-12-08",
+  "notified": false
+ },
+ {
+  "id": "koubo:420358",
+  "url": "https://koubo.jp/contest/420358",
+  "title": "引用ポストキャンペーン",
+  "organizer": "株式会社ローソン",
+  "prize": "QUOカード1万円分",
+  "content": "抽選で1名様にQUOカード1万円分が当たる(^^)",
+  "method_text": "@akiko_lawson をフォローし「ローソンでFGO」のコメントを入れて引用ポスト♪",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-14",
+  "entry_url": "https://x.com/akiko_lawson/status/2130067455016149474",
+  "methods": [
+   "x"
+  ],
+  "winners": 1,
+  "value_yen": 10000,
+  "avg_value_yen": 10000,
+  "score": 10.3,
+  "excluded_reason": "",
+  "first_seen": "2026-12-09",
   "notified": false
  },
  {
@@ -1432,6 +1846,30 @@
   "notified": false
  },
  {
+  "id": "koubo:420760",
+  "url": "https://koubo.jp/contest/420760",
+  "title": "クリスマスコスメ X/Instagramキャンペーン",
+  "organizer": "そごう広島店",
+  "prize": "イヴ・サンローラン「YSL ノエル ギフトセット」",
+  "content": "X/Instagramそれぞれのご応募で、イヴ・サンローラン「YSL ノエル ギフトセット」を合計4名さまにプレゼントいたします。 ※写真はイメージです。",
+  "method_text": "<応募方法> X:抽選で2名さまにプレゼント [1]X 広島店公式アカウント(@sogo_hiroshima)をフォロー [2]キャンペーンポストをリポスト Instagram:抽選で2名さまにプレゼント [1]Instagram 広島店公式アカウント (@sogo_hiroshima_store)をフォロー [2]あなたの「ご褒美コスメ」をキャンペーン投稿にコメント",
+  "eligibility": "【応募条件】 [1]XまたはInstagramアカウントをお持ちであること。 [2]そごう広島店公式アカウントをフォローしていること。 [3]当キャンペーン投稿をXではリポスト、Instagramではコメントしていること。 ※キャンペーン注意事項、応募条件、参加規約を必ずご確認ください。 ※ご応募は日本国内にお住まいの方に限らせていただきます",
+  "registration": "不要",
+  "deadline": "2026-12-13",
+  "entry_url": "https://www.sogo-seibu.jp/hiroshima/topics/202612christmas-cosme-campaign?utm_source=twitter&utm_medium=sns&utm_campaign=ss_hiroshima_261201_202612christmas-cosme-campaign_tw",
+  "methods": [
+   "x",
+   "instagram"
+  ],
+  "winners": 4,
+  "value_yen": 3000,
+  "avg_value_yen": 3000,
+  "score": 9.79,
+  "excluded_reason": "",
+  "first_seen": "2026-12-09",
+  "notified": false
+ },
+ {
   "id": "koubo:419596",
   "url": "https://koubo.jp/contest/419596",
   "title": "LOCTITE クリスマス プレゼントキャンペーン",
@@ -1455,6 +1893,29 @@
   "notified": false
  },
  {
+  "id": "koubo:420064",
+  "url": "https://koubo.jp/contest/420064",
+  "title": "JA伊万里 プレゼント",
+  "organizer": "JA伊万里",
+  "prize": "『牛もつ鍋セット』",
+  "content": "今月のJA伊万里ホームページプレゼントは、 家族団らんで夕食を!『牛もつ鍋セット』です。 抽選で3名の方にプレゼント致します。 皆様からのたくさんのご応募をお待ちしております。",
+  "method_text": "ご応募の方は、下記「応募用入力フォーム」より 「ホームページに関するご意見・ご感想または、JA・農業に期待すること」を添えて、12月末日までに送信ください。",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-31",
+  "entry_url": "https://jaimari.saga-ja.jp/present/",
+  "methods": [
+   "web"
+  ],
+  "winners": 3,
+  "value_yen": 3000,
+  "avg_value_yen": 3000,
+  "score": 9.4,
+  "excluded_reason": "",
+  "first_seen": "2026-12-09",
+  "notified": false
+ },
+ {
   "id": "koubo:412072",
   "url": "https://koubo.jp/contest/412072",
   "title": "第1弾イオンペイでしあわせ時間 投稿キャンペーン",
@@ -1475,6 +1936,29 @@
   "score": 9.01,
   "excluded_reason": "",
   "first_seen": "2026-12-06",
+  "notified": false
+ },
+ {
+  "id": "koubo:420619",
+  "url": "https://koubo.jp/contest/420619",
+  "title": "リョーショクペットケア クリスマスプレゼントキャンペーン",
+  "organizer": "リョーショクペットケア",
+  "prize": "リョーショクペットケア商品1ケース",
+  "content": "今年も日頃の感謝を込めて 抽選で計50名様に リョーショクペットケアの商品をプレゼント🎁 最大でたっぷり1ケースが当たります✨️",
+  "method_text": "応募は簡単2ステップ🐾 \\フォロー&いいねをするだけ/ 👇️コメントで教えてくださると当選確率UP 「わんちゃん用 or ねこちゃん用 どちらをご希望ですか?」 【対象の方】 1公式Instagramアカウント(@ryoshokupetcare)を フォローしてくださっている方 2この投稿に「いいね♥️」をしてくださった方 ※質問にご回答いただくと当選確率UP",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-14",
+  "entry_url": "https://www.instagram.com/p/DgZgDxiEf0K/",
+  "methods": [
+   "instagram"
+  ],
+  "winners": 50,
+  "value_yen": null,
+  "avg_value_yen": 300,
+  "score": 9.01,
+  "excluded_reason": "",
+  "first_seen": "2026-12-09",
   "notified": false
  },
  {
@@ -1521,6 +2005,52 @@
   "score": 8.88,
   "excluded_reason": "",
   "first_seen": "2026-12-08",
+  "notified": false
+ },
+ {
+  "id": "koubo:420763",
+  "url": "https://koubo.jp/contest/420763",
+  "title": "ピッコマくじ1周年記念キャンペーン",
+  "organizer": "ピッコマくじ",
+  "prize": "えらべるPay10,000ポイント",
+  "content": "えらべるPay10,000ポイントが抽選で5名様に当たる✨",
+  "method_text": "このポストに【 #ピッコマくじ1周年で夢のコンプ 】をつけて引用リポスト",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-28",
+  "entry_url": "https://x.com/piccoma_kuji_jp/status/2130135291532881947",
+  "methods": [
+   "x"
+  ],
+  "winners": 5,
+  "value_yen": 1000,
+  "avg_value_yen": 1000,
+  "score": 8.76,
+  "excluded_reason": "",
+  "first_seen": "2026-12-09",
+  "notified": false
+ },
+ {
+  "id": "koubo:420164",
+  "url": "https://koubo.jp/contest/420164",
+  "title": "\\VIVANT劇場版公開記念/プレゼントキャンペーン",
+  "organizer": "アドビ株式会社",
+  "prize": "U-NEXTギフトコード30日間見放題+1,200ポイント",
+  "content": "抽選で25名様に U-NEXTギフトコード 30日間見放題+1,200ポイントをプレゼント!",
+  "method_text": "■参加方法 1:@AdobeJapan をフォロー 2:別班体験ミッションに参加 3:指定のハッシュタグをつけてミッションの感想を投稿 締切:2027年1月31日(日)23:59 まで",
+  "eligibility": "本キャンペーンには、以下の条件をすべて満たす個人の方が応募できます。 ・日本国内に在住している方 ・18 歳以上の方 ・応募に使用する X アカウントを保有し、当該アカウントを 2027 年 2 月 28 日まで公開設定にできる方 ・主催者の公式 X アカウント(@AdobeJapan)をフォローしている方(応募時から当選 DM の送信完了時まで、フォローを継続している必要があります) ・当選 DM を受信できる設定にしている方 ・本規約に同意いただける方 ※賞品の送付先は、日本国内に限ります。※主催者、主催者の関連会社および本キャンペーンの運営に関わる業務委託先の役員および従業員ならびにその家族は、応募できません。また、暴力団、暴力団員、関係企業、総会屋その他の反社会的勢力に該当する方は、応募できません。",
+  "registration": "不要",
+  "deadline": "2027-01-31",
+  "entry_url": "https://x.com/AdobeJapan/status/2128700825463628062",
+  "methods": [
+   "x"
+  ],
+  "winners": 25,
+  "value_yen": null,
+  "avg_value_yen": 300,
+  "score": 8.73,
+  "excluded_reason": "",
+  "first_seen": "2026-12-09",
   "notified": false
  },
  {
@@ -1595,6 +2125,52 @@
   "notified": false
  },
  {
+  "id": "koubo:420758",
+  "url": "https://koubo.jp/contest/420758",
+  "title": "Qoo10 MBA 2026 WishList キャンペーン",
+  "organizer": "Qoo10",
+  "prize": "Qoo10 MEGA BEAUTY AWARDS 2026限定 MEGA KIT(コスメセット)",
+  "content": "受賞コスメから好きなアイテムや欲しいアイテムを5つの部門から1品ずつ選び、あなただけのWish Listを作ろう!",
+  "method_text": "期間 2026年12月8日(火)19:00〜2027年1月17日(日)23:59 応募方法 5部門から1品ずつ選びWish List作成後、応募ボタンをクリック。",
+  "eligibility": "資格不問",
+  "registration": "必要",
+  "deadline": "2027-01-17",
+  "entry_url": "https://www.qoo10.jp/gmkt.inc/Special/Special.aspx?sid=2806",
+  "methods": [
+   "web"
+  ],
+  "winners": null,
+  "value_yen": 3000,
+  "avg_value_yen": 3000,
+  "score": 8.1,
+  "excluded_reason": "",
+  "first_seen": "2026-12-09",
+  "notified": false
+ },
+ {
+  "id": "koubo:419993",
+  "url": "https://koubo.jp/contest/419993",
+  "title": "今年のアイデア総決算。思いついたアイデア、なんでも大募集!",
+  "organizer": "PitchPark",
+  "prize": "Amazonギフト券3,000円",
+  "content": "本公募は、「今年のアイデア総決算」として、あなたが2026年に思いついたアイデアをなんでも広く募集します。 「これがあったら便利なのに」「誰か作ってくれないかな」 今年もそう思いついたのに、そのままになっているアイデアはありませんか? スマホのメモに書いたきり、友人との雑談で盛り上がったきり、、、 形にする機会がないまま、年を越してしまいそうなアイデアもあるかもしれません。 小さな思いつきでも大歓迎!今年のアイデア総決算として、まとめてPitchParkへお寄せください! テーマは自由です。暮らし、仕事、学校、趣味、遊び、どんなジャンルでも構いません。 今回はグランプリの代わりに、7つの賞をご用意しました!狙いたい賞を選んでご応募ください。 ・2026年らしいで賞 ・いい意味でどうでもいいで賞 ・ありそうでなかったで賞 ・大切な人に贈りたいで賞 ・月曜がちょっと楽しみになるで賞 ・10年後には当たり前になってそうで賞 ・ありがとうが増えるで賞 大掃除で見つけた古いメモを読み返すような気持ちで、思い出した言葉を入れてみてください。 あとはAIがひとつのアイデアにまとめてくれます。",
+  "method_text": "PitchParkに登録後、コンペ詳細ページからアイデアを作成してご応募ください。",
+  "eligibility": "資格不問",
+  "registration": "必要",
+  "deadline": "2026-12-21",
+  "entry_url": "https://pitchpark.ai/competition/UJZpVBzRIibavjP2WBqh",
+  "methods": [
+   "web"
+  ],
+  "winners": null,
+  "value_yen": 3000,
+  "avg_value_yen": 3000,
+  "score": 8.1,
+  "excluded_reason": "",
+  "first_seen": "2026-12-09",
+  "notified": false
+ },
+ {
   "id": "koubo:419167",
   "url": "https://koubo.jp/contest/419167",
   "title": "第2弾 絵本ナビ大感謝祭2026‐2027",
@@ -1615,6 +2191,29 @@
   "score": 8.04,
   "excluded_reason": "",
   "first_seen": "2026-12-08",
+  "notified": false
+ },
+ {
+  "id": "koubo:420191",
+  "url": "https://koubo.jp/contest/420191",
+  "title": "スシローお食事券プレゼントキャンペーン",
+  "organizer": "株式会社あきんどスシロー",
+  "prize": "デジタルお食事券1万円分",
+  "content": "抽選で10名さまに【デジタルお食事券】が当たる🎁",
+  "method_text": "1⃣ @akindosushirocoをフォロー📲 2⃣この投稿をいいね❤&リポスト🔃 ❄冬の定番続々!: https://akindo-sushiro.co.jp/campaign/detail.php?id=4623",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-13",
+  "entry_url": "https://x.com/akindosushiroco/status/2128746132171825215",
+  "methods": [
+   "x"
+  ],
+  "winners": 10,
+  "value_yen": 10000,
+  "avg_value_yen": 300,
+  "score": 7.98,
+  "excluded_reason": "",
+  "first_seen": "2026-12-09",
   "notified": false
  },
  {
@@ -1754,6 +2353,29 @@
   "score": 7.05,
   "excluded_reason": "",
   "first_seen": "2026-12-03",
+  "notified": false
+ },
+ {
+  "id": "koubo:420659",
+  "url": "https://koubo.jp/contest/420659",
+  "title": "福岡県産 旬のプレゼント",
+  "organizer": "福岡県農林水産物ブランド化推進協議会",
+  "prize": "八女電照菊のブーケ",
+  "content": "下記のクイズとアンケートに御回答いただき、クイズに正解された方の中から抽選で 毎月5名様に「今が旬」の福岡県産農林水産物をプレゼントいたします。 今月のプレゼントは、「八女やめ電でん照しょう菊ぎくのブーケ」で、応募期限は12月31日です。",
+  "method_text": "応募フォームよりご応募ください。",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-31",
+  "entry_url": "https://www.fs-fukuoka.com/enjoy/present",
+  "methods": [
+   "web"
+  ],
+  "winners": 5,
+  "value_yen": null,
+  "avg_value_yen": 300,
+  "score": 7.05,
+  "excluded_reason": "",
+  "first_seen": "2026-12-09",
   "notified": false
  },
  {
