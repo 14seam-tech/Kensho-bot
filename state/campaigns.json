@@ -2955,5 +2955,28 @@
   "excluded_reason": "除外ワード: 動画を投稿",
   "first_seen": "2026-12-09",
   "notified": false
+ },
+ "koubo:419695": {
+  "id": "koubo:419695",
+  "url": "https://koubo.jp/contest/419695",
+  "title": "アプリ公開記念 ふたりだけのチャット“マジマブ” 冬の応援キャンペーン",
+  "organizer": "ふたりだけのチャット“マジマブ”/スーパーミカン合同会社",
+  "prize": "全国で使えるコーヒーe-GIFT 1500円分を抽選で20組さま(500円分×3枚)",
+  "content": "作品の募集ではなく、プレゼント(懸賞)です。アプリの中に出るシリアルナンバーを、公式Instagramのキャンペーン投稿にコメントして応募します。コメントには、マジマブ劇場の「推しキャラの名前」も書いてください(推しキャラの名前は当選に関係しません)。",
+  "method_text": "1. アプリ「マジマブ」をダウンロード(iPhone・Android、無料) 2. アプリの中の「冬の応援キャンペーン」でシリアルナンバーを控える 3. Instagramで @majimabu_koi をフォローして、キャンペーン投稿(プロフィールの固定投稿)に「推しキャラの名前」とシリアルナンバーをコメント 応募のしかたの案内: https://majimabu.com/campaign.html 公式Instagram: https://www.instagram.com/majimabu_koi/",
+  "eligibility": "日本にお住まいで13歳以上の方(18歳未満の方は保護者の同意を得てから)。Instagramの公開アカウントをお持ちの方。",
+  "registration": "必要",
+  "deadline": "2026-12-27",
+  "entry_url": "https://majimabu.com/campaign.html",
+  "methods": [
+   "instagram"
+  ],
+  "winners": 20,
+  "value_yen": 1500,
+  "avg_value_yen": 500,
+  "score": -1.0,
+  "excluded_reason": "除外ワード: 作品",
+  "first_seen": "2026-12-09",
+  "notified": false
  }
 }
