@@ -642,7 +642,7 @@
   "winners": null,
   "value_yen": null,
   "avg_value_yen": null,
-  "score": 6.85,
+  "score": 7.35,
   "excluded_reason": "",
   "first_seen": "2026-12-03",
   "notified": false
@@ -688,7 +688,7 @@
   "winners": null,
   "value_yen": 10000,
   "avg_value_yen": 10000,
-  "score": 10.3,
+  "score": 10.8,
   "excluded_reason": "",
   "first_seen": "2026-12-03",
   "notified": false
@@ -803,8 +803,8 @@
   "winners": 1000,
   "value_yen": 10000,
   "avg_value_yen": 10000,
-  "score": 16.2,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-03",
   "notified": false
  },
@@ -1011,7 +1011,7 @@
   "winners": 10,
   "value_yen": 10000,
   "avg_value_yen": 10000,
-  "score": 11.78,
+  "score": 12.28,
   "excluded_reason": "",
   "first_seen": "2026-12-03",
   "notified": false
@@ -1981,7 +1981,7 @@
   "winners": 100,
   "value_yen": 20000,
   "avg_value_yen": 10000,
-  "score": 13.71,
+  "score": 14.21,
   "excluded_reason": "",
   "first_seen": "2026-12-08",
   "notified": false
@@ -2165,8 +2165,8 @@
   "winners": null,
   "value_yen": 300,
   "avg_value_yen": 300,
-  "score": 6.8,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-08",
   "notified": false
  },
@@ -2234,7 +2234,7 @@
   "winners": null,
   "value_yen": 10000,
   "avg_value_yen": 10000,
-  "score": 10.3,
+  "score": 10.8,
   "excluded_reason": "",
   "first_seen": "2026-12-08",
   "notified": false
@@ -2257,7 +2257,7 @@
   "winners": 202,
   "value_yen": 20000,
   "avg_value_yen": 4981,
-  "score": 13.56,
+  "score": 14.06,
   "excluded_reason": "",
   "first_seen": "2026-12-08",
   "notified": false
@@ -2280,7 +2280,7 @@
   "winners": null,
   "value_yen": 2220000,
   "avg_value_yen": 2220000,
-  "score": 16.17,
+  "score": 16.67,
   "excluded_reason": "",
   "first_seen": "2026-12-08",
   "notified": false
@@ -2373,7 +2373,7 @@
   "winners": 5,
   "value_yen": 60000,
   "avg_value_yen": 60000,
-  "score": 13.2,
+  "score": 13.7,
   "excluded_reason": "",
   "first_seen": "2026-12-08",
   "notified": false
@@ -2442,8 +2442,8 @@
   "winners": 10,
   "value_yen": 10000,
   "avg_value_yen": 10000,
-  "score": 12.28,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-08",
   "notified": false
  },
@@ -2465,8 +2465,8 @@
   "winners": 100,
   "value_yen": null,
   "avg_value_yen": 300,
-  "score": 10.41,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-08",
   "notified": false
  },
@@ -2812,7 +2812,7 @@
   "winners": null,
   "value_yen": 20000,
   "avg_value_yen": 20000,
-  "score": 11.05,
+  "score": 11.55,
   "excluded_reason": "",
   "first_seen": "2026-12-08",
   "notified": false
@@ -2835,7 +2835,7 @@
   "winners": null,
   "value_yen": 10000,
   "avg_value_yen": 10000,
-  "score": 10.3,
+  "score": 10.8,
   "excluded_reason": "",
   "first_seen": "2026-12-08",
   "notified": false
@@ -2858,7 +2858,7 @@
   "winners": 1,
   "value_yen": 100000,
   "avg_value_yen": 100000,
-  "score": 12.8,
+  "score": 13.3,
   "excluded_reason": "",
   "first_seen": "2026-12-08",
   "notified": false
@@ -2905,8 +2905,8 @@
   "winners": 100,
   "value_yen": 10000,
   "avg_value_yen": 1000,
-  "score": 11.51,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-09",
   "notified": false
  },
@@ -2928,8 +2928,8 @@
   "winners": null,
   "value_yen": 20000,
   "avg_value_yen": 20000,
-  "score": 10.65,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-09",
   "notified": false
  },
@@ -2952,7 +2952,7 @@
   "value_yen": 3000,
   "avg_value_yen": 300,
   "score": -1.0,
-  "excluded_reason": "除外ワード: 動画を投稿",
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-09",
   "notified": false
  },
@@ -2997,8 +2997,8 @@
   "winners": 20,
   "value_yen": 2000,
   "avg_value_yen": 2000,
-  "score": 10.7,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-09",
   "notified": false
  },
@@ -3067,7 +3067,7 @@
   "winners": 4,
   "value_yen": 3000,
   "avg_value_yen": 3000,
-  "score": 9.79,
+  "score": 10.29,
   "excluded_reason": "",
   "first_seen": "2026-12-09",
   "notified": false
@@ -3482,7 +3482,7 @@
   "winners": null,
   "value_yen": 60000,
   "avg_value_yen": 60000,
-  "score": 12.25,
+  "score": 12.75,
   "excluded_reason": "",
   "first_seen": "2026-12-09",
   "notified": false
@@ -3505,7 +3505,7 @@
   "winners": 1000,
   "value_yen": 10000,
   "avg_value_yen": 10000,
-  "score": 14.8,
+  "score": 15.3,
   "excluded_reason": "",
   "first_seen": "2026-12-09",
   "notified": false
@@ -3528,7 +3528,7 @@
   "winners": null,
   "value_yen": 50000,
   "avg_value_yen": 50000,
-  "score": 12.05,
+  "score": 12.55,
   "excluded_reason": "",
   "first_seen": "2026-12-09",
   "notified": false
@@ -3551,7 +3551,7 @@
   "winners": 100,
   "value_yen": 10000,
   "avg_value_yen": 10000,
-  "score": 13.71,
+  "score": 14.21,
   "excluded_reason": "",
   "first_seen": "2026-12-09",
   "notified": false
@@ -3574,7 +3574,7 @@
   "winners": 10,
   "value_yen": 10000,
   "avg_value_yen": 300,
-  "score": 7.98,
+  "score": 8.48,
   "excluded_reason": "",
   "first_seen": "2026-12-09",
   "notified": false
@@ -3646,6 +3646,75 @@
   "score": 8.1,
   "excluded_reason": "",
   "first_seen": "2026-12-09",
+  "notified": false
+ },
+ "koubo:357721": {
+  "id": "koubo:357721",
+  "url": "https://koubo.jp/contest/357721",
+  "title": "大阪タクシーセンター 令和8年度タクシーに関するアンケートの実施について",
+  "organizer": "公益財団法人大阪タクシーセンター",
+  "prize": "クオ・カード ペイ 最大 3,000円",
+  "content": "令和8年8月21日(金)午前10時00分から令和8年12月10日(木)午後11時59分までに、アンケートに答えていただいた方より抽選でクオ・カード ペイが総勢60名に当たります。",
+  "method_text": "アンケートフォームよりご応募ください。",
+  "eligibility": "大阪地域でタクシーを利用された方を対象とします。",
+  "registration": "不要",
+  "deadline": "2026-12-10",
+  "entry_url": "https://www.osaka-tc.or.jp/application2/form9/",
+  "methods": [
+   "web"
+  ],
+  "winners": 60,
+  "value_yen": 3000,
+  "avg_value_yen": 300,
+  "score": 9.57,
+  "excluded_reason": "",
+  "first_seen": "2026-12-10",
+  "notified": false
+ },
+ "koubo:383749": {
+  "id": "koubo:383749",
+  "url": "https://koubo.jp/contest/383749",
+  "title": "あなたの推しは何おにぎり?",
+  "organizer": "JA福井県",
+  "prize": "福井県産米4種 5kg(品種についてはランダム発送)",
+  "content": "平野レミさん考案の福井米を使ったおにぎりレシピの中から、 食べてみたい!作ってみたい!と思うものを選んで、 専用フォームからご応募ください。 福井県産の4種類のお米5kgを、それぞれ10名様合計40名様に抽選で当たります!",
+  "method_text": "◆応募方法 1:公式特設サイト応募フォームへアクセス 2:レミ先生考案の4種のおにぎりレシピの中から、食べてみたい!作ってみたい!と思うものを選んでください。 3:必要事項を入力して送信 4:キャンペーン期間終了後、抽選を行い、当選者にはメールでご連絡します。 ◆キャンペーン期間 9/1(火) 〜 12/10(木)",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-10",
+  "entry_url": "https://fukuimai2026.jp/",
+  "methods": [
+   "web"
+  ],
+  "winners": 50,
+  "value_yen": 3000,
+  "avg_value_yen": 840,
+  "score": 10.73,
+  "excluded_reason": "",
+  "first_seen": "2026-12-10",
+  "notified": false
+ },
+ "koubo:405109": {
+  "id": "koubo:405109",
+  "url": "https://koubo.jp/contest/405109",
+  "title": "JA新いわて 今月のプレゼントクイズ",
+  "organizer": "JA新いわて",
+  "prize": "いわいずみ短角牛「焼肉&ホルモンのセット」",
+  "content": "今月のプレゼントは... いわいずみ短角牛「焼肉&ホルモンのセット」 を1名様にプレゼント!",
+  "method_text": "応募フォームよりご応募ください。",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-10",
+  "entry_url": "https://www.jaiwate.or.jp/shin-iwate/present/",
+  "methods": [
+   "web"
+  ],
+  "winners": 1,
+  "value_yen": 3000,
+  "avg_value_yen": 3000,
+  "score": 9.1,
+  "excluded_reason": "",
+  "first_seen": "2026-12-10",
   "notified": false
  }
 }
