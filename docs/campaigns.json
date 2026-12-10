@@ -1130,6 +1130,29 @@
   "notified": false
  },
  {
+  "id": "koubo:421250",
+  "url": "https://koubo.jp/contest/421250",
+  "title": "小型充電式電池リサイクルプレゼントキャンペーン2026",
+  "organizer": "一般社団法人JBRC",
+  "prize": "JCB商品券 1万円分",
+  "content": "アンケートに答えていただいた方の中から抽選で50名様に1万円分のJCB商品券が当たります。",
+  "method_text": "専用Webサイト(PCまたはスマホ用)より。ハガキでの応募は受け付けておりません。 https://www.jbrc-mob.com/campaign/agreement.php",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2027-02-28",
+  "entry_url": "https://www.jbrc-mob.com/campaign/agreement.php",
+  "methods": [
+   "postcard"
+  ],
+  "winners": 50,
+  "value_yen": 10000,
+  "avg_value_yen": 10000,
+  "score": 11.22,
+  "excluded_reason": "",
+  "first_seen": "2026-12-10",
+  "notified": false
+ },
+ {
   "id": "koubo:420656",
   "url": "https://koubo.jp/contest/420656",
   "title": "魚の棚商店街 大漁旗フォトコンテスト 2026・2027",
@@ -1754,6 +1777,29 @@
   "notified": false
  },
  {
+  "id": "koubo:420883",
+  "url": "https://koubo.jp/contest/420883",
+  "title": "戦国ディスカバリー滋賀・びわ湖 恩賞争奪キャンペーン Vol.2",
+  "organizer": "滋賀・びわ湖 観光情報",
+  "prize": "えらべるPay 最大1万ポイント",
+  "content": "🏯戦国時代の近江にタイムスリップ! あなたが仲間になりたい戦国武将・姫は誰? 天下を目指す武将と一緒に夢を追いかける? それとも、憧れの姫と語り合う? 滋賀ゆかりの戦国武将・姫の中から、あなたが仲間になりたい人物をポストしよう! 参加者から抽選で21名様に 武将・西川貴教からの恩賞として えらべるPay 最大1万ポイントを贈呈💰 人物名だけでもOK ! 選んだ理由も大歓迎✨✨ 滋賀ゆかりの戦国武将・姫は、こちらのラインナップからも探せます!🔍 https://sengoku-discovery.biwako-visitors.jp/person/",
+  "method_text": "🔥応募方法🔥 1@siga_biwakoをフォロー 2以下2つのハッシュタグをつけて、 あなたが『仲間になりたい』滋賀ゆかりの戦国武将や姫の名前をポスト #戦国ディスカバリー #戦国近江で仲間探し 3後日、恩賞を獲得した当選者のみDMでお知らせ! 📅締切:2026年12月25日(金)23:59まで 恩賞などの詳しい情報や、応募要項はこちらよりご覧いただけます🔍 URL: https://biwako-visitors.jp/feature/detail/sengoku2/",
+  "eligibility": "本キャンペーンへのご応募には、X(旧Twitter)への登録(無料)が必要です。 X(旧Twitter)連携して、「@siga_biwako」をフォローしたのち、上記の「3.応募方法について」に沿ってポスト(投稿)することで、応募可能となります。 複数のX(旧Twitter)アカウントで応募されたことが発覚した場合、当選資格を無効とさせていただきます。 未成年の方は、親権者の方が応募規約に同意いただいた上で本キャンペーンの応募をお願いいたします。",
+  "registration": "不要",
+  "deadline": "2026-12-25",
+  "entry_url": "https://x.com/siga_biwako/status/2128670628928704924",
+  "methods": [
+   "x"
+  ],
+  "winners": 21,
+  "value_yen": 1000,
+  "avg_value_yen": 1000,
+  "score": 9.89,
+  "excluded_reason": "",
+  "first_seen": "2026-12-10",
+  "notified": false
+ },
+ {
   "id": "koubo:357721",
   "url": "https://koubo.jp/contest/357721",
   "title": "大阪タクシーセンター 令和8年度タクシーに関するアンケートの実施について",
@@ -1935,6 +1981,29 @@
   "score": 8.88,
   "excluded_reason": "",
   "first_seen": "2026-12-08",
+  "notified": false
+ },
+ {
+  "id": "koubo:421247",
+  "url": "https://koubo.jp/contest/421247",
+  "title": "#ふじてん40周年 フォトコンテスト",
+  "organizer": "富士観光開発株式会社",
+  "prize": "リフト1日券",
+  "content": "ふじてん公式Instagramをフォロー&キャンペーン投稿に「いいね」をすると抽選で40名様にリフト1日券をプレゼント!",
+  "method_text": "応募期間 2026年12月7日(月)〜12月20日(日) 応募方法 ふじてん公式Instagramをフォロー&キャンペーン投稿に「いいね」",
+  "eligibility": "・Instagram ふじてんスノーリゾート公式アカウント:@fujitenresortをフォローしていること。 ・本キャンペーン投稿に「いいね」していること。 ・公序良俗に反する内容の投稿をしていないこと。",
+  "registration": "不要",
+  "deadline": "2026-12-20",
+  "entry_url": "https://www.fujiten.net/40th/",
+  "methods": [
+   "instagram"
+  ],
+  "winners": 40,
+  "value_yen": null,
+  "avg_value_yen": 300,
+  "score": 8.82,
+  "excluded_reason": "",
+  "first_seen": "2026-12-10",
   "notified": false
  },
  {
@@ -2330,6 +2399,29 @@
   "score": 7.05,
   "excluded_reason": "",
   "first_seen": "2026-12-09",
+  "notified": false
+ },
+ {
+  "id": "koubo:421249",
+  "url": "https://koubo.jp/contest/421249",
+  "title": "クリスマスシーズンを彩るプレゼントキャンペーン",
+  "organizer": "OATアグリオ株式会社",
+  "prize": "シクラメン",
+  "content": "クリスマスシーズンを華やかに彩る「シクラメン」をプレゼント🎄✨ 美しいグラデーションと、小さな花がたくさん咲く姿が魅力のシクラメン。 厚みのある花びらで傷みにくく、長くお花を楽しめるのも特徴です。 花言葉は「遠慮」「気後れ」「内気」「はにかみ」。 お部屋に飾って、冬ならではの植物のある暮らしを楽しんでみませんか🌿",
+  "method_text": "【応募方法】 1 oat_agrio をフォロー 2 この投稿にいいね 【応募期間】 2026年12月1日(火)~12月15日(火) ※画像はイメージです。季節に合ったシクラメンをお届けします。 ※当選連絡時にフォローを外している方は対象外となります。 ※OATアグリオ公式アカウントは oat_agrio のみです。なりすましアカウントにご注意ください。 ※当選日以前にご連絡することや、カード情報をお聞きすること、URLの送付は決して行いません。",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-15",
+  "entry_url": "https://www.instagram.com/oat_agrio/p/DgZzTTYycf7/",
+  "methods": [
+   "instagram"
+  ],
+  "winners": null,
+  "value_yen": null,
+  "avg_value_yen": null,
+  "score": 6.75,
+  "excluded_reason": "",
+  "first_seen": "2026-12-10",
   "notified": false
  },
  {
