@@ -63,7 +63,7 @@
   "winners": 100,
   "value_yen": 3000,
   "avg_value_yen": 3000,
-  "score": 12.1,
+  "score": 12.6,
   "excluded_reason": "",
   "first_seen": "2026-12-03",
   "notified": false
@@ -341,7 +341,7 @@
   "winners": null,
   "value_yen": null,
   "avg_value_yen": null,
-  "score": 7.05,
+  "score": 7.55,
   "excluded_reason": "",
   "first_seen": "2026-12-03",
   "notified": false
@@ -1429,8 +1429,8 @@
   "winners": 12,
   "value_yen": null,
   "avg_value_yen": 300,
-  "score": 8.42,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-04",
   "notified": false
  },
@@ -1958,8 +1958,8 @@
   "winners": null,
   "value_yen": 60000,
   "avg_value_yen": 60000,
-  "score": 12.45,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-08",
   "notified": false
  },
@@ -2142,7 +2142,7 @@
   "winners": 2,
   "value_yen": null,
   "avg_value_yen": 300,
-  "score": 6.55,
+  "score": 7.05,
   "excluded_reason": "",
   "first_seen": "2026-12-08",
   "notified": false
@@ -2350,7 +2350,7 @@
   "winners": null,
   "value_yen": 1000,
   "avg_value_yen": 1000,
-  "score": 7.8,
+  "score": 8.3,
   "excluded_reason": "",
   "first_seen": "2026-12-08",
   "notified": false
@@ -2396,8 +2396,8 @@
   "winners": 10,
   "value_yen": 10000,
   "avg_value_yen": 10000,
-  "score": 12.28,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-08",
   "notified": false
  },
@@ -2419,8 +2419,8 @@
   "winners": 777,
   "value_yen": 10000,
   "avg_value_yen": 1500,
-  "score": 13.92,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-08",
   "notified": false
  },
@@ -2789,7 +2789,7 @@
   "winners": 16,
   "value_yen": null,
   "avg_value_yen": 300,
-  "score": 8.36,
+  "score": 8.86,
   "excluded_reason": "",
   "first_seen": "2026-12-08",
   "notified": false
@@ -3043,7 +3043,7 @@
   "winners": 50,
   "value_yen": null,
   "avg_value_yen": 300,
-  "score": 9.01,
+  "score": 9.51,
   "excluded_reason": "",
   "first_seen": "2026-12-09",
   "notified": false
@@ -3459,7 +3459,7 @@
   "winners": 1,
   "value_yen": 10000,
   "avg_value_yen": 10000,
-  "score": 10.3,
+  "score": 10.8,
   "excluded_reason": "",
   "first_seen": "2026-12-09",
   "notified": false
@@ -3620,8 +3620,8 @@
   "winners": 800,
   "value_yen": null,
   "avg_value_yen": 300,
-  "score": 12.2,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-09",
   "notified": false
  },
@@ -3666,8 +3666,8 @@
   "winners": 60,
   "value_yen": 3000,
   "avg_value_yen": 300,
-  "score": 9.57,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-10",
   "notified": false
  },
@@ -3689,8 +3689,8 @@
   "winners": 50,
   "value_yen": 3000,
   "avg_value_yen": 840,
-  "score": 10.73,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-10",
   "notified": false
  },
@@ -3712,8 +3712,8 @@
   "winners": 1,
   "value_yen": 3000,
   "avg_value_yen": 3000,
-  "score": 9.1,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-10",
   "notified": false
  },
@@ -3807,6 +3807,52 @@
   "score": 11.22,
   "excluded_reason": "",
   "first_seen": "2026-12-10",
+  "notified": false
+ },
+ "koubo:405346": {
+  "id": "koubo:405346",
+  "url": "https://koubo.jp/contest/405346",
+  "title": "旅色お取り寄せグルメアワード2026プレゼントキャンペーン",
+  "organizer": "株式会社ブランジスタメディア",
+  "prize": "旅色お取り寄せグルメアワード2026受賞賞品",
+  "content": "受賞商品を総勢100名様にプレゼント♪",
+  "method_text": "STEP1 旅色お取り寄せLINE公式アカウントを友だち追加 ↓ STEP2 トーク画面で旅色お取り寄せグルメアワード2025と入力 ↓ STEP3 自動応答メッセージに従って応募を完了させよう! 旅色お取り寄せLINEのトーク画面で、指定のキーワードを入力していただくと、プレゼントキャンペーンの賞品をお選びいただけるようになります。 ※正しく入力を行うために、コピーボタンのご利用を推奨します。",
+  "eligibility": "1.応募者は、日本国内在住の方に限ります。 2.未成年の方であっても本規約の内容に保護者の方が同意された場合、応募を可能とします。 3.ご応募は、期間中何度もご応募いただけます。ただし、複数賞品に応募された場合は、応募期間中、最後に応募された賞品が抽選対象となります。 4.旅色お取り寄せ公式アカウントをブロックされますと、抽選の対象外となりますのでご注意ください。",
+  "registration": "不要",
+  "deadline": "2026-12-11",
+  "entry_url": "https://tabiiro.jp/otoriyose/topics/award_2026/",
+  "methods": [
+   "line"
+  ],
+  "winners": 100,
+  "value_yen": null,
+  "avg_value_yen": 300,
+  "score": 10.31,
+  "excluded_reason": "",
+  "first_seen": "2026-12-11",
+  "notified": false
+ },
+ "koubo:411676": {
+  "id": "koubo:411676",
+  "url": "https://koubo.jp/contest/411676",
+  "title": "元気ママプレゼントキャンペーン",
+  "organizer": "株式会社YE Communications",
+  "prize": "CRAFT MISO 生糀",
+  "content": "毎日の食卓に欠かせない「みそ」は、おみそ汁はもちろん、炒め物や煮物など、日々の料理を支えてくれるお馴染みの調味料ですよね。 『CRAFT MISO 生糀』最大の魅力は、これまでのイメージを覆すフレッシュでフルーティーな味わいと、心地よくとろけるような食感!そのまま生野菜につけて食べるのはもちろん、お肉やお魚と合わせたり、いつもの味付けに使ったりとアレンジは無限大です♪ 今回は、この新感覚のみそ『CRAFT MISO 生糀 650g』を抽選で3名様にプレゼント! 野菜につけてそのまま味わったり、いつもの料理に加えたり。いつもの食卓で、みその新しい可能性を発見してみませんか?",
+  "method_text": "応募期間 2026年11月21日(土)〜2026年12月11日(金) 応募方法 プレゼント応募フォームより、必要事項を入力のうえご応募ください。",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-11",
+  "entry_url": "https://genki-mama.com/articles/kaLN3",
+  "methods": [
+   "web"
+  ],
+  "winners": 3,
+  "value_yen": 3000,
+  "avg_value_yen": 3000,
+  "score": 9.9,
+  "excluded_reason": "",
+  "first_seen": "2026-12-11",
   "notified": false
  }
 }
