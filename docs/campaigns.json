@@ -63,7 +63,7 @@
   "winners": 1000,
   "value_yen": 10000,
   "avg_value_yen": 10000,
-  "score": 15.7,
+  "score": 16.2,
   "excluded_reason": "",
   "first_seen": "2026-12-08",
   "notified": false
@@ -368,6 +368,29 @@
   "notified": false
  },
  {
+  "id": "koubo:421774",
+  "url": "https://koubo.jp/contest/421774",
+  "title": "AHMAD TEA / アーマッドティー クリスマスキャンペーン",
+  "organizer": "AHMAD TEA / アーマッドティー",
+  "prize": "ウィンターブルームティーセレクション 1箱",
+  "content": "クリスマスが近づき、街もきらめく季節に✨ アーマッドティーからクリスマス限定商品 ウィンターブルームティーセレクションを20名様にプレゼント! 🎄プレゼント商品🎄 ★ウィンターブルームティーセレクション★ クリスマスシーズンにぴったりの4種類の紅茶を 10袋ずつ詰め合わせた特別なティーセレクション。 華やかなクリスマスデザインのパッケージは 冬のティータイムをより特別なひとときに彩ります✨ さらに今回は、クリスマスにおすすめの紅茶もご紹介☕️ 🫖チャイスパイス シナモンやジンジャーなどのスパイスが香る紅茶。 冬にぴったりのスパイシーな味わいを楽しめる。 🫖イングリッシュブレックファースト 力強いコクとフレッシュな味わい。 寒い朝に、ミルクティーで楽しむのもおすすめ。 🫖デカフェ スウィーツティーセレクション バニラやキャラメルなど、スウィーツを思わせる甘い香りが楽しめる。 カフェインを控えたい夜のリラックスタイムにも。 お気に入りの紅茶と一緒に、心温まるクリスマスを過ごしませんか?🎄☕",
+  "method_text": "1 @ahmadtea_jpをフォロー 2 キャンペーン投稿にいいね",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-15",
+  "entry_url": "https://www.instagram.com/p/DgwCEpiAZCK/",
+  "methods": [
+   "instagram"
+  ],
+  "winners": 20,
+  "value_yen": 20000,
+  "avg_value_yen": 20000,
+  "score": 13.3,
+  "excluded_reason": "",
+  "first_seen": "2026-12-11",
+  "notified": false
+ },
+ {
   "id": "koubo:421513",
   "url": "https://koubo.jp/contest/421513",
   "title": "リリコレ始動キャンペーン",
@@ -457,29 +480,6 @@
   "score": 12.8,
   "excluded_reason": "",
   "first_seen": "2026-12-09",
-  "notified": false
- },
- {
-  "id": "koubo:421774",
-  "url": "https://koubo.jp/contest/421774",
-  "title": "AHMAD TEA / アーマッドティー クリスマスキャンペーン",
-  "organizer": "AHMAD TEA / アーマッドティー",
-  "prize": "ウィンターブルームティーセレクション 1箱",
-  "content": "クリスマスが近づき、街もきらめく季節に✨ アーマッドティーからクリスマス限定商品 ウィンターブルームティーセレクションを20名様にプレゼント! 🎄プレゼント商品🎄 ★ウィンターブルームティーセレクション★ クリスマスシーズンにぴったりの4種類の紅茶を 10袋ずつ詰め合わせた特別なティーセレクション。 華やかなクリスマスデザインのパッケージは 冬のティータイムをより特別なひとときに彩ります✨ さらに今回は、クリスマスにおすすめの紅茶もご紹介☕️ 🫖チャイスパイス シナモンやジンジャーなどのスパイスが香る紅茶。 冬にぴったりのスパイシーな味わいを楽しめる。 🫖イングリッシュブレックファースト 力強いコクとフレッシュな味わい。 寒い朝に、ミルクティーで楽しむのもおすすめ。 🫖デカフェ スウィーツティーセレクション バニラやキャラメルなど、スウィーツを思わせる甘い香りが楽しめる。 カフェインを控えたい夜のリラックスタイムにも。 お気に入りの紅茶と一緒に、心温まるクリスマスを過ごしませんか?🎄☕",
-  "method_text": "1 @ahmadtea_jpをフォロー 2 キャンペーン投稿にいいね",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-15",
-  "entry_url": "https://www.instagram.com/p/DgwCEpiAZCK/",
-  "methods": [
-   "instagram"
-  ],
-  "winners": 20,
-  "value_yen": 20000,
-  "avg_value_yen": 20000,
-  "score": 12.8,
-  "excluded_reason": "",
-  "first_seen": "2026-12-11",
   "notified": false
  },
  {
@@ -618,29 +618,6 @@
   "score": 12.6,
   "excluded_reason": "",
   "first_seen": "2026-12-09",
-  "notified": false
- },
- {
-  "id": "koubo:421526",
-  "url": "https://koubo.jp/contest/421526",
-  "title": "新商品「at DAISY ELEXIA」シリーズクリスマスプレゼントキャンペーン",
-  "organizer": "atDAISY",
-  "prize": "アットデイジー パーフェクトセット",
-  "content": "新商品「at DAISY ELEXIA」シリーズは ありがたいことに、なんと2度の完売となりました👀 たくさんの方に手に取っていただき、 心より感謝申し上げます🙇‍♀️ ...その感謝の気持ちを込めて、 クリスマスプレゼントキャンペーンの実施が決定しました!🎉 本当はELEXIAをプレゼントしたかったのですが... 完売につき、なんと会社にも在庫が残っておりません😭 そこで今回は、 at DAISYのブランドの想いがぎゅっとつまった3商品をセットにして ドドーンと100名様分をご用意いたしました!! 乾燥が気になるこれからの季節に ぜひ使っていただきたいアイテムです✨ 頑張った1年の自分へのご褒美にもぴったりです🎁 前回ご応募頂いた方はもちろん、 初めての方からのご応募もお待ちしております! ~ ブランドひとくち紹介 ~ 第8回 ASIA GOLDEN STAR AWARD 2025にて at DAISYは金賞を受賞🥇 「心肌一体」の理念から生まれたその魅力を 是非あなたの肌で体感してください✨",
-  "method_text": "応募期間📅 2026/12/4(金) ~ 2026/12/11(金)23:59 応募方法✅ 応募は2ステップ! 1. atDAISY | アットデイジー 公式Instagramアカウント 👉【@at_daisy_ 】をフォロー! 2. このキャンペーン投稿にいいね!&コメントで当選確率UP✨! 下記のどちらかの質問への回答を ぜひコメントで教えて下さい! 質問1 『あなたの毛穴ケア方法を教えてください』 例1 洗顔のときは泡でやさしく包み込むように洗っています 例2 週に1回、スペシャルケアで毛穴をすっきりさせています または 質問2 『あなたの頭皮ケア方法を教えてください』 例1 シャンプー前にブラッシングをしています 例2 お風呂で頭皮マッサージをしています 回答はどちらか一つでOK!",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-11",
-  "entry_url": "https://www.instagram.com/at_daisy_/p/Dghdm-mPAdI/",
-  "methods": [
-   "instagram"
-  ],
-  "winners": 100,
-  "value_yen": 3000,
-  "avg_value_yen": 3000,
-  "score": 12.6,
-  "excluded_reason": "",
-  "first_seen": "2026-12-11",
   "notified": false
  },
  {
@@ -1038,29 +1015,6 @@
   "notified": false
  },
  {
-  "id": "koubo:419598",
-  "url": "https://koubo.jp/contest/419598",
-  "title": "『白銀の城』リリース直前特別番組配信記念キャンペーン",
-  "organizer": "電ファミニコゲーマー",
-  "prize": "Amazonギフト券(1万円分)",
-  "content": "配信を記念して、 Amazonギフト券(1万円分)を5名様にプレゼント!",
-  "method_text": "@SilverPalace_JA @denfaminicogame をフォロー&本投稿をリポストで応募完了 締切:12月11日(金)23:59",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-11",
-  "entry_url": "https://x.com/denfaminicogame/status/2129048814703259981",
-  "methods": [
-   "x"
-  ],
-  "winners": 5,
-  "value_yen": 10000,
-  "avg_value_yen": 10000,
-  "score": 11.76,
-  "excluded_reason": "",
-  "first_seen": "2026-12-08",
-  "notified": false
- },
- {
   "id": "koubo:420761",
   "url": "https://koubo.jp/contest/420761",
   "title": "エディオンアプリを登録して 簡単応募!えらべる Pay 最大 50,000 円分が当たるキャンペーン",
@@ -1104,6 +1058,29 @@
   "score": 11.55,
   "excluded_reason": "",
   "first_seen": "2026-12-08",
+  "notified": false
+ },
+ {
+  "id": "koubo:416891",
+  "url": "https://koubo.jp/contest/416891",
+  "title": "花王トクトクフェス開催記念! フォロー&リポストキャンペーン",
+  "organizer": "株式会社レデイ薬局",
+  "prize": "花王商品詰め合わせ",
+  "content": "レデイ薬局公式X 花王トクトクフェス開催記念! フォロー&リポストキャンペーン 花王商品詰め合わせが合計20名様に当たる",
+  "method_text": "【応募方法】 1@Ladydrug_1959をフォロー 2キャンペーン投稿をリポスト 応募締切:12月15日",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-15",
+  "entry_url": "https://x.com/Ladydrug_1959/status/2128036445751279912?a=SUlvd5tCxvTcZx8onys&s=20",
+  "methods": [
+   "x"
+  ],
+  "winners": 20,
+  "value_yen": 3000,
+  "avg_value_yen": 3000,
+  "score": 11.54,
+  "excluded_reason": "",
+  "first_seen": "2026-12-03",
   "notified": false
  },
  {
@@ -1199,6 +1176,52 @@
   "notified": false
  },
  {
+  "id": "koubo:420163",
+  "url": "https://koubo.jp/contest/420163",
+  "title": "\\超豪華/クリスマスプレゼントキャンペーン",
+  "organizer": "オズモール編集部",
+  "prize": "<コレド室町>20,000円分の三井ショッピングパークアーバン・レイヤードお買物・お食事券",
+  "content": "クリスマスシーズンに向けて 毎週火曜日に、4週連続でプレゼントを実施!🎅 皆さんのご応募お待ちしております💨",
+  "method_text": "-------------応募方法-------------------------- 【Step1】 @ozmall_editors をフォロー 【Step2】こちらの投稿に「とっておき」とコメント 【Step3】届いたDMの「応募完了」ボタンをクリックして応募完了 ※DMが届かない方はフォローしているかを確認後、再度「プレゼント」とコメントしてください ■応募期間 2026年12月8日(火)10時~ 12月15日(火)9時59分まで",
+  "eligibility": "■応募条件 ・オズモール編集部公式Instagram(@ozmall_editors)をフォローの上、「#OZmallプレゼントキャンペーン」のこちらの投稿へ「とっておき」とコメント&届いたDMの「応募完了」ボタンのクリックが参加条件となります※アカウントが非公開の場合は対象外となります",
+  "registration": "不要",
+  "deadline": "2026-12-15",
+  "entry_url": "https://www.instagram.com/ozmall_editors/p/DgqxlnAoI1u/",
+  "methods": [
+   "instagram"
+  ],
+  "winners": null,
+  "value_yen": 20000,
+  "avg_value_yen": 20000,
+  "score": 11.25,
+  "excluded_reason": "",
+  "first_seen": "2026-12-09",
+  "notified": false
+ },
+ {
+  "id": "koubo:419400",
+  "url": "https://koubo.jp/contest/419400",
+  "title": "Flower Factoryプレゼントキャンペーン",
+  "organizer": "Flower Factory",
+  "prize": "ガラスドーム雪だるま+選べるBRUNOの冬家電",
+  "content": "今回は、ホリデーシーズンを彩るクリスマスアイテムと、 寒い季節を快適に過ごせる「BRUNO」の家電を セットでプレゼントいたします🎅💞",
+  "method_text": "◼️応募条件⁠ ・このアカウント【@flowerfactory_shizuoka】をフォロー⁠⁠ ・この投稿にいいね♡⁠ ・1と2どちらが欲しいかをコメント ・お届けから1ヶ月以内に、ご自身のアカウントでご紹介をいただける方優先📣 ⁠ ◼️キャンペーン期間⁠ 2026年11月13日(金)~ 12月12日(土)まで⁠ ※期間中、フォローを外さずに当選連絡を⁠お待ちください!",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-12",
+  "entry_url": "https://www.instagram.com/flowerfactory_shizuoka/p/DfrphETNP2u/",
+  "methods": [
+   "instagram"
+  ],
+  "winners": null,
+  "value_yen": 20000,
+  "avg_value_yen": 20000,
+  "score": 11.25,
+  "excluded_reason": "",
+  "first_seen": "2026-12-12",
+  "notified": false
+ },
+ {
   "id": "koubo:421250",
   "url": "https://koubo.jp/contest/421250",
   "title": "小型充電式電池リサイクルプレゼントキャンペーン2026",
@@ -1263,29 +1286,6 @@
   "value_yen": 3000,
   "avg_value_yen": 305,
   "score": 11.12,
-  "excluded_reason": "",
-  "first_seen": "2026-12-03",
-  "notified": false
- },
- {
-  "id": "koubo:416891",
-  "url": "https://koubo.jp/contest/416891",
-  "title": "花王トクトクフェス開催記念! フォロー&リポストキャンペーン",
-  "organizer": "株式会社レデイ薬局",
-  "prize": "花王商品詰め合わせ",
-  "content": "レデイ薬局公式X 花王トクトクフェス開催記念! フォロー&リポストキャンペーン 花王商品詰め合わせが合計20名様に当たる",
-  "method_text": "【応募方法】 1@Ladydrug_1959をフォロー 2キャンペーン投稿をリポスト 応募締切:12月15日",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-15",
-  "entry_url": "https://x.com/Ladydrug_1959/status/2128036445751279912?a=SUlvd5tCxvTcZx8onys&s=20",
-  "methods": [
-   "x"
-  ],
-  "winners": 20,
-  "value_yen": 3000,
-  "avg_value_yen": 3000,
-  "score": 11.04,
   "excluded_reason": "",
   "first_seen": "2026-12-03",
   "notified": false
@@ -1360,6 +1360,29 @@
   "notified": false
  },
  {
+  "id": "koubo:417591",
+  "url": "https://koubo.jp/contest/417591",
+  "title": "ニャルソックと見守りありがとうキャンペーン",
+  "organizer": "ALSOK株式会社",
+  "prize": "オリジナルQUOカードPay 10,000円分",
+  "content": "抽選でオリジナルグッズやQUOカードPay10,000円分(Wチャンス)が当たる✨ フォロー&希望する賞品を選んで投稿してね🐱",
+  "method_text": "【本キャンペーンの応募期間】 2026年11月22日(日)~ 2026年12月15日(火)23:59まで ※本キャンペーンの開始時刻は、ALSOK公式Xアカウント(@ALSOKnow)で当社が本キャンペーンを開始するポストを投稿した時からとします。 ※やむを得ない事情により、応募期間は予告なく変更する場合がございます。 【応募方法】 1.「ALSOK」公式Xアカウント(@ALSOKnow)をフォロー 2. キャンペーン対象のポストに記載されているURLをクリックして、特設ページへアクセス 3. 特設ページ内の賞品選択ボタンを選んで投稿 4. ダブルチャンスに応募する場合は、猫の写真を添付して投稿 ※複数の番号が記載されている場合は、最初に記載された番号を有効とします。 ※番号は「1」または「1」のように正しく記載してください。 ※番号の記載がない場合は、無効とさせていただきます。 ※投稿する写真は応募者本人が撮影したもの、または正当な権利を有するものに限ります。",
+  "eligibility": "・当社関係者および本キャンペーン関係者の応募はできません。 ・ご応募は日本国内に在住、かつ賞品のお届け先が日本国内の方に限らせていただきます。 ・未成年の方は、親権者が本要項に同意いただいた上で、本キャンペーンの応募をお願いいたします。 ・応募者が本要項に違反した場合は、ご応募が無効となります。",
+  "registration": "不要",
+  "deadline": "2026-12-15",
+  "entry_url": "https://alsok.ownly.jp/story/39466",
+  "methods": [
+   "x"
+  ],
+  "winners": null,
+  "value_yen": 10000,
+  "avg_value_yen": 10000,
+  "score": 10.8,
+  "excluded_reason": "",
+  "first_seen": "2026-12-08",
+  "notified": false
+ },
+ {
   "id": "koubo:419601",
   "url": "https://koubo.jp/contest/419601",
   "title": "「図書カード」1万円分プレゼントキャンペーン",
@@ -1398,29 +1421,6 @@
    "x"
   ],
   "winners": 1,
-  "value_yen": 10000,
-  "avg_value_yen": 10000,
-  "score": 10.8,
-  "excluded_reason": "",
-  "first_seen": "2026-12-09",
-  "notified": false
- },
- {
-  "id": "koubo:420357",
-  "url": "https://koubo.jp/contest/420357",
-  "title": "推しをどこまでも追いかけよう フォロー&リポストキャンペーン",
-  "organizer": "プロバスケットボールリーグ Bリーグ所属「東京サンロッカーズ」",
-  "prize": "VISAギフトカード10,000円分",
-  "content": "抽選で3️⃣名様に「VISAギフトカード10,000円分」をプレゼント🎁",
-  "method_text": "📮応募方法 1 #東京サンロッカーズ 公式Xをフォロー 2 この投稿をリポスト🔁 ⏰応募期間 12/11(金) 23:59まで!",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-11",
-  "entry_url": "https://x.com/TokyoSunrockers/status/2129848396420657338",
-  "methods": [
-   "x"
-  ],
-  "winners": null,
   "value_yen": 10000,
   "avg_value_yen": 10000,
   "score": 10.8,
@@ -1475,29 +1475,6 @@
   "notified": false
  },
  {
-  "id": "koubo:420163",
-  "url": "https://koubo.jp/contest/420163",
-  "title": "\\超豪華/クリスマスプレゼントキャンペーン",
-  "organizer": "オズモール編集部",
-  "prize": "<コレド室町>20,000円分の三井ショッピングパークアーバン・レイヤードお買物・お食事券",
-  "content": "クリスマスシーズンに向けて 毎週火曜日に、4週連続でプレゼントを実施!🎅 皆さんのご応募お待ちしております💨",
-  "method_text": "-------------応募方法-------------------------- 【Step1】 @ozmall_editors をフォロー 【Step2】こちらの投稿に「とっておき」とコメント 【Step3】届いたDMの「応募完了」ボタンをクリックして応募完了 ※DMが届かない方はフォローしているかを確認後、再度「プレゼント」とコメントしてください ■応募期間 2026年12月8日(火)10時~ 12月15日(火)9時59分まで",
-  "eligibility": "■応募条件 ・オズモール編集部公式Instagram(@ozmall_editors)をフォローの上、「#OZmallプレゼントキャンペーン」のこちらの投稿へ「とっておき」とコメント&届いたDMの「応募完了」ボタンのクリックが参加条件となります※アカウントが非公開の場合は対象外となります",
-  "registration": "不要",
-  "deadline": "2026-12-15",
-  "entry_url": "https://www.instagram.com/ozmall_editors/p/DgqxlnAoI1u/",
-  "methods": [
-   "instagram"
-  ],
-  "winners": null,
-  "value_yen": 20000,
-  "avg_value_yen": 20000,
-  "score": 10.75,
-  "excluded_reason": "",
-  "first_seen": "2026-12-09",
-  "notified": false
- },
- {
   "id": "koubo:401116",
   "url": "https://koubo.jp/contest/401116",
   "title": "アメリカンポーク100kg山分け!ごちポサンタキャンペーン",
@@ -1519,29 +1496,6 @@
   "score": 10.5,
   "excluded_reason": "",
   "first_seen": "2026-12-03",
-  "notified": false
- },
- {
-  "id": "koubo:411867",
-  "url": "https://koubo.jp/contest/411867",
-  "title": "『ON THE CORNER』情報解禁! プレゼントキャンペーン",
-  "organizer": "渋谷スペイン坂編集室",
-  "prize": "オリジナル図書カード(1万円分)",
-  "content": "デジタル全盛の時代に、あえて紙で。 渋谷スペイン坂編集室から、新しいマンガ雑誌が誕生します。 その発表を記念して、特別なプレゼントをご用意しました。 あなたの「偏愛するマンガ」を教えてください。",
-  "method_text": "公式Instagramをフォロー。 キャンペーン投稿に、あなたの「偏愛するマンガ」をコメント。",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-11",
-  "entry_url": "https://www.instagram.com/p/Df06Xm6jJ6z/",
-  "methods": [
-   "instagram"
-  ],
-  "winners": null,
-  "value_yen": 10000,
-  "avg_value_yen": 10000,
-  "score": 10.5,
-  "excluded_reason": "",
-  "first_seen": "2026-12-07",
   "notified": false
  },
  {
@@ -1611,52 +1565,6 @@
   "score": 10.48,
   "excluded_reason": "",
   "first_seen": "2026-12-09",
-  "notified": false
- },
- {
-  "id": "koubo:405346",
-  "url": "https://koubo.jp/contest/405346",
-  "title": "旅色お取り寄せグルメアワード2026プレゼントキャンペーン",
-  "organizer": "株式会社ブランジスタメディア",
-  "prize": "旅色お取り寄せグルメアワード2026受賞賞品",
-  "content": "受賞商品を総勢100名様にプレゼント♪",
-  "method_text": "STEP1 旅色お取り寄せLINE公式アカウントを友だち追加 ↓ STEP2 トーク画面で旅色お取り寄せグルメアワード2025と入力 ↓ STEP3 自動応答メッセージに従って応募を完了させよう! 旅色お取り寄せLINEのトーク画面で、指定のキーワードを入力していただくと、プレゼントキャンペーンの賞品をお選びいただけるようになります。 ※正しく入力を行うために、コピーボタンのご利用を推奨します。",
-  "eligibility": "1.応募者は、日本国内在住の方に限ります。 2.未成年の方であっても本規約の内容に保護者の方が同意された場合、応募を可能とします。 3.ご応募は、期間中何度もご応募いただけます。ただし、複数賞品に応募された場合は、応募期間中、最後に応募された賞品が抽選対象となります。 4.旅色お取り寄せ公式アカウントをブロックされますと、抽選の対象外となりますのでご注意ください。",
-  "registration": "不要",
-  "deadline": "2026-12-11",
-  "entry_url": "https://tabiiro.jp/otoriyose/topics/award_2026/",
-  "methods": [
-   "line"
-  ],
-  "winners": 100,
-  "value_yen": null,
-  "avg_value_yen": 300,
-  "score": 10.31,
-  "excluded_reason": "",
-  "first_seen": "2026-12-11",
-  "notified": false
- },
- {
-  "id": "koubo:417591",
-  "url": "https://koubo.jp/contest/417591",
-  "title": "ニャルソックと見守りありがとうキャンペーン",
-  "organizer": "ALSOK株式会社",
-  "prize": "オリジナルQUOカードPay 10,000円分",
-  "content": "抽選でオリジナルグッズやQUOカードPay10,000円分(Wチャンス)が当たる✨ フォロー&希望する賞品を選んで投稿してね🐱",
-  "method_text": "【本キャンペーンの応募期間】 2026年11月22日(日)~ 2026年12月15日(火)23:59まで ※本キャンペーンの開始時刻は、ALSOK公式Xアカウント(@ALSOKnow)で当社が本キャンペーンを開始するポストを投稿した時からとします。 ※やむを得ない事情により、応募期間は予告なく変更する場合がございます。 【応募方法】 1.「ALSOK」公式Xアカウント(@ALSOKnow)をフォロー 2. キャンペーン対象のポストに記載されているURLをクリックして、特設ページへアクセス 3. 特設ページ内の賞品選択ボタンを選んで投稿 4. ダブルチャンスに応募する場合は、猫の写真を添付して投稿 ※複数の番号が記載されている場合は、最初に記載された番号を有効とします。 ※番号は「1」または「1」のように正しく記載してください。 ※番号の記載がない場合は、無効とさせていただきます。 ※投稿する写真は応募者本人が撮影したもの、または正当な権利を有するものに限ります。",
-  "eligibility": "・当社関係者および本キャンペーン関係者の応募はできません。 ・ご応募は日本国内に在住、かつ賞品のお届け先が日本国内の方に限らせていただきます。 ・未成年の方は、親権者が本要項に同意いただいた上で、本キャンペーンの応募をお願いいたします。 ・応募者が本要項に違反した場合は、ご応募が無効となります。",
-  "registration": "不要",
-  "deadline": "2026-12-15",
-  "entry_url": "https://alsok.ownly.jp/story/39466",
-  "methods": [
-   "x"
-  ],
-  "winners": null,
-  "value_yen": 10000,
-  "avg_value_yen": 10000,
-  "score": 10.3,
-  "excluded_reason": "",
-  "first_seen": "2026-12-08",
   "notified": false
  },
  {
@@ -1843,29 +1751,6 @@
   "score": 9.92,
   "excluded_reason": "",
   "first_seen": "2026-12-08",
-  "notified": false
- },
- {
-  "id": "koubo:411676",
-  "url": "https://koubo.jp/contest/411676",
-  "title": "元気ママプレゼントキャンペーン",
-  "organizer": "株式会社YE Communications",
-  "prize": "CRAFT MISO 生糀",
-  "content": "毎日の食卓に欠かせない「みそ」は、おみそ汁はもちろん、炒め物や煮物など、日々の料理を支えてくれるお馴染みの調味料ですよね。 『CRAFT MISO 生糀』最大の魅力は、これまでのイメージを覆すフレッシュでフルーティーな味わいと、心地よくとろけるような食感!そのまま生野菜につけて食べるのはもちろん、お肉やお魚と合わせたり、いつもの味付けに使ったりとアレンジは無限大です♪ 今回は、この新感覚のみそ『CRAFT MISO 生糀 650g』を抽選で3名様にプレゼント! 野菜につけてそのまま味わったり、いつもの料理に加えたり。いつもの食卓で、みその新しい可能性を発見してみませんか?",
-  "method_text": "応募期間 2026年11月21日(土)〜2026年12月11日(金) 応募方法 プレゼント応募フォームより、必要事項を入力のうえご応募ください。",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-11",
-  "entry_url": "https://genki-mama.com/articles/kaLN3",
-  "methods": [
-   "web"
-  ],
-  "winners": 3,
-  "value_yen": 3000,
-  "avg_value_yen": 3000,
-  "score": 9.9,
-  "excluded_reason": "",
-  "first_seen": "2026-12-11",
   "notified": false
  },
  {
@@ -2378,6 +2263,29 @@
   "notified": false
  },
  {
+  "id": "koubo:421249",
+  "url": "https://koubo.jp/contest/421249",
+  "title": "クリスマスシーズンを彩るプレゼントキャンペーン",
+  "organizer": "OATアグリオ株式会社",
+  "prize": "シクラメン",
+  "content": "クリスマスシーズンを華やかに彩る「シクラメン」をプレゼント🎄✨ 美しいグラデーションと、小さな花がたくさん咲く姿が魅力のシクラメン。 厚みのある花びらで傷みにくく、長くお花を楽しめるのも特徴です。 花言葉は「遠慮」「気後れ」「内気」「はにかみ」。 お部屋に飾って、冬ならではの植物のある暮らしを楽しんでみませんか🌿",
+  "method_text": "【応募方法】 1 oat_agrio をフォロー 2 この投稿にいいね 【応募期間】 2026年12月1日(火)~12月15日(火) ※画像はイメージです。季節に合ったシクラメンをお届けします。 ※当選連絡時にフォローを外している方は対象外となります。 ※OATアグリオ公式アカウントは oat_agrio のみです。なりすましアカウントにご注意ください。 ※当選日以前にご連絡することや、カード情報をお聞きすること、URLの送付は決して行いません。",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-15",
+  "entry_url": "https://www.instagram.com/oat_agrio/p/DgZzTTYycf7/",
+  "methods": [
+   "instagram"
+  ],
+  "winners": null,
+  "value_yen": null,
+  "avg_value_yen": null,
+  "score": 7.25,
+  "excluded_reason": "",
+  "first_seen": "2026-12-10",
+  "notified": false
+ },
+ {
   "id": "koubo:416006",
   "url": "https://koubo.jp/contest/416006",
   "title": "おいしい山形12月プレゼント「やまがた庄内浜の海の幸(庄内の干物5品)」",
@@ -2493,26 +2401,26 @@
   "notified": false
  },
  {
-  "id": "koubo:421249",
-  "url": "https://koubo.jp/contest/421249",
-  "title": "クリスマスシーズンを彩るプレゼントキャンペーン",
-  "organizer": "OATアグリオ株式会社",
-  "prize": "シクラメン",
-  "content": "クリスマスシーズンを華やかに彩る「シクラメン」をプレゼント🎄✨ 美しいグラデーションと、小さな花がたくさん咲く姿が魅力のシクラメン。 厚みのある花びらで傷みにくく、長くお花を楽しめるのも特徴です。 花言葉は「遠慮」「気後れ」「内気」「はにかみ」。 お部屋に飾って、冬ならではの植物のある暮らしを楽しんでみませんか🌿",
-  "method_text": "【応募方法】 1 oat_agrio をフォロー 2 この投稿にいいね 【応募期間】 2026年12月1日(火)~12月15日(火) ※画像はイメージです。季節に合ったシクラメンをお届けします。 ※当選連絡時にフォローを外している方は対象外となります。 ※OATアグリオ公式アカウントは oat_agrio のみです。なりすましアカウントにご注意ください。 ※当選日以前にご連絡することや、カード情報をお聞きすること、URLの送付は決して行いません。",
-  "eligibility": "資格不問",
+  "id": "koubo:418214",
+  "url": "https://koubo.jp/contest/418214",
+  "title": "【BIOHEAL BOH × RAXY】プレゼントキャンペーン",
+  "organizer": "楽天グループ株式会社",
+  "prize": "プロバイオダームTM3Dリフティングクリーム50ml",
+  "content": "BIOHEAL BOH の 「プロバイオダームTM 3Dリフティングクリーム 50ml」を 抽選で毎日1名様にプレゼント!",
+  "method_text": "開催期間 2026年12月3日(木)10:00~12月12日(土)23:59 応募方法 1:応募はこちら」ボタンをクリック 2:ラッキーくじの『 Start > 』をクリック 3:当選結果発表",
+  "eligibility": "キャンペーン期間内に、以下の条件を全て満たした楽天会員の方を対象に抽選にて当選を決定いたします。 ・当キャンペーンページより応募された方 ・日本在住の方",
   "registration": "不要",
-  "deadline": "2026-12-15",
-  "entry_url": "https://www.instagram.com/oat_agrio/p/DgZzTTYycf7/",
+  "deadline": "2026-12-12",
+  "entry_url": "https://raxy.rakuten.co.jp/campaign/202612pre-biohealboh/",
   "methods": [
-   "instagram"
+   "web"
   ],
-  "winners": null,
+  "winners": 1,
   "value_yen": null,
-  "avg_value_yen": null,
-  "score": 6.75,
+  "avg_value_yen": 300,
+  "score": 6.8,
   "excluded_reason": "",
-  "first_seen": "2026-12-10",
+  "first_seen": "2026-12-12",
   "notified": false
  },
  {
@@ -2536,6 +2444,29 @@
   "score": 6.55,
   "excluded_reason": "",
   "first_seen": "2026-12-03",
+  "notified": false
+ },
+ {
+  "id": "koubo:419638",
+  "url": "https://koubo.jp/contest/419638",
+  "title": "毎月開催! プレゼントキャンペーン",
+  "organizer": "ゴルフダイジェスト",
+  "prize": "アディダスゴルフ「CLIMAWARM」の3アイテム",
+  "content": "気温が下がり、朝晩の冷え込みや冷たい風が気になる季節のゴルフでは、ウェア選びがスコアメイクを大きく左右する。暖かさを確保しつつも、スウィングを妨げない快適さが求められるからだ。今回は、肌寒いコンディションでもプレーに集中できるアディダスゴルフの「CLIMAWARM」シリーズ注目ウェア3点を抽選で3名様にプレゼント!",
+  "method_text": "【応募締め切り】2026年12月12日(土)23:59 <応募方法> ●非会員の方は、まずMyゴルフダイジェスト無料会員または有料会員にご登録ください。 ●会員登録後、上記の「プレゼントに応募する」ボタンをクリック。表示されたフォームで希望商品を選択し、「次へ」をクリック。その後、発送先の情報やアンケート項目を入力いただき、送信ボタンを押すと応募が完了します。 ●すべての項目に回答する前に「完了」ボタンを押してしまった場合、再度上記の「プレゼントに応募する」ボタンを押すと、入力されていない項目を入力できます。 ●応募フォームには、すでに過去に入力した項目につきましては反映された状態で表示されます。未入力の項目のみ回答をお願いいたします。",
+  "eligibility": "※応募にはMyゴルフダイジェスト無料会員登録が必要です",
+  "registration": "必要",
+  "deadline": "2026-12-12",
+  "entry_url": "https://my-golfdigest.jp/present/",
+  "methods": [
+   "web"
+  ],
+  "winners": 3,
+  "value_yen": null,
+  "avg_value_yen": 300,
+  "score": 6.5,
+  "excluded_reason": "",
+  "first_seen": "2026-12-12",
   "notified": false
  },
  {

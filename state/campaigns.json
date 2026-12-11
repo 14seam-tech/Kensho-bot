@@ -180,7 +180,7 @@
   "winners": 20,
   "value_yen": 3000,
   "avg_value_yen": 3000,
-  "score": 11.04,
+  "score": 11.54,
   "excluded_reason": "",
   "first_seen": "2026-12-03",
   "notified": false
@@ -1797,8 +1797,8 @@
   "winners": null,
   "value_yen": 10000,
   "avg_value_yen": 10000,
-  "score": 10.5,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-07",
   "notified": false
  },
@@ -2119,7 +2119,7 @@
   "winners": 1000,
   "value_yen": 10000,
   "avg_value_yen": 10000,
-  "score": 15.7,
+  "score": 16.2,
   "excluded_reason": "",
   "first_seen": "2026-12-08",
   "notified": false
@@ -2765,7 +2765,7 @@
   "winners": null,
   "value_yen": 10000,
   "avg_value_yen": 10000,
-  "score": 10.3,
+  "score": 10.8,
   "excluded_reason": "",
   "first_seen": "2026-12-08",
   "notified": false
@@ -2881,8 +2881,8 @@
   "winners": 5,
   "value_yen": 10000,
   "avg_value_yen": 10000,
-  "score": 11.76,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-08",
   "notified": false
  },
@@ -3020,7 +3020,7 @@
   "winners": null,
   "value_yen": 20000,
   "avg_value_yen": 20000,
-  "score": 10.75,
+  "score": 11.25,
   "excluded_reason": "",
   "first_seen": "2026-12-09",
   "notified": false
@@ -3597,8 +3597,8 @@
   "winners": null,
   "value_yen": 10000,
   "avg_value_yen": 10000,
-  "score": 10.8,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-09",
   "notified": false
  },
@@ -3735,7 +3735,7 @@
   "winners": null,
   "value_yen": null,
   "avg_value_yen": null,
-  "score": 6.75,
+  "score": 7.25,
   "excluded_reason": "",
   "first_seen": "2026-12-10",
   "notified": false
@@ -3827,8 +3827,8 @@
   "winners": 100,
   "value_yen": null,
   "avg_value_yen": 300,
-  "score": 10.31,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-11",
   "notified": false
  },
@@ -3850,8 +3850,8 @@
   "winners": 3,
   "value_yen": 3000,
   "avg_value_yen": 3000,
-  "score": 9.9,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-11",
   "notified": false
  },
@@ -3873,7 +3873,7 @@
   "winners": 20,
   "value_yen": 20000,
   "avg_value_yen": 20000,
-  "score": 12.8,
+  "score": 13.3,
   "excluded_reason": "",
   "first_seen": "2026-12-11",
   "notified": false
@@ -4011,8 +4011,8 @@
   "winners": 100,
   "value_yen": 3000,
   "avg_value_yen": 3000,
-  "score": 12.6,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-11",
   "notified": false
  },
@@ -4153,6 +4153,75 @@
   "score": -1.0,
   "excluded_reason": "除外ワード: 作品",
   "first_seen": "2026-12-11",
+  "notified": false
+ },
+ "koubo:418214": {
+  "id": "koubo:418214",
+  "url": "https://koubo.jp/contest/418214",
+  "title": "【BIOHEAL BOH × RAXY】プレゼントキャンペーン",
+  "organizer": "楽天グループ株式会社",
+  "prize": "プロバイオダームTM3Dリフティングクリーム50ml",
+  "content": "BIOHEAL BOH の 「プロバイオダームTM 3Dリフティングクリーム 50ml」を 抽選で毎日1名様にプレゼント!",
+  "method_text": "開催期間 2026年12月3日(木)10:00~12月12日(土)23:59 応募方法 1:応募はこちら」ボタンをクリック 2:ラッキーくじの『 Start > 』をクリック 3:当選結果発表",
+  "eligibility": "キャンペーン期間内に、以下の条件を全て満たした楽天会員の方を対象に抽選にて当選を決定いたします。 ・当キャンペーンページより応募された方 ・日本在住の方",
+  "registration": "不要",
+  "deadline": "2026-12-12",
+  "entry_url": "https://raxy.rakuten.co.jp/campaign/202612pre-biohealboh/",
+  "methods": [
+   "web"
+  ],
+  "winners": 1,
+  "value_yen": null,
+  "avg_value_yen": 300,
+  "score": 6.8,
+  "excluded_reason": "",
+  "first_seen": "2026-12-12",
+  "notified": false
+ },
+ "koubo:419400": {
+  "id": "koubo:419400",
+  "url": "https://koubo.jp/contest/419400",
+  "title": "Flower Factoryプレゼントキャンペーン",
+  "organizer": "Flower Factory",
+  "prize": "ガラスドーム雪だるま+選べるBRUNOの冬家電",
+  "content": "今回は、ホリデーシーズンを彩るクリスマスアイテムと、 寒い季節を快適に過ごせる「BRUNO」の家電を セットでプレゼントいたします🎅💞",
+  "method_text": "◼️応募条件⁠ ・このアカウント【@flowerfactory_shizuoka】をフォロー⁠⁠ ・この投稿にいいね♡⁠ ・1と2どちらが欲しいかをコメント ・お届けから1ヶ月以内に、ご自身のアカウントでご紹介をいただける方優先📣 ⁠ ◼️キャンペーン期間⁠ 2026年11月13日(金)~ 12月12日(土)まで⁠ ※期間中、フォローを外さずに当選連絡を⁠お待ちください!",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-12",
+  "entry_url": "https://www.instagram.com/flowerfactory_shizuoka/p/DfrphETNP2u/",
+  "methods": [
+   "instagram"
+  ],
+  "winners": null,
+  "value_yen": 20000,
+  "avg_value_yen": 20000,
+  "score": 11.25,
+  "excluded_reason": "",
+  "first_seen": "2026-12-12",
+  "notified": false
+ },
+ "koubo:419638": {
+  "id": "koubo:419638",
+  "url": "https://koubo.jp/contest/419638",
+  "title": "毎月開催! プレゼントキャンペーン",
+  "organizer": "ゴルフダイジェスト",
+  "prize": "アディダスゴルフ「CLIMAWARM」の3アイテム",
+  "content": "気温が下がり、朝晩の冷え込みや冷たい風が気になる季節のゴルフでは、ウェア選びがスコアメイクを大きく左右する。暖かさを確保しつつも、スウィングを妨げない快適さが求められるからだ。今回は、肌寒いコンディションでもプレーに集中できるアディダスゴルフの「CLIMAWARM」シリーズ注目ウェア3点を抽選で3名様にプレゼント!",
+  "method_text": "【応募締め切り】2026年12月12日(土)23:59 <応募方法> ●非会員の方は、まずMyゴルフダイジェスト無料会員または有料会員にご登録ください。 ●会員登録後、上記の「プレゼントに応募する」ボタンをクリック。表示されたフォームで希望商品を選択し、「次へ」をクリック。その後、発送先の情報やアンケート項目を入力いただき、送信ボタンを押すと応募が完了します。 ●すべての項目に回答する前に「完了」ボタンを押してしまった場合、再度上記の「プレゼントに応募する」ボタンを押すと、入力されていない項目を入力できます。 ●応募フォームには、すでに過去に入力した項目につきましては反映された状態で表示されます。未入力の項目のみ回答をお願いいたします。",
+  "eligibility": "※応募にはMyゴルフダイジェスト無料会員登録が必要です",
+  "registration": "必要",
+  "deadline": "2026-12-12",
+  "entry_url": "https://my-golfdigest.jp/present/",
+  "methods": [
+   "web"
+  ],
+  "winners": 3,
+  "value_yen": null,
+  "avg_value_yen": 300,
+  "score": 6.5,
+  "excluded_reason": "",
+  "first_seen": "2026-12-12",
   "notified": false
  }
 }
