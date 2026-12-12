@@ -17,7 +17,7 @@
   "winners": 7000,
   "value_yen": 10000,
   "avg_value_yen": 10000,
-  "score": 17.39,
+  "score": 17.89,
   "excluded_reason": "",
   "first_seen": "2026-12-08",
   "notified": false
@@ -276,6 +276,29 @@
   "notified": false
  },
  {
+  "id": "koubo:421513",
+  "url": "https://koubo.jp/contest/421513",
+  "title": "リリコレ始動キャンペーン",
+  "organizer": "リリコレ",
+  "prize": "Amazonギフトカード番号10,000円分",
+  "content": "その場でAmazonギフトカード番号が 【999名】に当たるチャンス!",
+  "method_text": "▼参加方法 1@Relecolle_STAFF をフォロー 2本投稿をリポスト 3ツリー投稿にあるURLから結果を確認 応募期限:12/16(水) 16:59まで",
+  "eligibility": "本キャンペーンへのご応募には、Xへの登録(無料)が必要です。X連携して、「 @Relecolle_STAFF 」をフォローしたのち、指定の投稿をリポストすることで応募可能になります。複数のXアカウントで応募された場合、当選資格を無効とさせていただきます。景品の発送先は日本国内に限らせていただきますので、日本国内で賞品を受け取れる方のみご応募ください。未成年の方は、親権者の方が応募規約に同意いただいた上でキャンペーンの応募をお願いいたします。",
+  "registration": "不要",
+  "deadline": "2026-12-16",
+  "entry_url": "https://x.com/Relecolle_STAFF/status/2130603364132299135",
+  "methods": [
+   "x"
+  ],
+  "winners": 999,
+  "value_yen": 10000,
+  "avg_value_yen": 1000,
+  "score": 13.7,
+  "excluded_reason": "",
+  "first_seen": "2026-12-11",
+  "notified": false
+ },
+ {
   "id": "koubo:409828",
   "url": "https://koubo.jp/contest/409828",
   "title": "送って当たる!総額100万円年賀状お年玉キャンペーン",
@@ -386,29 +409,6 @@
   "value_yen": 20000,
   "avg_value_yen": 20000,
   "score": 13.3,
-  "excluded_reason": "",
-  "first_seen": "2026-12-11",
-  "notified": false
- },
- {
-  "id": "koubo:421513",
-  "url": "https://koubo.jp/contest/421513",
-  "title": "リリコレ始動キャンペーン",
-  "organizer": "リリコレ",
-  "prize": "Amazonギフトカード番号10,000円分",
-  "content": "その場でAmazonギフトカード番号が 【999名】に当たるチャンス!",
-  "method_text": "▼参加方法 1@Relecolle_STAFF をフォロー 2本投稿をリポスト 3ツリー投稿にあるURLから結果を確認 応募期限:12/16(水) 16:59まで",
-  "eligibility": "本キャンペーンへのご応募には、Xへの登録(無料)が必要です。X連携して、「 @Relecolle_STAFF 」をフォローしたのち、指定の投稿をリポストすることで応募可能になります。複数のXアカウントで応募された場合、当選資格を無効とさせていただきます。景品の発送先は日本国内に限らせていただきますので、日本国内で賞品を受け取れる方のみご応募ください。未成年の方は、親権者の方が応募規約に同意いただいた上でキャンペーンの応募をお願いいたします。",
-  "registration": "不要",
-  "deadline": "2026-12-16",
-  "entry_url": "https://x.com/Relecolle_STAFF/status/2130603364132299135",
-  "methods": [
-   "x"
-  ],
-  "winners": 999,
-  "value_yen": 10000,
-  "avg_value_yen": 1000,
-  "score": 13.2,
   "excluded_reason": "",
   "first_seen": "2026-12-11",
   "notified": false
@@ -1199,29 +1199,6 @@
   "notified": false
  },
  {
-  "id": "koubo:419400",
-  "url": "https://koubo.jp/contest/419400",
-  "title": "Flower Factoryプレゼントキャンペーン",
-  "organizer": "Flower Factory",
-  "prize": "ガラスドーム雪だるま+選べるBRUNOの冬家電",
-  "content": "今回は、ホリデーシーズンを彩るクリスマスアイテムと、 寒い季節を快適に過ごせる「BRUNO」の家電を セットでプレゼントいたします🎅💞",
-  "method_text": "◼️応募条件⁠ ・このアカウント【@flowerfactory_shizuoka】をフォロー⁠⁠ ・この投稿にいいね♡⁠ ・1と2どちらが欲しいかをコメント ・お届けから1ヶ月以内に、ご自身のアカウントでご紹介をいただける方優先📣 ⁠ ◼️キャンペーン期間⁠ 2026年11月13日(金)~ 12月12日(土)まで⁠ ※期間中、フォローを外さずに当選連絡を⁠お待ちください!",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-12",
-  "entry_url": "https://www.instagram.com/flowerfactory_shizuoka/p/DfrphETNP2u/",
-  "methods": [
-   "instagram"
-  ],
-  "winners": null,
-  "value_yen": 20000,
-  "avg_value_yen": 20000,
-  "score": 11.25,
-  "excluded_reason": "",
-  "first_seen": "2026-12-12",
-  "notified": false
- },
- {
   "id": "koubo:421250",
   "url": "https://koubo.jp/contest/421250",
   "title": "小型充電式電池リサイクルプレゼントキャンペーン2026",
@@ -1565,6 +1542,29 @@
   "score": 10.48,
   "excluded_reason": "",
   "first_seen": "2026-12-09",
+  "notified": false
+ },
+ {
+  "id": "koubo:401999",
+  "url": "https://koubo.jp/contest/401999",
+  "title": "2026クリスマスコフレ&限定品プレゼントキャンペーン",
+  "organizer": "美的.com",
+  "prize": "アイプチ ひとえ・奥ぶたえ用カーラー スターリットブルー ほか",
+  "content": "今年もこの季節がやってきました! 『美的』『美的.com』あわせて計274名に豪華プレゼントが当たるチャンス! 応募締め切りは12月13日(日)まで。この機会を見逃さないように、ぜひ応募して♪※応募は全商品の中から1商品のみの選択となります。",
+  "method_text": "締め切り 2026年12月13日(日)23:59 応募方法 主催者WEBサイトの応募フォームより、必要事項を入力の上ご応募下さい https://form.id.shogakukan.co.jp/forms/19515/gate ※応募には小学館IDでのログインが必要です。",
+  "eligibility": "応募には小学館IDでのログインが必要です。",
+  "registration": "必要",
+  "deadline": "2026-12-13",
+  "entry_url": "https://www.biteki.com/3081527/",
+  "methods": [
+   "web"
+  ],
+  "winners": 274,
+  "value_yen": null,
+  "avg_value_yen": 300,
+  "score": 10.38,
+  "excluded_reason": "",
+  "first_seen": "2026-12-13",
   "notified": false
  },
  {
@@ -2401,29 +2401,6 @@
   "notified": false
  },
  {
-  "id": "koubo:418214",
-  "url": "https://koubo.jp/contest/418214",
-  "title": "【BIOHEAL BOH × RAXY】プレゼントキャンペーン",
-  "organizer": "楽天グループ株式会社",
-  "prize": "プロバイオダームTM3Dリフティングクリーム50ml",
-  "content": "BIOHEAL BOH の 「プロバイオダームTM 3Dリフティングクリーム 50ml」を 抽選で毎日1名様にプレゼント!",
-  "method_text": "開催期間 2026年12月3日(木)10:00~12月12日(土)23:59 応募方法 1:応募はこちら」ボタンをクリック 2:ラッキーくじの『 Start > 』をクリック 3:当選結果発表",
-  "eligibility": "キャンペーン期間内に、以下の条件を全て満たした楽天会員の方を対象に抽選にて当選を決定いたします。 ・当キャンペーンページより応募された方 ・日本在住の方",
-  "registration": "不要",
-  "deadline": "2026-12-12",
-  "entry_url": "https://raxy.rakuten.co.jp/campaign/202612pre-biohealboh/",
-  "methods": [
-   "web"
-  ],
-  "winners": 1,
-  "value_yen": null,
-  "avg_value_yen": 300,
-  "score": 6.8,
-  "excluded_reason": "",
-  "first_seen": "2026-12-12",
-  "notified": false
- },
- {
   "id": "koubo:399664",
   "url": "https://koubo.jp/contest/399664",
   "title": "タマホーム プレゼントキャンペーン 第64弾",
@@ -2444,29 +2421,6 @@
   "score": 6.55,
   "excluded_reason": "",
   "first_seen": "2026-12-03",
-  "notified": false
- },
- {
-  "id": "koubo:419638",
-  "url": "https://koubo.jp/contest/419638",
-  "title": "毎月開催! プレゼントキャンペーン",
-  "organizer": "ゴルフダイジェスト",
-  "prize": "アディダスゴルフ「CLIMAWARM」の3アイテム",
-  "content": "気温が下がり、朝晩の冷え込みや冷たい風が気になる季節のゴルフでは、ウェア選びがスコアメイクを大きく左右する。暖かさを確保しつつも、スウィングを妨げない快適さが求められるからだ。今回は、肌寒いコンディションでもプレーに集中できるアディダスゴルフの「CLIMAWARM」シリーズ注目ウェア3点を抽選で3名様にプレゼント!",
-  "method_text": "【応募締め切り】2026年12月12日(土)23:59 <応募方法> ●非会員の方は、まずMyゴルフダイジェスト無料会員または有料会員にご登録ください。 ●会員登録後、上記の「プレゼントに応募する」ボタンをクリック。表示されたフォームで希望商品を選択し、「次へ」をクリック。その後、発送先の情報やアンケート項目を入力いただき、送信ボタンを押すと応募が完了します。 ●すべての項目に回答する前に「完了」ボタンを押してしまった場合、再度上記の「プレゼントに応募する」ボタンを押すと、入力されていない項目を入力できます。 ●応募フォームには、すでに過去に入力した項目につきましては反映された状態で表示されます。未入力の項目のみ回答をお願いいたします。",
-  "eligibility": "※応募にはMyゴルフダイジェスト無料会員登録が必要です",
-  "registration": "必要",
-  "deadline": "2026-12-12",
-  "entry_url": "https://my-golfdigest.jp/present/",
-  "methods": [
-   "web"
-  ],
-  "winners": 3,
-  "value_yen": null,
-  "avg_value_yen": 300,
-  "score": 6.5,
-  "excluded_reason": "",
-  "first_seen": "2026-12-12",
   "notified": false
  },
  {

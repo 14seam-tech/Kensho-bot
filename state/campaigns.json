@@ -2742,7 +2742,7 @@
   "winners": 7000,
   "value_yen": 10000,
   "avg_value_yen": 10000,
-  "score": 17.39,
+  "score": 17.89,
   "excluded_reason": "",
   "first_seen": "2026-12-08",
   "notified": false
@@ -3988,7 +3988,7 @@
   "winners": 999,
   "value_yen": 10000,
   "avg_value_yen": 1000,
-  "score": 13.2,
+  "score": 13.7,
   "excluded_reason": "",
   "first_seen": "2026-12-11",
   "notified": false
@@ -4173,8 +4173,8 @@
   "winners": 1,
   "value_yen": null,
   "avg_value_yen": 300,
-  "score": 6.8,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-12",
   "notified": false
  },
@@ -4196,8 +4196,8 @@
   "winners": null,
   "value_yen": 20000,
   "avg_value_yen": 20000,
-  "score": 11.25,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-12",
   "notified": false
  },
@@ -4219,9 +4219,56 @@
   "winners": 3,
   "value_yen": null,
   "avg_value_yen": 300,
-  "score": 6.5,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-12",
+  "notified": false
+ },
+ "koubo:391319": {
+  "id": "koubo:391319",
+  "url": "https://koubo.jp/contest/391319",
+  "title": "ダンディーQUOカードプレゼントキャンペーン",
+  "organizer": "フタバ食品株式会社",
+  "prize": "ダンディーチョコレート オリジナルQUOカード 1,000円分 抽選で500名様",
+  "content": "期間中、キャンペーンサイトにて、必要事項を入力しご応募ください。抽選で500名様にオリジナルデザインQUOカード1,000円分が当たります。 応募期間:2026年10月13日(火)10:00~2026年12月13日(日) 23:59まで ~さらに同時開催!!「#ダンディーメンディー踊ってみた投稿キャンペーン」 ダンディーメンディーダンス動画を投稿してくれた方の中から 10名様にダンディーチョコレートを5個プレゼント!! 応募締切:11月13日(金)23:59まで",
+  "method_text": "期間中、キャンペーンサイトにて、必要事項(1氏名(フリガナ)、2郵便番号、3住所、4電話番号、5メールアドレス、6性別、7年齢)を入力しご応募ください。 ~同時開催!!#ダンディーメンディー踊ってみた投稿キャンペーン 〈応募方法〉 1フタバ食品公式InstagramもしくはTikTokアカウントをフォロー 2#ダンディーメンディー踊ってみた と@futabafoodsをつけてダンス動画を投稿",
+  "eligibility": "●ご応募はご本人限りとさせていただきます。 ●日本国内に在住の方で、且つ賞品のお届け先が日本国内の方に限らせていただきます。 ●フタバ食品の社員および関係者の応募はできません。",
+  "registration": "不要",
+  "deadline": "2026-12-13",
+  "entry_url": "https://www.bakizaku-dandy.jp/",
+  "methods": [
+   "instagram",
+   "postcard"
+  ],
+  "winners": 1010,
+  "value_yen": 1000,
+  "avg_value_yen": 313,
+  "score": -1.0,
+  "excluded_reason": "除外ワード: 動画を投稿",
+  "first_seen": "2026-12-13",
+  "notified": false
+ },
+ "koubo:401999": {
+  "id": "koubo:401999",
+  "url": "https://koubo.jp/contest/401999",
+  "title": "2026クリスマスコフレ&限定品プレゼントキャンペーン",
+  "organizer": "美的.com",
+  "prize": "アイプチ ひとえ・奥ぶたえ用カーラー スターリットブルー ほか",
+  "content": "今年もこの季節がやってきました! 『美的』『美的.com』あわせて計274名に豪華プレゼントが当たるチャンス! 応募締め切りは12月13日(日)まで。この機会を見逃さないように、ぜひ応募して♪※応募は全商品の中から1商品のみの選択となります。",
+  "method_text": "締め切り 2026年12月13日(日)23:59 応募方法 主催者WEBサイトの応募フォームより、必要事項を入力の上ご応募下さい https://form.id.shogakukan.co.jp/forms/19515/gate ※応募には小学館IDでのログインが必要です。",
+  "eligibility": "応募には小学館IDでのログインが必要です。",
+  "registration": "必要",
+  "deadline": "2026-12-13",
+  "entry_url": "https://www.biteki.com/3081527/",
+  "methods": [
+   "web"
+  ],
+  "winners": 274,
+  "value_yen": null,
+  "avg_value_yen": 300,
+  "score": 10.38,
+  "excluded_reason": "",
+  "first_seen": "2026-12-13",
   "notified": false
  }
 }
