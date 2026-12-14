@@ -63,8 +63,8 @@
   "winners": 100,
   "value_yen": 3000,
   "avg_value_yen": 3000,
-  "score": 12.6,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-03",
   "notified": false
  },
@@ -318,7 +318,7 @@
   "winners": null,
   "value_yen": null,
   "avg_value_yen": null,
-  "score": 7.05,
+  "score": 7.55,
   "excluded_reason": "",
   "first_seen": "2026-12-03",
   "notified": false
@@ -341,8 +341,8 @@
   "winners": null,
   "value_yen": null,
   "avg_value_yen": null,
-  "score": 7.55,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-03",
   "notified": false
  },
@@ -2142,8 +2142,8 @@
   "winners": 2,
   "value_yen": null,
   "avg_value_yen": 300,
-  "score": 7.05,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-08",
   "notified": false
  },
@@ -2350,8 +2350,8 @@
   "winners": null,
   "value_yen": 1000,
   "avg_value_yen": 1000,
-  "score": 8.3,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-08",
   "notified": false
  },
@@ -2719,7 +2719,7 @@
   "winners": 10,
   "value_yen": 10000,
   "avg_value_yen": 10000,
-  "score": 11.78,
+  "score": 12.28,
   "excluded_reason": "",
   "first_seen": "2026-12-08",
   "notified": false
@@ -2789,8 +2789,8 @@
   "winners": 16,
   "value_yen": null,
   "avg_value_yen": 300,
-  "score": 8.86,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-08",
   "notified": false
  },
@@ -3043,8 +3043,8 @@
   "winners": 50,
   "value_yen": null,
   "avg_value_yen": 300,
-  "score": 9.51,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-09",
   "notified": false
  },
@@ -3459,8 +3459,8 @@
   "winners": 1,
   "value_yen": 10000,
   "avg_value_yen": 10000,
-  "score": 10.8,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-09",
   "notified": false
  },
@@ -4151,7 +4151,7 @@
   "value_yen": 10000,
   "avg_value_yen": 10000,
   "score": -1.0,
-  "excluded_reason": "除外ワード: 作品",
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-11",
   "notified": false
  },
@@ -4290,8 +4290,8 @@
   "winners": 120,
   "value_yen": null,
   "avg_value_yen": 300,
-  "score": 10.16,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-14",
   "notified": false
  },
@@ -4313,8 +4313,8 @@
   "winners": null,
   "value_yen": 50000,
   "avg_value_yen": 50000,
-  "score": 12.15,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-14",
   "notified": false
  },
@@ -4337,7 +4337,7 @@
   "value_yen": 3000,
   "avg_value_yen": 3000,
   "score": -1.0,
-  "excluded_reason": "除外ワード: 作品",
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-14",
   "notified": false
  },
@@ -4359,8 +4359,8 @@
   "winners": 131,
   "value_yen": 50000,
   "avg_value_yen": 50000,
-  "score": 15.79,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-14",
   "notified": false
  },
@@ -4382,8 +4382,8 @@
   "winners": null,
   "value_yen": 50000,
   "avg_value_yen": 50000,
-  "score": 11.65,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-14",
   "notified": false
  },
@@ -4409,6 +4409,75 @@
   "score": 9.11,
   "excluded_reason": "",
   "first_seen": "2026-12-14",
+  "notified": false
+ },
+ "koubo:380809": {
+  "id": "koubo:380809",
+  "url": "https://koubo.jp/contest/380809",
+  "title": "FANCL お気に入り登録でプレゼントキャンペーン!",
+  "organizer": "FANCL",
+  "prize": "お気に入り登録した賞品2点",
+  "content": "新たに3賞品以上お気に入り登録で、抽選でお気に入り賞品から2品プレゼントいたします。",
+  "method_text": "参加手順 1:Webサイトまたはアプリよりお気に入り登録 2:メールマガジンの送付を希望にするに設定",
+  "eligibility": "メールマガジンの送付を希望するがエントリーの条件です",
+  "registration": "必要",
+  "deadline": "2026-12-15",
+  "entry_url": "https://www.fancl.co.jp/service/favorite/index.html",
+  "methods": [
+   "web"
+  ],
+  "winners": null,
+  "value_yen": null,
+  "avg_value_yen": null,
+  "score": 6.65,
+  "excluded_reason": "",
+  "first_seen": "2026-12-15",
+  "notified": false
+ },
+ "koubo:396397": {
+  "id": "koubo:396397",
+  "url": "https://koubo.jp/contest/396397",
+  "title": "【無料試泊会】アパホテル〈渋谷駅前〉無料試泊会開催",
+  "organizer": "アパホテル",
+  "prize": "アパホテル〈渋谷駅前〉無料試泊ご招待",
+  "content": "応募者の中から抽選で最大300名様を御招待します。さらに、アパアプリから応募いただくと、次回予約時に使える「100ポイントクーポン」をもれなくプレゼント! ※クーポンは、当選発表後1週間以内にマイページにてご確認いただけます。",
+  "method_text": "【応募期間】2026年10月27日(火)~12月15日(火)24:00締切 【応募方法】応募フォームより必要事項を記入の上、ご応募ください。",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-15",
+  "entry_url": "https://www.apahotel.com/news/detail/38401/",
+  "methods": [
+   "web"
+  ],
+  "winners": 300,
+  "value_yen": 300,
+  "avg_value_yen": 300,
+  "score": 11.15,
+  "excluded_reason": "",
+  "first_seen": "2026-12-15",
+  "notified": false
+ },
+ "koubo:399505": {
+  "id": "koubo:399505",
+  "url": "https://koubo.jp/contest/399505",
+  "title": "星野リゾートグループ温泉旅館ブランド『界 仙石原」宿泊券プレゼントキャンペーン",
+  "organizer": "GLOW(グロー)",
+  "prize": "星野リゾートグループ温泉旅館ブランド『界 仙石原」の一泊夕朝食付き宿泊券",
+  "content": "星野リゾートグループ温泉旅館ブランド『界 仙石原」の一泊夕朝食付き宿泊券を1組2名様にプレゼント!✨ ■界 仙石原で過ごせるのは「仙石原アトリエの間」 古くから別荘地と知られる仙石原ではアートとの縁が深く、客室はもちろん、館内のいたるところでアートに出会うことができます。さらに、雄大な山々を望める贅沢な客室露天風呂も♨️ ■ 心身をじんわりほぐす名湯「大涌谷温泉」の大浴場 ■ 美しい器と五感で愉しむ美食体験🥢 夕食は器や提供方法に趣向を凝らし、「アトリエ温泉旅館」というテーマの一端を感じることのできる会席料理を味わえます。朝食は山の幸と海の幸を堪能できる和食膳をご用意。 ■自分だけの手ぬぐいを作れるご当地楽体験も🎨 これらを全て体験できる限定の宿泊券をお届けします🎫 ご応募は、GLOW公式インスタグラム( @glow_tkj )を「フォロー」とこの投稿への「いいね!」で完了。みなさまのご応募お待ちしております💌",
+  "method_text": "【応募方法】 ☑本アカウント( @glow_tkj)をフォロー ☑この投稿にいいね! 【応募期間】 2026年 10月15日(木)から2026年11月15日(日)23:59まで",
+  "eligibility": "☑注意事項にご同意いただいた方",
+  "registration": "不要",
+  "deadline": "2026-12-15",
+  "entry_url": "https://www.instagram.com/glow_tkj/p/DegsaxAB8Wr/",
+  "methods": [
+   "instagram"
+  ],
+  "winners": 1,
+  "value_yen": 50000,
+  "avg_value_yen": 50000,
+  "score": 12.25,
+  "excluded_reason": "",
+  "first_seen": "2026-12-15",
   "notified": false
  }
 }

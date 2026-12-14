@@ -46,29 +46,6 @@
   "notified": false
  },
  {
-  "id": "koubo:407254",
-  "url": "https://koubo.jp/contest/407254",
-  "title": "クイズで旅する シンガポールキャンペーン",
-  "organizer": "株式会社ローソンエンタテインメント",
-  "prize": "マリーナベイ・サンズ宿泊券(ペア1組)",
-  "content": "イズに正解者した方の中から抽選で合計130名様に、 「マリーナベイ・サンズ」宿泊券をはじめとした こだわりセレクトグッズをプレゼント! 応募期間 2026年11月5日(木)~12月14日(月)",
-  "method_text": "応募期間 2026年11月5日(木)~12月14日(月) 応募方法 キャンペーンページからクイズに回答しエントリーしてください。応募条件を満たした方の中から抽選で賞品をプレゼントします。",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-14",
-  "entry_url": "https://tour.l-tike.com/contents/campaign/singaporeair_campaign2/",
-  "methods": [
-   "web"
-  ],
-  "winners": 131,
-  "value_yen": 50000,
-  "avg_value_yen": 50000,
-  "score": 15.79,
-  "excluded_reason": "",
-  "first_seen": "2026-12-14",
-  "notified": false
- },
- {
   "id": "koubo:410422",
   "url": "https://koubo.jp/contest/410422",
   "title": "#いい人生のそばにInstagram投稿キャンペーン",
@@ -460,29 +437,6 @@
   "notified": false
  },
  {
-  "id": "koubo:411214",
-  "url": "https://koubo.jp/contest/411214",
-  "title": "「ちょっと贅沢な珈琲店®」CM登場グッズが当たる!フォロー&コメントキャンペーン",
-  "organizer": "味の素AGF",
-  "prize": "V60耐熱ガラス透過ドリッパー オリーブウッド 02 (大沢たかおさんサイン入り)など",
-  "content": "\\☕✨いつもの毎日に、ちょっと贅沢な一杯を。✨☕/ 「ちょっと贅沢な珈琲店®」のCMに登場した豪華賞品が合計100名様に当たります!🎉 A賞は毎日のコーヒータイムをちょっと贅沢にする、 NIKKO アメリカンコーヒーカップ&ソーサーと、 HARIO V60耐熱ガラス透過ドリッパー オリーブウッド 02をセットにしてお届けします✨ なんと...!👀 HARIO V60透過ドリッパーは「大沢たかお」さんのサイン入り😍✨ 「ちょっと贅沢な珈琲店®」を楽しみたいシーンをコメントして応募してくださいね☕ とっておきのセットでぜひ贅沢な1杯をお楽しみください✨ たくさんのご応募をお待ちしています🥰",
-  "method_text": "1味の素AGF【公式】Instagramアカウントをフォロー(@agf.jp_official) 2キャンペーン投稿にコメントをすると応募完了。",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-14",
-  "entry_url": "https://www.instagram.com/p/Df6tWiSnLuk/",
-  "methods": [
-   "instagram"
-  ],
-  "winners": 100,
-  "value_yen": 3000,
-  "avg_value_yen": 3000,
-  "score": 12.6,
-  "excluded_reason": "",
-  "first_seen": "2026-12-03",
-  "notified": false
- },
- {
   "id": "koubo:420322",
   "url": "https://koubo.jp/contest/420322",
   "title": "アセットマネジメントOne会社設立10周年キャンペーン",
@@ -623,6 +577,52 @@
   "notified": false
  },
  {
+  "id": "koubo:419604",
+  "url": "https://koubo.jp/contest/419604",
+  "title": "「組織を守るセキュリティの心がけ」キャンペーン",
+  "organizer": "三菱電機デジタルイノベーション株式会社",
+  "prize": "Amazonギフトカード 1万円分",
+  "content": "Amazonギフトカード1万円分を10名様にプレゼント!",
+  "method_text": "【応募方法】 1 @medigital_offcl をフォロー 2 あなたの「守りの心がけ」を1行添えて、この投稿を引用リポスト 3 抽選結果が自動リプライですぐに届く!",
+  "eligibility": "日本国内にお住まいの方に限ります。",
+  "registration": "不要",
+  "deadline": "2026-12-18",
+  "entry_url": "https://x.com/medigital_offcl/status/2129002816760844317",
+  "methods": [
+   "x"
+  ],
+  "winners": 10,
+  "value_yen": 10000,
+  "avg_value_yen": 10000,
+  "score": 12.28,
+  "excluded_reason": "",
+  "first_seen": "2026-12-08",
+  "notified": false
+ },
+ {
+  "id": "koubo:399505",
+  "url": "https://koubo.jp/contest/399505",
+  "title": "星野リゾートグループ温泉旅館ブランド『界 仙石原」宿泊券プレゼントキャンペーン",
+  "organizer": "GLOW(グロー)",
+  "prize": "星野リゾートグループ温泉旅館ブランド『界 仙石原」の一泊夕朝食付き宿泊券",
+  "content": "星野リゾートグループ温泉旅館ブランド『界 仙石原」の一泊夕朝食付き宿泊券を1組2名様にプレゼント!✨ ■界 仙石原で過ごせるのは「仙石原アトリエの間」 古くから別荘地と知られる仙石原ではアートとの縁が深く、客室はもちろん、館内のいたるところでアートに出会うことができます。さらに、雄大な山々を望める贅沢な客室露天風呂も♨️ ■ 心身をじんわりほぐす名湯「大涌谷温泉」の大浴場 ■ 美しい器と五感で愉しむ美食体験🥢 夕食は器や提供方法に趣向を凝らし、「アトリエ温泉旅館」というテーマの一端を感じることのできる会席料理を味わえます。朝食は山の幸と海の幸を堪能できる和食膳をご用意。 ■自分だけの手ぬぐいを作れるご当地楽体験も🎨 これらを全て体験できる限定の宿泊券をお届けします🎫 ご応募は、GLOW公式インスタグラム( @glow_tkj )を「フォロー」とこの投稿への「いいね!」で完了。みなさまのご応募お待ちしております💌",
+  "method_text": "【応募方法】 ☑本アカウント( @glow_tkj)をフォロー ☑この投稿にいいね! 【応募期間】 2026年 10月15日(木)から2026年11月15日(日)23:59まで",
+  "eligibility": "☑注意事項にご同意いただいた方",
+  "registration": "不要",
+  "deadline": "2026-12-15",
+  "entry_url": "https://www.instagram.com/glow_tkj/p/DegsaxAB8Wr/",
+  "methods": [
+   "instagram"
+  ],
+  "winners": 1,
+  "value_yen": 50000,
+  "avg_value_yen": 50000,
+  "score": 12.25,
+  "excluded_reason": "",
+  "first_seen": "2026-12-15",
+  "notified": false
+ },
+ {
   "id": "koubo:414913",
   "url": "https://koubo.jp/contest/414913",
   "title": "やよい軒「年末の福袋感謝祭」",
@@ -643,29 +643,6 @@
   "score": 12.24,
   "excluded_reason": "",
   "first_seen": "2026-12-03",
-  "notified": false
- },
- {
-  "id": "koubo:401996",
-  "url": "https://koubo.jp/contest/401996",
-  "title": "エクス新製品リリース記念キャンペーン",
-  "organizer": "株式会社エクス",
-  "prize": "ギフトカード(50,000円分)",
-  "content": "クイズに答えて応募いただいた方の中から抽選で、ギフトカードをプレゼント! ◯問題 「Factory-ONE 電脳工場」のDNAを受け継いだ、12/16(水)にエクスが発売する、次世代 生産管理システムの名前は? Factory-ONE ◯◯◯◯◯◯◯ (◯の中に入る文字をお答えください:アルファベット 7文字)",
-  "method_text": "主催者WEBサイトの応募フォームよりクイズに回答のうえご応募下さい。",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-14",
-  "entry_url": "https://www.seisankanri.net/",
-  "methods": [
-   "web"
-  ],
-  "winners": null,
-  "value_yen": 50000,
-  "avg_value_yen": 50000,
-  "score": 12.15,
-  "excluded_reason": "",
-  "first_seen": "2026-12-14",
   "notified": false
  },
  {
@@ -785,29 +762,6 @@
   "notified": false
  },
  {
-  "id": "koubo:419604",
-  "url": "https://koubo.jp/contest/419604",
-  "title": "「組織を守るセキュリティの心がけ」キャンペーン",
-  "organizer": "三菱電機デジタルイノベーション株式会社",
-  "prize": "Amazonギフトカード 1万円分",
-  "content": "Amazonギフトカード1万円分を10名様にプレゼント!",
-  "method_text": "【応募方法】 1 @medigital_offcl をフォロー 2 あなたの「守りの心がけ」を1行添えて、この投稿を引用リポスト 3 抽選結果が自動リプライですぐに届く!",
-  "eligibility": "日本国内にお住まいの方に限ります。",
-  "registration": "不要",
-  "deadline": "2026-12-18",
-  "entry_url": "https://x.com/medigital_offcl/status/2129002816760844317",
-  "methods": [
-   "x"
-  ],
-  "winners": 10,
-  "value_yen": 10000,
-  "avg_value_yen": 10000,
-  "score": 11.78,
-  "excluded_reason": "",
-  "first_seen": "2026-12-08",
-  "notified": false
- },
- {
   "id": "koubo:420291",
   "url": "https://koubo.jp/contest/420291",
   "title": "URBANANDキャンペーン",
@@ -851,29 +805,6 @@
   "score": 11.75,
   "excluded_reason": "",
   "first_seen": "2026-12-09",
-  "notified": false
- },
- {
-  "id": "koubo:408211",
-  "url": "https://koubo.jp/contest/408211",
-  "title": "いこーよの「ファミリー思い出応援プロジェクト」無料宿泊券プレゼントキャンペーン",
-  "organizer": "アクトインディ株式会社",
-  "prize": "「リゾナーレ下関」の1泊朝食付き無料宿泊券",
-  "content": "2026年11月は、「リゾナーレ下関」の無料宿泊券をプレゼント! いこーよ会員(登録無料)で、18歳未満のご家族と利用できる方なら応募OK!",
-  "method_text": "◆応募期間 2026年11月15日(日)〜2026年12月14日(月) 応募方法 ▼「いこーよ会員」へご登録がお済でない場合 「いこーよ会員」新規登録後に、下のボタンからキャンペーン応募ページへお進みください。 ▼「いこーよ会員」の方 ログインしてキャンペーン応募ページへお進みください。",
-  "eligibility": "「いこーよ会員」限定の無料招待券プレゼント企画です。",
-  "registration": "必要",
-  "deadline": "2026-12-14",
-  "entry_url": "https://iko-yo.net/articles/26256",
-  "methods": [
-   "web"
-  ],
-  "winners": null,
-  "value_yen": 50000,
-  "avg_value_yen": 50000,
-  "score": 11.65,
-  "excluded_reason": "",
-  "first_seen": "2026-12-14",
   "notified": false
  },
  {
@@ -1084,6 +1015,29 @@
   "notified": false
  },
  {
+  "id": "koubo:396397",
+  "url": "https://koubo.jp/contest/396397",
+  "title": "【無料試泊会】アパホテル〈渋谷駅前〉無料試泊会開催",
+  "organizer": "アパホテル",
+  "prize": "アパホテル〈渋谷駅前〉無料試泊ご招待",
+  "content": "応募者の中から抽選で最大300名様を御招待します。さらに、アパアプリから応募いただくと、次回予約時に使える「100ポイントクーポン」をもれなくプレゼント! ※クーポンは、当選発表後1週間以内にマイページにてご確認いただけます。",
+  "method_text": "【応募期間】2026年10月27日(火)~12月15日(火)24:00締切 【応募方法】応募フォームより必要事項を記入の上、ご応募ください。",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-15",
+  "entry_url": "https://www.apahotel.com/news/detail/38401/",
+  "methods": [
+   "web"
+  ],
+  "winners": 300,
+  "value_yen": 300,
+  "avg_value_yen": 300,
+  "score": 11.15,
+  "excluded_reason": "",
+  "first_seen": "2026-12-15",
+  "notified": false
+ },
+ {
   "id": "koubo:409697",
   "url": "https://koubo.jp/contest/409697",
   "title": "セメダインC 米寿記念キャンペーン",
@@ -1150,29 +1104,6 @@
   "score": 10.8,
   "excluded_reason": "",
   "first_seen": "2026-12-08",
-  "notified": false
- },
- {
-  "id": "koubo:420358",
-  "url": "https://koubo.jp/contest/420358",
-  "title": "引用ポストキャンペーン",
-  "organizer": "株式会社ローソン",
-  "prize": "QUOカード1万円分",
-  "content": "抽選で1名様にQUOカード1万円分が当たる(^^)",
-  "method_text": "@akiko_lawson をフォローし「ローソンでFGO」のコメントを入れて引用ポスト♪",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-14",
-  "entry_url": "https://x.com/akiko_lawson/status/2130067455016149474",
-  "methods": [
-   "x"
-  ],
-  "winners": 1,
-  "value_yen": 10000,
-  "avg_value_yen": 10000,
-  "score": 10.8,
-  "excluded_reason": "",
-  "first_seen": "2026-12-09",
   "notified": false
  },
  {
@@ -1339,30 +1270,6 @@
   "notified": false
  },
  {
-  "id": "koubo:386434",
-  "url": "https://koubo.jp/contest/386434",
-  "title": "「チャレンジ省資源宣言」プレゼントキャンペーン",
-  "organizer": "九都県市首脳会議廃棄物問題検討委員会",
-  "prize": "生ごみ処理機「ボカシコンポスト」",
-  "content": "専用はがき又はキャンペーン特設サイトからアンケートに答えて応募すると、ご家庭の生ごみから肥料を作る「ボカシコンポスト」や、さらにWチャンスとして抽選で120名様に 協賛企業から豪華賞品をプレゼントします。",
-  "method_text": "(1)応募方法:専用はがき又はキャンペーン特設サイトからアンケートに答えて応募 (2)応募期間:令和8年10月1日(木曜日)から令和8年12月14日(月曜日)(当日消印有効)",
-  "eligibility": "どなたでも応募できます。 ※ご応募はお一人様につき一回とさせていただきます。 ※20歳未満の方はアルコール類のご応募はできませんので、ご了承ください。",
-  "registration": "不要",
-  "deadline": "2026-12-14",
-  "entry_url": "https://www.resource-saving.jp/challenge-2026campaign/",
-  "methods": [
-   "postcard",
-   "web"
-  ],
-  "winners": 120,
-  "value_yen": null,
-  "avg_value_yen": 300,
-  "score": 10.16,
-  "excluded_reason": "",
-  "first_seen": "2026-12-14",
-  "notified": false
- },
- {
   "id": "koubo:419150",
   "url": "https://koubo.jp/contest/419150",
   "title": "TOKYO AUTO SALON2027 チケットプレゼントキャンペーン",
@@ -1498,29 +1405,6 @@
   "score": 9.89,
   "excluded_reason": "",
   "first_seen": "2026-12-10",
-  "notified": false
- },
- {
-  "id": "koubo:420619",
-  "url": "https://koubo.jp/contest/420619",
-  "title": "リョーショクペットケア クリスマスプレゼントキャンペーン",
-  "organizer": "リョーショクペットケア",
-  "prize": "リョーショクペットケア商品1ケース",
-  "content": "今年も日頃の感謝を込めて 抽選で計50名様に リョーショクペットケアの商品をプレゼント🎁 最大でたっぷり1ケースが当たります✨️",
-  "method_text": "応募は簡単2ステップ🐾 \\フォロー&いいねをするだけ/ 👇️コメントで教えてくださると当選確率UP 「わんちゃん用 or ねこちゃん用 どちらをご希望ですか?」 【対象の方】 1公式Instagramアカウント(@ryoshokupetcare)を フォローしてくださっている方 2この投稿に「いいね♥️」をしてくださった方 ※質問にご回答いただくと当選確率UP",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-14",
-  "entry_url": "https://www.instagram.com/p/DgZgDxiEf0K/",
-  "methods": [
-   "instagram"
-  ],
-  "winners": 50,
-  "value_yen": null,
-  "avg_value_yen": 300,
-  "score": 9.51,
-  "excluded_reason": "",
-  "first_seen": "2026-12-09",
   "notified": false
  },
  {
@@ -1686,30 +1570,6 @@
   "notified": false
  },
  {
-  "id": "koubo:419432",
-  "url": "https://koubo.jp/contest/419432",
-  "title": "クリスマスプレゼント抽選 Instagramフォロー&リポスト キャンペーン",
-  "organizer": "浜松プラザフレスポ、sowen.llc.japan.tokyo",
-  "prize": "メディキューブ 美顔器",
-  "content": "抽選で16名様に素敵な賞品をプレゼント!",
-  "method_text": "応募日程:2026.12/1-12/14 「簡単!フォロー&当該投稿リポストで応募完了!」 条件 1浜松プラザフレスポのアカウント @hamapla_frespo をフォロー 2こちらの投稿をリポスト",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-14",
-  "entry_url": "https://www.instagram.com/hamapla_frespo/p/DgY1loWvej5/",
-  "methods": [
-   "x",
-   "instagram"
-  ],
-  "winners": 16,
-  "value_yen": null,
-  "avg_value_yen": 300,
-  "score": 8.86,
-  "excluded_reason": "",
-  "first_seen": "2026-12-08",
-  "notified": false
- },
- {
   "id": "koubo:421247",
   "url": "https://koubo.jp/contest/421247",
   "title": "#ふじてん40周年 フォトコンテスト",
@@ -1799,30 +1659,6 @@
   "score": 8.54,
   "excluded_reason": "",
   "first_seen": "2026-12-07",
-  "notified": false
- },
- {
-  "id": "koubo:417593",
-  "url": "https://koubo.jp/contest/417593",
-  "title": "⋱年内に届く!⋰ 年末キャンペーン",
-  "organizer": "Amazon Books",
-  "prize": "Kindle 32GB 最新モデル クリッカー付き",
-  "content": "年末はAmazonで本を読もう! 抽選で計32様にプレゼント🎁",
-  "method_text": "❮ 応募方法 ❯ 1 @AmazonJPbooks をフォロー 2 本投稿をリポスト 12/14(月)23:59まで 🎯当選確率アップのチャンス🎯 特設サイト『Amazon年末書店2026』から 読みたい本を #Amazon年末書店2026 をつけて引用リポストすると 当選確率がUP! 特設サイトはこちら! → https://amazon.co.jp/b?node=224618929051&ref=abptr_mims_jp_endofyear2026_pbook_gg1201",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-14",
-  "entry_url": "https://x.com/AmazonJPbooks/status/2127599409341059133",
-  "methods": [
-   "x",
-   "web"
-  ],
-  "winners": null,
-  "value_yen": 1000,
-  "avg_value_yen": 1000,
-  "score": 8.3,
-  "excluded_reason": "",
-  "first_seen": "2026-12-08",
   "notified": false
  },
  {
@@ -1941,17 +1777,17 @@
   "notified": false
  },
  {
-  "id": "koubo:416329",
-  "url": "https://koubo.jp/contest/416329",
-  "title": "エンターテイメントプログラム「ミニー@ファンダーランド」プレビューご招待キャンペーン",
-  "organizer": "第一生命保険株式会社",
-  "prize": "パレード「ミニー@ファンダーランド」プレビュー鑑賞券+東京ディズニーランド(R)・パークチケット(ペア)",
-  "content": "抽選で、パレード「ミニー@ファンダーランド」プレビュー鑑賞券等が当たるチャンス🎀✨",
-  "method_text": "🎈 キャンペーン期間2026/11/30(月)~2026/12/14(月)",
+  "id": "koubo:416397",
+  "url": "https://koubo.jp/contest/416397",
+  "title": "ポイント11周年記念キャンペーン",
+  "organizer": "dポイントクラブ",
+  "prize": "dポイント11万pt",
+  "content": "下のボタンから好きなお題を選んで投稿してね✨ 抽選で最大11万ptがその場で当たる🎁",
+  "method_text": "🔽応募方法 1@dpoint_clubをフォロー 2下のボタンからお題を選んで投稿 3結果がすぐに届く",
   "eligibility": "資格不問",
   "registration": "不要",
-  "deadline": "2026-12-14",
-  "entry_url": "https://x.com/daiichilife_ofc/status/2127281475603341701",
+  "deadline": "2026-12-18",
+  "entry_url": "https://x.com/dpoint_club",
   "methods": [
    "x"
   ],
@@ -2010,29 +1846,6 @@
   "notified": false
  },
  {
-  "id": "koubo:416397",
-  "url": "https://koubo.jp/contest/416397",
-  "title": "ポイント11周年記念キャンペーン",
-  "organizer": "dポイントクラブ",
-  "prize": "dポイント11万pt",
-  "content": "下のボタンから好きなお題を選んで投稿してね✨ 抽選で最大11万ptがその場で当たる🎁",
-  "method_text": "🔽応募方法 1@dpoint_clubをフォロー 2下のボタンからお題を選んで投稿 3結果がすぐに届く",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-18",
-  "entry_url": "https://x.com/dpoint_club",
-  "methods": [
-   "x"
-  ],
-  "winners": null,
-  "value_yen": null,
-  "avg_value_yen": null,
-  "score": 7.05,
-  "excluded_reason": "",
-  "first_seen": "2026-12-03",
-  "notified": false
- },
- {
   "id": "koubo:413756",
   "url": "https://koubo.jp/contest/413756",
   "title": "200万会員突破感謝キャンペーン!",
@@ -2056,29 +1869,6 @@
   "notified": false
  },
  {
-  "id": "koubo:419663",
-  "url": "https://koubo.jp/contest/419663",
-  "title": "クリスマスプレゼントキャンペーン",
-  "organizer": "247_eikowatch",
-  "prize": "ラコステの腕時計",
-  "content": "ご応募いただいた方の中から 2名様にラコステの腕時計が当たる!",
-  "method_text": "■応募方法📝 1このアカウント「@247_eikowatch」をフォロー 2この投稿に「いいね♡」をする 3247_eikowatchのnoteをフォロー 247_eikowatchのnoteをフォロー後、インスタの投稿に「noteユーザー名:〇〇でフォロー完了」とユーザー名と併せてコメントにてご記載をお願いいたします。 (247_eikowatchのnoteのリンクはプロフィール欄に掲載しております) ※すでに247_eikowatchのnoteのフォローがお済みの方も、今回のキャンペーンにご応募いただくことが可能です。 ご応募いただく際に「noteユーザー名:〇〇でフォロー完了」とコメント欄にご記載をお願いいたします。 *当選率UP⬆️ Instagramのストーリーでシェア ■キャンペーン応募期間 2026年12月1日(火)~2026年12月14日(月)",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-14",
-  "entry_url": "https://www.instagram.com/247_eikowatch/p/DgY9s4_o1qG/",
-  "methods": [
-   "instagram"
-  ],
-  "winners": 2,
-  "value_yen": null,
-  "avg_value_yen": 300,
-  "score": 7.05,
-  "excluded_reason": "",
-  "first_seen": "2026-12-08",
-  "notified": false
- },
- {
   "id": "koubo:420659",
   "url": "https://koubo.jp/contest/420659",
   "title": "福岡県産 旬のプレゼント",
@@ -2099,6 +1889,29 @@
   "score": 7.05,
   "excluded_reason": "",
   "first_seen": "2026-12-09",
+  "notified": false
+ },
+ {
+  "id": "koubo:380809",
+  "url": "https://koubo.jp/contest/380809",
+  "title": "FANCL お気に入り登録でプレゼントキャンペーン!",
+  "organizer": "FANCL",
+  "prize": "お気に入り登録した賞品2点",
+  "content": "新たに3賞品以上お気に入り登録で、抽選でお気に入り賞品から2品プレゼントいたします。",
+  "method_text": "参加手順 1:Webサイトまたはアプリよりお気に入り登録 2:メールマガジンの送付を希望にするに設定",
+  "eligibility": "メールマガジンの送付を希望するがエントリーの条件です",
+  "registration": "必要",
+  "deadline": "2026-12-15",
+  "entry_url": "https://www.fancl.co.jp/service/favorite/index.html",
+  "methods": [
+   "web"
+  ],
+  "winners": null,
+  "value_yen": null,
+  "avg_value_yen": null,
+  "score": 6.65,
+  "excluded_reason": "",
+  "first_seen": "2026-12-15",
   "notified": false
  },
  {
