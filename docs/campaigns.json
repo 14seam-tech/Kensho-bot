@@ -46,29 +46,6 @@
   "notified": false
  },
  {
-  "id": "koubo:417590",
-  "url": "https://koubo.jp/contest/417590",
-  "title": "クリスマスキャンペーン",
-  "organizer": "エア・ウォーター・ライフ",
-  "prize": "デジタルギフト最大1万円分",
-  "content": "抽選で1,000名様に 最大10,000円分のデジタルギフトをプレゼント!🎁",
-  "method_text": "参加方法⇩ 1⃣ @AWLSol_jpをフォロー 2⃣あなたがクリスマスに食べたいごちそうをリプライ! 〆:12/16 23:59⏰",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-15",
-  "entry_url": "https://x.com/AWLSol_jp/status/2128305909726371984",
-  "methods": [
-   "x"
-  ],
-  "winners": 1000,
-  "value_yen": 10000,
-  "avg_value_yen": 10000,
-  "score": 16.2,
-  "excluded_reason": "",
-  "first_seen": "2026-12-08",
-  "notified": false
- },
- {
   "id": "koubo:422375",
   "url": "https://koubo.jp/contest/422375",
   "title": "東京ドームシティ公式Xクリスマスキャンペーン第2弾",
@@ -345,29 +322,6 @@
   "notified": false
  },
  {
-  "id": "koubo:421774",
-  "url": "https://koubo.jp/contest/421774",
-  "title": "AHMAD TEA / アーマッドティー クリスマスキャンペーン",
-  "organizer": "AHMAD TEA / アーマッドティー",
-  "prize": "ウィンターブルームティーセレクション 1箱",
-  "content": "クリスマスが近づき、街もきらめく季節に✨ アーマッドティーからクリスマス限定商品 ウィンターブルームティーセレクションを20名様にプレゼント! 🎄プレゼント商品🎄 ★ウィンターブルームティーセレクション★ クリスマスシーズンにぴったりの4種類の紅茶を 10袋ずつ詰め合わせた特別なティーセレクション。 華やかなクリスマスデザインのパッケージは 冬のティータイムをより特別なひとときに彩ります✨ さらに今回は、クリスマスにおすすめの紅茶もご紹介☕️ 🫖チャイスパイス シナモンやジンジャーなどのスパイスが香る紅茶。 冬にぴったりのスパイシーな味わいを楽しめる。 🫖イングリッシュブレックファースト 力強いコクとフレッシュな味わい。 寒い朝に、ミルクティーで楽しむのもおすすめ。 🫖デカフェ スウィーツティーセレクション バニラやキャラメルなど、スウィーツを思わせる甘い香りが楽しめる。 カフェインを控えたい夜のリラックスタイムにも。 お気に入りの紅茶と一緒に、心温まるクリスマスを過ごしませんか?🎄☕",
-  "method_text": "1 @ahmadtea_jpをフォロー 2 キャンペーン投稿にいいね",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-15",
-  "entry_url": "https://www.instagram.com/p/DgwCEpiAZCK/",
-  "methods": [
-   "instagram"
-  ],
-  "winners": 20,
-  "value_yen": 20000,
-  "avg_value_yen": 20000,
-  "score": 13.3,
-  "excluded_reason": "",
-  "first_seen": "2026-12-11",
-  "notified": false
- },
- {
   "id": "koubo:416363",
   "url": "https://koubo.jp/contest/416363",
   "title": "ミツモアのピックアップサービスプレゼントキャンペーン",
@@ -552,6 +506,29 @@
   "notified": false
  },
  {
+  "id": "koubo:399515",
+  "url": "https://koubo.jp/contest/399515",
+  "title": "Oliveもってニシダとマクドナルドキャンペーン",
+  "organizer": "三井住友銀行 公式(ミドすけ)",
+  "prize": "VポイントPayギフト1万円分",
+  "content": "◆クイズ #ラランドニシダ さんも驚いた👀 マクドナルドでOlive決済をした際の最大還元率は? A:8% B:11% C:20%",
+  "method_text": "▼参加方法 1️⃣@smbc_midosuke をフォロー 2️⃣この投稿を引用ポスト 3️⃣当選者に即時DM \\Wチャンス実施中/ フォロー&引用ポストキャンペーンにご参加のうえ、 クイズが記載された元投稿に【 #Oliveもってニシダとマクドナルド 】をつけてリプライすると、 抽選で20名さまにVポイントPayギフト10,000円分が当たる✨",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-16",
+  "entry_url": "https://x.com/smbc_midosuke",
+  "methods": [
+   "x"
+  ],
+  "winners": 20,
+  "value_yen": 10000,
+  "avg_value_yen": 10000,
+  "score": 12.64,
+  "excluded_reason": "",
+  "first_seen": "2026-12-16",
+  "notified": false
+ },
+ {
   "id": "koubo:421511",
   "url": "https://koubo.jp/contest/421511",
   "title": "12月9日は しそ焼酎「鍛高譚」の日 X限定 プレゼントキャンペーン!",
@@ -641,29 +618,6 @@
   "score": 12.58,
   "excluded_reason": "",
   "first_seen": "2026-12-08",
-  "notified": false
- },
- {
-  "id": "koubo:422378",
-  "url": "https://koubo.jp/contest/422378",
-  "title": "\\ 「お悩み二択」リリース記念/",
-  "organizer": "amood",
-  "prize": "JTBトラベルギフト 5万円分",
-  "content": "フォロー&リポストで JTBトラベルギフト5万円分が当たる🎁 さらに、amoodで投稿した二択のリンクを このポストにリプか引用で貼ると当選確率2倍!",
-  "method_text": "締切12/15(火)23:59 応募方法 1 amoodでお悩み二択を投稿 例)冬の旅行、どっち着てく? A(左側のアウター着用写真) / B(右側の白アウター着用写真) 2 シェアボタンでリンクをコピー 3 このポストにリプか引用で貼る ※投票数は当選に関係なし お悩み二択👉 https://link.amood.jp/bv383gs",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-15",
-  "entry_url": "https://x.com/amood_jp/status/2130967983883526554",
-  "methods": [
-   "x"
-  ],
-  "winners": null,
-  "value_yen": 50000,
-  "avg_value_yen": 50000,
-  "score": 12.55,
-  "excluded_reason": "",
-  "first_seen": "2026-12-15",
   "notified": false
  },
  {
@@ -781,52 +735,6 @@
   "score": 12.28,
   "excluded_reason": "",
   "first_seen": "2026-12-08",
-  "notified": false
- },
- {
-  "id": "koubo:422383",
-  "url": "https://koubo.jp/contest/422383",
-  "title": "#きんぐの北海道グルメどっち派?キャンペーン",
-  "organizer": "焼肉きんぐ",
-  "prize": "アプリクーポン1万円分(5,000円×2枚)",
-  "content": "抽選で10名様に アプリクーポン10,000円分(5,000円×2枚)🎁",
-  "method_text": "▼応募方法 1️⃣@yakiniku_king_をフォロー 2️⃣ #きんぐの北海道グルメどっち派 をつけて 「石焼かに飯」と「厚切りラムタン」のどちらがいいかをこの投稿にリプライ ▼キャンペーン期間 2026年12月9日〜2026年12月15日",
-  "eligibility": "応募条件 ● Xアカウントを「公開」に設定していること ● 「@yakiniku_king_」をフォローしていること ● 「@yakiniku_king_」のキャンペーン対象投稿の内容に準じたリプライをしていること ● 日本国内に在住であり、賞品の受け取りが可能な方",
-  "registration": "不要",
-  "deadline": "2026-12-15",
-  "entry_url": "https://x.com/yakiniku_king_/status/2130467583010939374",
-  "methods": [
-   "x"
-  ],
-  "winners": 10,
-  "value_yen": 10000,
-  "avg_value_yen": 10000,
-  "score": 12.28,
-  "excluded_reason": "",
-  "first_seen": "2026-12-15",
-  "notified": false
- },
- {
-  "id": "koubo:399505",
-  "url": "https://koubo.jp/contest/399505",
-  "title": "星野リゾートグループ温泉旅館ブランド『界 仙石原」宿泊券プレゼントキャンペーン",
-  "organizer": "GLOW(グロー)",
-  "prize": "星野リゾートグループ温泉旅館ブランド『界 仙石原」の一泊夕朝食付き宿泊券",
-  "content": "星野リゾートグループ温泉旅館ブランド『界 仙石原」の一泊夕朝食付き宿泊券を1組2名様にプレゼント!✨ ■界 仙石原で過ごせるのは「仙石原アトリエの間」 古くから別荘地と知られる仙石原ではアートとの縁が深く、客室はもちろん、館内のいたるところでアートに出会うことができます。さらに、雄大な山々を望める贅沢な客室露天風呂も♨️ ■ 心身をじんわりほぐす名湯「大涌谷温泉」の大浴場 ■ 美しい器と五感で愉しむ美食体験🥢 夕食は器や提供方法に趣向を凝らし、「アトリエ温泉旅館」というテーマの一端を感じることのできる会席料理を味わえます。朝食は山の幸と海の幸を堪能できる和食膳をご用意。 ■自分だけの手ぬぐいを作れるご当地楽体験も🎨 これらを全て体験できる限定の宿泊券をお届けします🎫 ご応募は、GLOW公式インスタグラム( @glow_tkj )を「フォロー」とこの投稿への「いいね!」で完了。みなさまのご応募お待ちしております💌",
-  "method_text": "【応募方法】 ☑本アカウント( @glow_tkj)をフォロー ☑この投稿にいいね! 【応募期間】 2026年 10月15日(木)から2026年11月15日(日)23:59まで",
-  "eligibility": "☑注意事項にご同意いただいた方",
-  "registration": "不要",
-  "deadline": "2026-12-15",
-  "entry_url": "https://www.instagram.com/glow_tkj/p/DegsaxAB8Wr/",
-  "methods": [
-   "instagram"
-  ],
-  "winners": 1,
-  "value_yen": 50000,
-  "avg_value_yen": 50000,
-  "score": 12.25,
-  "excluded_reason": "",
-  "first_seen": "2026-12-15",
   "notified": false
  },
  {
@@ -1176,29 +1084,6 @@
   "notified": false
  },
  {
-  "id": "koubo:416891",
-  "url": "https://koubo.jp/contest/416891",
-  "title": "花王トクトクフェス開催記念! フォロー&リポストキャンペーン",
-  "organizer": "株式会社レデイ薬局",
-  "prize": "花王商品詰め合わせ",
-  "content": "レデイ薬局公式X 花王トクトクフェス開催記念! フォロー&リポストキャンペーン 花王商品詰め合わせが合計20名様に当たる",
-  "method_text": "【応募方法】 1@Ladydrug_1959をフォロー 2キャンペーン投稿をリポスト 応募締切:12月15日",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-15",
-  "entry_url": "https://x.com/Ladydrug_1959/status/2128036445751279912?a=SUlvd5tCxvTcZx8onys&s=20",
-  "methods": [
-   "x"
-  ],
-  "winners": 20,
-  "value_yen": 3000,
-  "avg_value_yen": 3000,
-  "score": 11.54,
-  "excluded_reason": "",
-  "first_seen": "2026-12-03",
-  "notified": false
- },
- {
   "id": "koubo:416626",
   "url": "https://koubo.jp/contest/416626",
   "title": "CLIPPER クリスマスプレゼントキャンペーン2026",
@@ -1265,6 +1150,29 @@
   "score": 11.49,
   "excluded_reason": "",
   "first_seen": "2026-12-07",
+  "notified": false
+ },
+ {
+  "id": "koubo:385411",
+  "url": "https://koubo.jp/contest/385411",
+  "title": "南アフリカ行き航空券& 観光局オリジナルグッズ プレゼント",
+  "organizer": "VELTRA(ベルトラ)株式会社",
+  "prize": "日本↔南アフリカ 往復エコノミークラス航空券",
+  "content": "アンケートにご回答いただいた方の中から 抽選で1組2名様に「日本 ⇔ 南アフリカ 往復航空券」 、5名様に「南アフリカ観光局オリジナルグッズ」をプレゼント!!",
+  "method_text": "応募期間 2026年9月17日(木) ~ 12月16日(水) 応募方法 主催者WEBサイトの応募フォームよりアンケートに回答の上ご応募下さい。",
+  "eligibility": "日本国内にお住まいの20歳以上の方",
+  "registration": "不要",
+  "deadline": "2026-12-16",
+  "entry_url": "https://www.veltra.com/jp/special/africa/south-africa/come-find-your-joy/",
+  "methods": [
+   "web"
+  ],
+  "winners": 6,
+  "value_yen": 50000,
+  "avg_value_yen": 9583,
+  "score": 11.44,
+  "excluded_reason": "",
+  "first_seen": "2026-12-16",
   "notified": false
  },
  {
@@ -1337,29 +1245,6 @@
   "notified": false
  },
  {
-  "id": "koubo:420163",
-  "url": "https://koubo.jp/contest/420163",
-  "title": "\\超豪華/クリスマスプレゼントキャンペーン",
-  "organizer": "オズモール編集部",
-  "prize": "<コレド室町>20,000円分の三井ショッピングパークアーバン・レイヤードお買物・お食事券",
-  "content": "クリスマスシーズンに向けて 毎週火曜日に、4週連続でプレゼントを実施!🎅 皆さんのご応募お待ちしております💨",
-  "method_text": "-------------応募方法-------------------------- 【Step1】 @ozmall_editors をフォロー 【Step2】こちらの投稿に「とっておき」とコメント 【Step3】届いたDMの「応募完了」ボタンをクリックして応募完了 ※DMが届かない方はフォローしているかを確認後、再度「プレゼント」とコメントしてください ■応募期間 2026年12月8日(火)10時~ 12月15日(火)9時59分まで",
-  "eligibility": "■応募条件 ・オズモール編集部公式Instagram(@ozmall_editors)をフォローの上、「#OZmallプレゼントキャンペーン」のこちらの投稿へ「とっておき」とコメント&届いたDMの「応募完了」ボタンのクリックが参加条件となります※アカウントが非公開の場合は対象外となります",
-  "registration": "不要",
-  "deadline": "2026-12-15",
-  "entry_url": "https://www.instagram.com/ozmall_editors/p/DgqxlnAoI1u/",
-  "methods": [
-   "instagram"
-  ],
-  "winners": null,
-  "value_yen": 20000,
-  "avg_value_yen": 20000,
-  "score": 11.25,
-  "excluded_reason": "",
-  "first_seen": "2026-12-09",
-  "notified": false
- },
- {
   "id": "koubo:421250",
   "url": "https://koubo.jp/contest/421250",
   "title": "小型充電式電池リサイクルプレゼントキャンペーン2026",
@@ -1406,29 +1291,6 @@
   "notified": false
  },
  {
-  "id": "koubo:396397",
-  "url": "https://koubo.jp/contest/396397",
-  "title": "【無料試泊会】アパホテル〈渋谷駅前〉無料試泊会開催",
-  "organizer": "アパホテル",
-  "prize": "アパホテル〈渋谷駅前〉無料試泊ご招待",
-  "content": "応募者の中から抽選で最大300名様を御招待します。さらに、アパアプリから応募いただくと、次回予約時に使える「100ポイントクーポン」をもれなくプレゼント! ※クーポンは、当選発表後1週間以内にマイページにてご確認いただけます。",
-  "method_text": "【応募期間】2026年10月27日(火)~12月15日(火)24:00締切 【応募方法】応募フォームより必要事項を記入の上、ご応募ください。",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-15",
-  "entry_url": "https://www.apahotel.com/news/detail/38401/",
-  "methods": [
-   "web"
-  ],
-  "winners": 300,
-  "value_yen": 300,
-  "avg_value_yen": 300,
-  "score": 11.15,
-  "excluded_reason": "",
-  "first_seen": "2026-12-15",
-  "notified": false
- },
- {
   "id": "koubo:409697",
   "url": "https://koubo.jp/contest/409697",
   "title": "セメダインC 米寿記念キャンペーン",
@@ -1472,29 +1334,6 @@
   "score": 10.81,
   "excluded_reason": "",
   "first_seen": "2026-12-06",
-  "notified": false
- },
- {
-  "id": "koubo:417591",
-  "url": "https://koubo.jp/contest/417591",
-  "title": "ニャルソックと見守りありがとうキャンペーン",
-  "organizer": "ALSOK株式会社",
-  "prize": "オリジナルQUOカードPay 10,000円分",
-  "content": "抽選でオリジナルグッズやQUOカードPay10,000円分(Wチャンス)が当たる✨ フォロー&希望する賞品を選んで投稿してね🐱",
-  "method_text": "【本キャンペーンの応募期間】 2026年11月22日(日)~ 2026年12月15日(火)23:59まで ※本キャンペーンの開始時刻は、ALSOK公式Xアカウント(@ALSOKnow)で当社が本キャンペーンを開始するポストを投稿した時からとします。 ※やむを得ない事情により、応募期間は予告なく変更する場合がございます。 【応募方法】 1.「ALSOK」公式Xアカウント(@ALSOKnow)をフォロー 2. キャンペーン対象のポストに記載されているURLをクリックして、特設ページへアクセス 3. 特設ページ内の賞品選択ボタンを選んで投稿 4. ダブルチャンスに応募する場合は、猫の写真を添付して投稿 ※複数の番号が記載されている場合は、最初に記載された番号を有効とします。 ※番号は「1」または「1」のように正しく記載してください。 ※番号の記載がない場合は、無効とさせていただきます。 ※投稿する写真は応募者本人が撮影したもの、または正当な権利を有するものに限ります。",
-  "eligibility": "・当社関係者および本キャンペーン関係者の応募はできません。 ・ご応募は日本国内に在住、かつ賞品のお届け先が日本国内の方に限らせていただきます。 ・未成年の方は、親権者が本要項に同意いただいた上で、本キャンペーンの応募をお願いいたします。 ・応募者が本要項に違反した場合は、ご応募が無効となります。",
-  "registration": "不要",
-  "deadline": "2026-12-15",
-  "entry_url": "https://alsok.ownly.jp/story/39466",
-  "methods": [
-   "x"
-  ],
-  "winners": null,
-  "value_yen": 10000,
-  "avg_value_yen": 10000,
-  "score": 10.8,
-  "excluded_reason": "",
-  "first_seen": "2026-12-08",
   "notified": false
  },
  {
@@ -2490,75 +2329,6 @@
   "notified": false
  },
  {
-  "id": "koubo:422390",
-  "url": "https://koubo.jp/contest/422390",
-  "title": "クリスマスSNSキャンペーン",
-  "organizer": "楽市楽座",
-  "prize": "siroca コーン式全自動コーヒーメーカー ほか",
-  "content": "今年のクリスマスをもっと特別に✨ おうち時間を彩る豪華アイテムが抽選で当たる!",
-  "method_text": "🎅応募方法 1️⃣ このアカウントをフォロー 2️⃣ このポストをリポスト 📅 応募締切:12/15まで 皆さまのご応募をお待ちしております🔔",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-15",
-  "entry_url": "https://x.com/Rakupa_JP/status/2127568360875372568",
-  "methods": [
-   "x"
-  ],
-  "winners": null,
-  "value_yen": null,
-  "avg_value_yen": null,
-  "score": 7.55,
-  "excluded_reason": "",
-  "first_seen": "2026-12-15",
-  "notified": false
- },
- {
-  "id": "koubo:422385",
-  "url": "https://koubo.jp/contest/422385",
-  "title": "テスト・ループ募集開始抽選キャンペーン",
-  "organizer": "リワインディング・カデンス",
-  "prize": "PlayStation5 Pro",
-  "content": "ご応募いただいた方の中から抽選で豪華賞品が当たります!",
-  "method_text": "1:公式アカウントをフォロー 2:この投稿をリポスト",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-15",
-  "entry_url": "https://x.com/ReCadence_JP/status/2130105083626913841",
-  "methods": [
-   "x"
-  ],
-  "winners": null,
-  "value_yen": null,
-  "avg_value_yen": null,
-  "score": 7.55,
-  "excluded_reason": "",
-  "first_seen": "2026-12-15",
-  "notified": false
- },
- {
-  "id": "koubo:421249",
-  "url": "https://koubo.jp/contest/421249",
-  "title": "クリスマスシーズンを彩るプレゼントキャンペーン",
-  "organizer": "OATアグリオ株式会社",
-  "prize": "シクラメン",
-  "content": "クリスマスシーズンを華やかに彩る「シクラメン」をプレゼント🎄✨ 美しいグラデーションと、小さな花がたくさん咲く姿が魅力のシクラメン。 厚みのある花びらで傷みにくく、長くお花を楽しめるのも特徴です。 花言葉は「遠慮」「気後れ」「内気」「はにかみ」。 お部屋に飾って、冬ならではの植物のある暮らしを楽しんでみませんか🌿",
-  "method_text": "【応募方法】 1 oat_agrio をフォロー 2 この投稿にいいね 【応募期間】 2026年12月1日(火)~12月15日(火) ※画像はイメージです。季節に合ったシクラメンをお届けします。 ※当選連絡時にフォローを外している方は対象外となります。 ※OATアグリオ公式アカウントは oat_agrio のみです。なりすましアカウントにご注意ください。 ※当選日以前にご連絡することや、カード情報をお聞きすること、URLの送付は決して行いません。",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-15",
-  "entry_url": "https://www.instagram.com/oat_agrio/p/DgZzTTYycf7/",
-  "methods": [
-   "instagram"
-  ],
-  "winners": null,
-  "value_yen": null,
-  "avg_value_yen": null,
-  "score": 7.25,
-  "excluded_reason": "",
-  "first_seen": "2026-12-10",
-  "notified": false
- },
- {
   "id": "koubo:416006",
   "url": "https://koubo.jp/contest/416006",
   "title": "おいしい山形12月プレゼント「やまがた庄内浜の海の幸(庄内の干物5品)」",
@@ -2699,26 +2469,26 @@
   "notified": false
  },
  {
-  "id": "koubo:380809",
-  "url": "https://koubo.jp/contest/380809",
-  "title": "FANCL お気に入り登録でプレゼントキャンペーン!",
-  "organizer": "FANCL",
-  "prize": "お気に入り登録した賞品2点",
-  "content": "新たに3賞品以上お気に入り登録で、抽選でお気に入り賞品から2品プレゼントいたします。",
-  "method_text": "参加手順 1:Webサイトまたはアプリよりお気に入り登録 2:メールマガジンの送付を希望にするに設定",
-  "eligibility": "メールマガジンの送付を希望するがエントリーの条件です",
-  "registration": "必要",
-  "deadline": "2026-12-15",
-  "entry_url": "https://www.fancl.co.jp/service/favorite/index.html",
+  "id": "koubo:408977",
+  "url": "https://koubo.jp/contest/408977",
+  "title": "\\\\ハイアール感謝祭//第2弾プレゼントキャンペーン",
+  "organizer": "ハイアールジャパンセールス株式会社",
+  "prize": "13.0kg ドラム式洗濯乾燥機 JW-FXH130A ほか",
+  "content": "いつも @haier_japan をご覧いただき、ありがとうございます! 皆様の日頃のご愛顧に感謝いたしまして、 フォロー&いいねキャンペーンを実施いたします🎉 抽選で1名様に、ハイアールの最新洗濯機3種の中から お好きな1台をプレゼント🎁 応募方法は、当アカウント @haier_japan をフォローと 本キャンペーン投稿へいいねするだけ❣️ ※こちらのアカウントをフォローしている方はこの投稿に いいね👍 のみで参加となります♪ たくさんのご応募、心よりお待ちしております🤗",
+  "method_text": "●応募方法: 1ハイアール公式Instagram( @haier_japan )をフォロー 2こちらの投稿に いいね👍 で応募完了 ●応募期間: 2026/11/18(水)〜12/16(水)",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-16",
+  "entry_url": "https://www.instagram.com/haier_japan/p/Df3fWB9HzIy/",
   "methods": [
-   "web"
+   "instagram"
   ],
-  "winners": null,
+  "winners": 1,
   "value_yen": null,
-  "avg_value_yen": null,
-  "score": 6.65,
+  "avg_value_yen": 300,
+  "score": 6.7,
   "excluded_reason": "",
-  "first_seen": "2026-12-15",
+  "first_seen": "2026-12-16",
   "notified": false
  },
  {
@@ -2811,6 +2581,29 @@
   "score": 6.15,
   "excluded_reason": "",
   "first_seen": "2026-12-05",
+  "notified": false
+ },
+ {
+  "id": "koubo:423287",
+  "url": "https://koubo.jp/contest/423287",
+  "title": "Oggi『shin 猿ヶ京』宿泊券 クリスマスプレゼントキャンペーン",
+  "organizer": "Oggi編集部",
+  "prize": "shin 猿ヶ京 1泊2日宿泊券(夕食・朝食付き)",
+  "content": "フォロー&いいねで応募完了♡ 群馬県・猿ヶ京温泉にある『shin 猿ヶ京』の1泊2日宿泊券を、抽選で1組2名様にプレゼント! 冬の猿ヶ京で、心ほどける温泉旅を。 『shin 猿ヶ京』は、無料で利用可能な2種類の貸切風呂もあるなど、温泉が充実したお宿。群馬・新潟・長野の食材を生かした夕食を堪能できるほか、日本酒ラウンジでは、三国の地酒を1杯200円から楽しめます。 冬の客室にはうれしいこたつも。温泉で温まり、おいしい食事とお酒を味わい、こたつでくつろぐ。寒い季節ならではの贅沢な宿時間を過ごしてみませんか? たくさんのご応募をお待ちしております!",
+  "method_text": "【応募方法】 1. Oggi公式Instagram(@oggi_mag)をフォロー 2. 本投稿にいいね! 【応募締切】 12月20日(日)23:59まで",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-20",
+  "entry_url": "https://www.instagram.com/oggi_mag/p/DgmX_F0kywK/",
+  "methods": [
+   "instagram"
+  ],
+  "winners": 1,
+  "value_yen": 50000,
+  "avg_value_yen": 200,
+  "score": 5.76,
+  "excluded_reason": "",
+  "first_seen": "2026-12-16",
   "notified": false
  },
  {
