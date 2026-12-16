@@ -1127,7 +1127,7 @@
   "winners": null,
   "value_yen": 10000,
   "avg_value_yen": 10000,
-  "score": 10.2,
+  "score": 10.7,
   "excluded_reason": "",
   "first_seen": "2026-12-03",
   "notified": false
@@ -2096,7 +2096,7 @@
   "winners": 53,
   "value_yen": 1000,
   "avg_value_yen": 339,
-  "score": 9.49,
+  "score": 9.99,
   "excluded_reason": "",
   "first_seen": "2026-12-08",
   "notified": false
@@ -2303,7 +2303,7 @@
   "winners": 150,
   "value_yen": null,
   "avg_value_yen": 300,
-  "score": 10.05,
+  "score": 10.55,
   "excluded_reason": "",
   "first_seen": "2026-12-08",
   "notified": false
@@ -2696,7 +2696,7 @@
   "winners": 501,
   "value_yen": 60000,
   "avg_value_yen": 1117,
-  "score": 12.72,
+  "score": 13.22,
   "excluded_reason": "",
   "first_seen": "2026-12-08",
   "notified": false
@@ -2742,8 +2742,8 @@
   "winners": 7000,
   "value_yen": 10000,
   "avg_value_yen": 10000,
-  "score": 17.89,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-08",
   "notified": false
  },
@@ -3758,7 +3758,7 @@
   "winners": 40,
   "value_yen": null,
   "avg_value_yen": 300,
-  "score": 8.82,
+  "score": 9.32,
   "excluded_reason": "",
   "first_seen": "2026-12-10",
   "notified": false
@@ -3988,8 +3988,8 @@
   "winners": 999,
   "value_yen": 10000,
   "avg_value_yen": 1000,
-  "score": 13.7,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-11",
   "notified": false
  },
@@ -4661,7 +4661,7 @@
   "winners": 60,
   "value_yen": null,
   "avg_value_yen": 300,
-  "score": 9.47,
+  "score": 9.97,
   "excluded_reason": "",
   "first_seen": "2026-12-15",
   "notified": false
@@ -4776,8 +4776,8 @@
   "winners": 5,
   "value_yen": 10000,
   "avg_value_yen": 10000,
-  "score": 11.76,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-15",
   "notified": false
  },
@@ -4799,8 +4799,8 @@
   "winners": null,
   "value_yen": 10000,
   "avg_value_yen": 10000,
-  "score": 10.8,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-15",
   "notified": false
  },
@@ -5144,7 +5144,7 @@
   "winners": 10,
   "value_yen": 10000,
   "avg_value_yen": 10000,
-  "score": 11.78,
+  "score": 12.28,
   "excluded_reason": "",
   "first_seen": "2026-12-15",
   "notified": false
@@ -5167,7 +5167,7 @@
   "winners": 30,
   "value_yen": null,
   "avg_value_yen": 300,
-  "score": 8.58,
+  "score": 9.08,
   "excluded_reason": "",
   "first_seen": "2026-12-15",
   "notified": false
@@ -5282,8 +5282,8 @@
   "winners": 40,
   "value_yen": 10000,
   "avg_value_yen": 3000,
-  "score": 12.12,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-15",
   "notified": false
  },
@@ -5306,7 +5306,7 @@
   "value_yen": 10000,
   "avg_value_yen": 1916,
   "score": -1.0,
-  "excluded_reason": "除外ワード: 作品",
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-15",
   "notified": false
  },
@@ -5328,8 +5328,8 @@
   "winners": 10,
   "value_yen": 10000,
   "avg_value_yen": 1000,
-  "score": 9.78,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-15",
   "notified": false
  },
@@ -5351,8 +5351,8 @@
   "winners": 10,
   "value_yen": 10000,
   "avg_value_yen": 10000,
-  "score": 12.08,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-15",
   "notified": false
  },
@@ -5397,8 +5397,8 @@
   "winners": 6,
   "value_yen": 50000,
   "avg_value_yen": 9583,
-  "score": 11.44,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-16",
   "notified": false
  },
@@ -5420,8 +5420,8 @@
   "winners": 20,
   "value_yen": 10000,
   "avg_value_yen": 10000,
-  "score": 12.64,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-16",
   "notified": false
  },
@@ -5443,8 +5443,8 @@
   "winners": 1,
   "value_yen": null,
   "avg_value_yen": 300,
-  "score": 6.7,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-16",
   "notified": false
  },
@@ -5466,9 +5466,57 @@
   "winners": 1,
   "value_yen": 50000,
   "avg_value_yen": 200,
-  "score": 5.76,
+  "score": 6.26,
   "excluded_reason": "",
   "first_seen": "2026-12-16",
+  "notified": false
+ },
+ "koubo:407651": {
+  "id": "koubo:407651",
+  "url": "https://koubo.jp/contest/407651",
+  "title": "藤巻百貨店 プレゼントキャンペーン",
+  "organizer": "藤巻百貨店",
+  "prize": "【ONO+8186】倉敷ウルトラライトデニム・フーデットコート",
+  "content": "寒暖差が大きい秋冬の中間着にぴったりなONO+8186の「倉敷ウルトラライトデニム・フーデットコート」。 ゆったりとしたシルエットで、肌寒いときにサッと羽織るだけでほどよく暖かさをキープ。ロンTやニットに合わせるだけで洗練された印象に仕上がります。デニムながら色移りの心配がなく、ご自宅の洗濯機で気軽に洗えるのも嬉しいポイント。カジュアルからシックな装いまで幅広く馴染み、ロングシーズン活躍する万能モデルをぜひこの機会にお試しください。",
+  "method_text": "■キャンペーン応募期間 2026年11月17日(火)〜2026年12月17日(木)23時59分まで ■応募方法 メールアドレスをご入力頂き、「応募する」ボタンを押してください。",
+  "eligibility": "日本国内にお住まいの方で、かつ賞品のお届け先が国内の方に限ります。",
+  "registration": "必要",
+  "deadline": "2026-12-17",
+  "entry_url": "https://fujimaki-select.com/apply.html?id=APPLY34",
+  "methods": [
+   "web"
+  ],
+  "winners": null,
+  "value_yen": null,
+  "avg_value_yen": null,
+  "score": 6.65,
+  "excluded_reason": "",
+  "first_seen": "2026-12-17",
+  "notified": false
+ },
+ "koubo:409937": {
+  "id": "koubo:409937",
+  "url": "https://koubo.jp/contest/409937",
+  "title": "AMPHI HOLIDAY2026 プレゼントキャンペーン",
+  "organizer": "株式会社ワコール",
+  "prize": "ホリデーシーズンを華やかに彩るAMPHIのアイテム",
+  "content": "ホリデーシーズンを華やかに彩るAMPHIのアイテムを、 抽選で合計3名様へプレゼント。 この季節ならではの特別なアイテムで、 心ときめくひとときをお楽しみください✨",
+  "method_text": "【応募方法】 Instagram ↓↓↓↓↓↓↓↓ 1AMHPI公式Instagramアカウント(@amphi_official)をフォロー 2この投稿に「いいね(ハート)」 3ハイライトのキャンペーンリンクから、応募フォームへ。必要事項を入力して応募完了✓ X(旧ツイッター) ↓↓↓↓↓↓↓↓ 1AMPHI公式X(@AMPHI_press)をフォロー 2この投稿をいいね&リポスト 3応募フォームへ必要事項を入力して完了!",
+  "eligibility": "応募条件 Instagram及びXアカウントをお持ちの方が対象です。 応募には、AMPHI公式アカウントのフォローと対象投稿のいいねもしくはリポストが必要です。 ワコールメンバーズに登録されている方",
+  "registration": "不要",
+  "deadline": "2026-12-17",
+  "entry_url": "https://member.wacoal.jp/campaigns/19935",
+  "methods": [
+   "x",
+   "instagram",
+   "web"
+  ],
+  "winners": 3,
+  "value_yen": null,
+  "avg_value_yen": 300,
+  "score": 7.6,
+  "excluded_reason": "",
+  "first_seen": "2026-12-17",
   "notified": false
  }
 }
