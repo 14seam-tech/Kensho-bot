@@ -686,7 +686,7 @@
   "winners": 10,
   "value_yen": 5000,
   "avg_value_yen": 5000,
-  "score": 9.93,
+  "score": 10.43,
   "excluded_reason": "",
   "first_seen": "2026-12-03",
   "notified": false
@@ -760,29 +760,6 @@
   "first_seen": "2026-12-03",
   "notified": false
  },
- "koubo:416407": {
-  "id": "koubo:416407",
-  "url": "https://koubo.jp/contest/416407",
-  "title": "『鬼武者 Way of the Sword』コラボ記念PV拡散キャンペーン",
-  "organizer": "株式会社セガ",
-  "prize": "えらべるPay 30,000円分",
-  "content": "本キャンペーンにご参加いただいた方の中から、抽選で1名様に30,000円分・10名様に3,000円分のえらべるPayをプレゼント!",
-  "method_text": "☑参加方法 1@d2megaten をフォロー 2この投稿をリポスト 12/5(土)23:59まで!",
-  "eligibility": "D×2公式X(@d2megaten)をフォローしている方 日本在住の方",
-  "registration": "不要",
-  "deadline": "2026-12-05",
-  "entry_url": "https://x.com/d2megaten/status/2127726975771103256",
-  "methods": [
-   "x"
-  ],
-  "winners": 11,
-  "value_yen": 30000,
-  "avg_value_yen": 5454,
-  "score": -1.0,
-  "excluded_reason": "締切済み",
-  "first_seen": "2026-12-03",
-  "notified": false
- },
  "koubo:415081": {
   "id": "koubo:415081",
   "url": "https://koubo.jp/contest/415081",
@@ -824,29 +801,6 @@
   "winners": 777,
   "value_yen": 10000,
   "avg_value_yen": 3000,
-  "score": -1.0,
-  "excluded_reason": "締切済み",
-  "first_seen": "2026-12-03",
-  "notified": false
- },
- "koubo:415103": {
-  "id": "koubo:415103",
-  "url": "https://koubo.jp/contest/415103",
-  "title": "木下グループスポーツスペシャル #福岡国際マラソン 2026プレゼントキャンペーン",
-  "organizer": "KBC九州朝日放送",
-  "prize": "選べるデジタルギフト1万円分",
-  "content": "「選べる #デジタルギフト 10000円分」 3名様にその場で当たる🎯",
-  "method_text": "【応募期間】 12月5日 23:59まで 【応募方法】 1 @kbc_info_ をフォロー 2 この投稿をリポストする 3 https://present.social-camp.com/kbc_info_/497610024978 でX連携して結果をチェック!",
-  "eligibility": "本キャンペーンへのご応募には、Xへの登録(無料)が必要です。X連携して、「 @kbc_info_ 」をフォローしたのち、指定の投稿をリポストすることで応募可能になります。複数のXアカウントで応募された場合、当選資格を無効とさせていただきます。景品の発送先は日本国内に限らせていただきますので、日本国内で賞品を受け取れる方のみご応募ください。未成年の方は、親権者の方が応募規約に同意いただいた上でキャンペーンの応募をお願いいたします",
-  "registration": "不要",
-  "deadline": "2026-12-05",
-  "entry_url": "https://x.com/kbc_info_/status/2127568476386775466",
-  "methods": [
-   "x"
-  ],
-  "winners": 3,
-  "value_yen": 10000,
-  "avg_value_yen": 10000,
   "score": -1.0,
   "excluded_reason": "締切済み",
   "first_seen": "2026-12-03",
@@ -942,29 +896,6 @@
   "avg_value_yen": null,
   "score": 7.05,
   "excluded_reason": "",
-  "first_seen": "2026-12-03",
-  "notified": false
- },
- "koubo:413725": {
-  "id": "koubo:413725",
-  "url": "https://koubo.jp/contest/413725",
-  "title": "#コミックマーケット109 出店記念キャンペーン",
-  "organizer": "RPG『白銀の城(はくぎんのしろ)』公式",
-  "prize": "Amazonギフトカード10,000円分",
-  "content": "フォロー&RPで、抽選で3名様にAmazonギフトカード10,000円分をプレゼント🎁",
-  "method_text": "応募締切:12/5(土)23:59 応募方法: 1:公式アカウントをフォロー 2:この投稿を李ポスト",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-05",
-  "entry_url": "https://x.com/SilverPalace_JA/status/2126496306801824024",
-  "methods": [
-   "x"
-  ],
-  "winners": 3,
-  "value_yen": 10000,
-  "avg_value_yen": 10000,
-  "score": -1.0,
-  "excluded_reason": "締切済み",
   "first_seen": "2026-12-03",
   "notified": false
  },
@@ -1225,52 +1156,6 @@
   "first_seen": "2026-12-04",
   "notified": false
  },
- "koubo:406199": {
-  "id": "koubo:406199",
-  "url": "https://koubo.jp/contest/406199",
-  "title": "SKYWARD今月のアンケート・プレゼント",
-  "organizer": "株式会社JALブランドコミュニケーション",
-  "prize": "福井勝山東急ホテル&リゾーツ1泊朝食付き宿泊券",
-  "content": "◆SKYWARD今月のアンケート・プレゼントはこちら↓ ・福井勝山東急ホテル&リゾーツ1泊朝食付き宿泊券 1組2名様 ・[東洋スチール] JALオリジナルツールボックス 2種類セット 2名様 ・QUOカード 5,000円分 10名様",
-  "method_text": "◆応募方法 アンケートフォームより必要項目を入力の上、ご応募ください。 応募者の中から厳正な抽選で当選者を決定します。応募は、お一人様1回にてお願いいたします。 ◆締切 2026年12月5日(土)23:59(日本時間)まで",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-05",
-  "entry_url": "https://www.jalbrand.co.jp/skyward202611/",
-  "methods": [
-   "web"
-  ],
-  "winners": 13,
-  "value_yen": 50000,
-  "avg_value_yen": 8153,
-  "score": -1.0,
-  "excluded_reason": "締切済み",
-  "first_seen": "2026-12-05",
-  "notified": false
- },
- "koubo:412633": {
-  "id": "koubo:412633",
-  "url": "https://koubo.jp/contest/412633",
-  "title": "SDGs推進 TGC しずおか 2027 ペアチケットが当たる フォロー&リポスト キャンペーン",
-  "organizer": "静鉄プロパティマネジメント株式会社",
-  "prize": "SDGs推進 TGC しずおか 2027 ペアチケット",
-  "content": "史上最大級のファッションフェスタ『SDGs推進 TGC しずおか 2027 by TOKYO GIRLS COLLECTION』が2027年1月9日(土) ツインメッセ静岡北館大展示場にて開催!新静岡セノバ公式キャラクター セノビーバー 公式X(@cenova_tokimeki)フォロー&リポストで抽選5組10名様に「SDGs推進 TGC しずおか 2027」ペアチケットが当たります。",
-  "method_text": "【応募方法🌳】 1本アカウントをフォロー 2この投稿をリポスト ※12/5(土)18:00まで",
-  "eligibility": "【応募条件】 公開アカウント、日本国内在住者のみ対象",
-  "registration": "不要",
-  "deadline": "2026-12-05",
-  "entry_url": "https://x.com/cenova_tokimeki/status/2123612301974774131",
-  "methods": [
-   "x"
-  ],
-  "winners": 5,
-  "value_yen": null,
-  "avg_value_yen": 300,
-  "score": -1.0,
-  "excluded_reason": "締切済み",
-  "first_seen": "2026-12-05",
-  "notified": false
- },
  "koubo:413425": {
   "id": "koubo:413425",
   "url": "https://koubo.jp/contest/413425",
@@ -1335,29 +1220,6 @@
   "winners": 15,
   "value_yen": 10000,
   "avg_value_yen": 10000,
-  "score": -1.0,
-  "excluded_reason": "締切済み",
-  "first_seen": "2026-12-05",
-  "notified": false
- },
- "koubo:413773": {
-  "id": "koubo:413773",
-  "url": "https://koubo.jp/contest/413773",
-  "title": "平田牧場いい肉の日プレゼントキャンペーン",
-  "organizer": "平田牧場",
-  "prize": "金華豚のしゃぶしゃぶセット",
-  "content": "11月29日はいい肉の日 🐷 日頃の感謝を込めて、金華豚のしゃぶしゃぶセットを抽選で5名様にプレゼントします🎁",
-  "method_text": "【応募方法】 1 @hiraboku をフォロー 2 この投稿をリポスト さらに、好きなお肉料理をリプライすると当選確率UP✨ 応募締切:12/5(土)23:59 みなさまのご応募をお待ちしております🤗",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-05",
-  "entry_url": "https://x.com/hiraboku/status/2126865992756109560",
-  "methods": [
-   "x"
-  ],
-  "winners": 5,
-  "value_yen": 3000,
-  "avg_value_yen": 3000,
   "score": -1.0,
   "excluded_reason": "締切済み",
   "first_seen": "2026-12-05",
@@ -3733,7 +3595,7 @@
   "winners": null,
   "value_yen": 1500,
   "avg_value_yen": 1500,
-  "score": 8.24,
+  "score": 8.74,
   "excluded_reason": "",
   "first_seen": "2026-12-11",
   "notified": false
@@ -3871,7 +3733,7 @@
   "winners": 1209,
   "value_yen": 500,
   "avg_value_yen": 500,
-  "score": 12.62,
+  "score": 13.12,
   "excluded_reason": "",
   "first_seen": "2026-12-11",
   "notified": false
@@ -5420,7 +5282,7 @@
   "winners": null,
   "value_yen": 3000,
   "avg_value_yen": 3000,
-  "score": 9.0,
+  "score": 9.5,
   "excluded_reason": "",
   "first_seen": "2026-12-17",
   "notified": false
@@ -5443,8 +5305,8 @@
   "winners": 2000,
   "value_yen": 50000,
   "avg_value_yen": 50000,
-  "score": 18.55,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-17",
   "notified": false
  },
@@ -5535,7 +5397,7 @@
   "winners": 5,
   "value_yen": null,
   "avg_value_yen": 300,
-  "score": 6.55,
+  "score": 7.05,
   "excluded_reason": "",
   "first_seen": "2026-12-17",
   "notified": false
@@ -6232,7 +6094,7 @@
   "winners": 1,
   "value_yen": 10000,
   "avg_value_yen": 10000,
-  "score": 10.3,
+  "score": 10.8,
   "excluded_reason": "",
   "first_seen": "2026-12-18",
   "notified": false
@@ -6301,8 +6163,8 @@
   "winners": null,
   "value_yen": 1500,
   "avg_value_yen": 1500,
-  "score": 8.54,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-18",
   "notified": false
  },
@@ -6509,8 +6371,8 @@
   "winners": null,
   "value_yen": null,
   "avg_value_yen": null,
-  "score": 7.25,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-19",
   "notified": false
  },
@@ -6532,8 +6394,8 @@
   "winners": 50,
   "value_yen": 3000,
   "avg_value_yen": 300,
-  "score": 9.41,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-19",
   "notified": false
  },
@@ -6555,9 +6417,78 @@
   "winners": null,
   "value_yen": null,
   "avg_value_yen": null,
-  "score": 7.35,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-19",
+  "notified": false
+ },
+ "koubo:353662": {
+  "id": "koubo:353662",
+  "url": "https://koubo.jp/contest/353662",
+  "title": "MOA美術館 プレゼントキャンペーン",
+  "organizer": "MOA美術館",
+  "prize": "MOA美術館ペア入館券 + 「La Pâtisserie du musée par Toshi Yoroizuka」ご招待券",
+  "content": "フォロー&いいね&コメントで 【MOA美術館ペア入館 + パティシエ鎧塚俊彦プロデュースのスイーツ店「La Pâtisserie du musée par Toshi Yoroizuka」ご招待】 MOA美術館公式Instagramは、皆さまのあたたかい応援のおかげでフォロワー10万人を達成いたしました👏😭 日頃の感謝の気持ちを込めて、プレゼントキャンペーンを開催いたします!",
+  "method_text": "1 MOA美術館公式アカウント( @moa_museum_of_art )をフォロー 2 キャンペーン投稿に「いいね!」 3 コメント欄に「MOA美術館の好きなところ」または「行ってみたい理由」を記入 例:「メインエントランスからの景観が好き!」「能楽堂に行ってみたい」など",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-20",
+  "entry_url": "https://www.instagram.com/p/Dbz-G-vkTku/",
+  "methods": [
+   "instagram"
+  ],
+  "winners": null,
+  "value_yen": null,
+  "avg_value_yen": null,
+  "score": 7.25,
+  "excluded_reason": "",
+  "first_seen": "2026-12-20",
+  "notified": false
+ },
+ "koubo:399105": {
+  "id": "koubo:399105",
+  "url": "https://koubo.jp/contest/399105",
+  "title": "2026年「でんき保安」初冬号のクイズ",
+  "organizer": "一般財団法人北海道電気保安協会",
+  "prize": "QUOカード1000円分&ホ-ちゃんグッズ",
+  "content": "クイズにご回答された方の中から抽選で10名様にQUOカード1000円分&ホ-ちゃんグッズを進呈いたします",
+  "method_text": "当協会のHP掲載の「でんき保安」発行のお知らせにある「クイズ応募フォーム」から必須項目を入力し、ご応募ください。",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-20",
+  "entry_url": "https://www.hochan.jp/57172/",
+  "methods": [
+   "web"
+  ],
+  "winners": 10,
+  "value_yen": 1000,
+  "avg_value_yen": 1000,
+  "score": 9.38,
+  "excluded_reason": "",
+  "first_seen": "2026-12-20",
+  "notified": false
+ },
+ "koubo:402966": {
+  "id": "koubo:402966",
+  "url": "https://koubo.jp/contest/402966",
+  "title": "はじまりの理由を知る 縁起実感キャンペーン",
+  "organizer": "島根県",
+  "prize": "松江しんじ湖温泉 旅館協議会宿泊補助券1万円分 ほか",
+  "content": "縁起に彩られた島根へ出かけてみませんか。 人気の温泉宿で使える宿泊補助券などを 抽選でプレゼント。 皆様のご応募をお待ちしております。",
+  "method_text": "当キャンペーンは2026年11月1日(日)から12月20日(日)23:59まで実施します。 応募フォームから、アンケートにご回答いただくことで応募完了となります。",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-20",
+  "entry_url": "https://www.kankou-shimane.com/shimaneengi2026/campaign.html",
+  "methods": [
+   "web"
+  ],
+  "winners": null,
+  "value_yen": 50000,
+  "avg_value_yen": 50000,
+  "score": 12.15,
+  "excluded_reason": "",
+  "first_seen": "2026-12-20",
   "notified": false
  }
 }

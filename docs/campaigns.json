@@ -1,28 +1,5 @@
 [
  {
-  "id": "koubo:425041",
-  "url": "https://koubo.jp/contest/425041",
-  "title": "『杖と剣の伝説』×『とある科学の超電磁砲T』 コラボ記念キャンペーン",
-  "organizer": "杖と剣の伝説",
-  "prize": "えらべるPay最大5万円分",
-  "content": "🎁最大5万円分のえらべるPayが 合計2,000名様にその場で当たる!",
-  "method_text": "■ 応募方法: 1@tsueken_JP をフォロー 2本ポストをリポスト 3下記URLからその場で結果を確認 https://x.rakusta.net/campaign/d1239a16-580c-4b7f-a624-d1b3cac07e15 ■ 応募期間: 本ポスト■12月17日(木)09:59まで 全体■12月19日(土)23:59まで",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-19",
-  "entry_url": "https://x.com/tsueken_JP",
-  "methods": [
-   "x"
-  ],
-  "winners": 2000,
-  "value_yen": 50000,
-  "avg_value_yen": 50000,
-  "score": 18.55,
-  "excluded_reason": "",
-  "first_seen": "2026-12-17",
-  "notified": false
- },
- {
   "id": "koubo:423483",
   "url": "https://koubo.jp/contest/423483",
   "title": "闘神転生記 原作再開&2027年アニメ化決定! プレゼントキャンペーン",
@@ -325,6 +302,29 @@
   "notified": false
  },
  {
+  "id": "koubo:421511",
+  "url": "https://koubo.jp/contest/421511",
+  "title": "12月9日は しそ焼酎「鍛高譚」の日 X限定 プレゼントキャンペーン!",
+  "organizer": "鍛高譚(たんたかたん)/合同酒精【公式】",
+  "prize": "北海道白糠漁協 恋問売れ筋セット",
+  "content": "フォロー&リポストで、北海道白糠漁協 恋問売れ筋セットや、鍛高譚シリーズのセット、えらべるデジタルセレクトギフト500円分を、 抽選で合計1,209名様にプレゼント!",
+  "method_text": "◆応募期間・応募方法 2026年12月 9日(水)~2026年12月23日(水)23時59分まで 1当アカウント(@tantakatan_godo)をフォロー 2毎日投稿する対象のキャンペーン投稿をリポスト 3当選者にのみ即時DM(チャット)で連絡",
+  "eligibility": "・日本国内に在住のXアカウントをお持ちで満20歳以上の方に限らせていただきます。 ・20歳未満の方の応募はできません。 ・応募は、一投稿お一人様一回限りとさせていただきます。 ・オエノングループの社員、家族および本キャンペーン関係者は応募できません。 ・同一応募者様による複数アカウントからの応募を確認した場合、1アカウントの応募のみを有効とみなし、それ以外の応募は無効といたします。 ・抽選時に、アカウントフォローと対象投稿のリポスト等、当選要件となる状態を維持いただいていることが確認できない場合、抽選の対象から外れることがあります。おおむね1カ月程度、本アカウントのフォローと対象投稿のリポストが分かる状態を継続いただくことをお勧めします。 ・応募者様のアカウントを非公開設定にしている場合は抽選対象外となります。 また、下記に当てはまる場合、ご当選の資格は無効となります。 ・ご当選通知のDMに対し返信期限までに手続きを履行いただけない場合や登録内容に不備があった場合 ・住所/転居先不明または長期不在などにより、賞品がお届けできなかった場合 ・当選者用の入力フォームを他者に共有した場合",
+  "registration": "不要",
+  "deadline": "2026-12-23",
+  "entry_url": "https://x.com/tantakatan_godo/status/2130165151328563261",
+  "methods": [
+   "x"
+  ],
+  "winners": 1209,
+  "value_yen": 500,
+  "avg_value_yen": 500,
+  "score": 13.12,
+  "excluded_reason": "",
+  "first_seen": "2026-12-11",
+  "notified": false
+ },
+ {
   "id": "koubo:416363",
   "url": "https://koubo.jp/contest/416363",
   "title": "ミツモアのピックアップサービスプレゼントキャンペーン",
@@ -414,29 +414,6 @@
   "score": 12.68,
   "excluded_reason": "",
   "first_seen": "2026-12-18",
-  "notified": false
- },
- {
-  "id": "koubo:421511",
-  "url": "https://koubo.jp/contest/421511",
-  "title": "12月9日は しそ焼酎「鍛高譚」の日 X限定 プレゼントキャンペーン!",
-  "organizer": "鍛高譚(たんたかたん)/合同酒精【公式】",
-  "prize": "北海道白糠漁協 恋問売れ筋セット",
-  "content": "フォロー&リポストで、北海道白糠漁協 恋問売れ筋セットや、鍛高譚シリーズのセット、えらべるデジタルセレクトギフト500円分を、 抽選で合計1,209名様にプレゼント!",
-  "method_text": "◆応募期間・応募方法 2026年12月 9日(水)~2026年12月23日(水)23時59分まで 1当アカウント(@tantakatan_godo)をフォロー 2毎日投稿する対象のキャンペーン投稿をリポスト 3当選者にのみ即時DM(チャット)で連絡",
-  "eligibility": "・日本国内に在住のXアカウントをお持ちで満20歳以上の方に限らせていただきます。 ・20歳未満の方の応募はできません。 ・応募は、一投稿お一人様一回限りとさせていただきます。 ・オエノングループの社員、家族および本キャンペーン関係者は応募できません。 ・同一応募者様による複数アカウントからの応募を確認した場合、1アカウントの応募のみを有効とみなし、それ以外の応募は無効といたします。 ・抽選時に、アカウントフォローと対象投稿のリポスト等、当選要件となる状態を維持いただいていることが確認できない場合、抽選の対象から外れることがあります。おおむね1カ月程度、本アカウントのフォローと対象投稿のリポストが分かる状態を継続いただくことをお勧めします。 ・応募者様のアカウントを非公開設定にしている場合は抽選対象外となります。 また、下記に当てはまる場合、ご当選の資格は無効となります。 ・ご当選通知のDMに対し返信期限までに手続きを履行いただけない場合や登録内容に不備があった場合 ・住所/転居先不明または長期不在などにより、賞品がお届けできなかった場合 ・当選者用の入力フォームを他者に共有した場合",
-  "registration": "不要",
-  "deadline": "2026-12-23",
-  "entry_url": "https://x.com/tantakatan_godo/status/2130165151328563261",
-  "methods": [
-   "x"
-  ],
-  "winners": 1209,
-  "value_yen": 500,
-  "avg_value_yen": 500,
-  "score": 12.62,
-  "excluded_reason": "",
-  "first_seen": "2026-12-11",
   "notified": false
  },
  {
@@ -669,6 +646,29 @@
   "score": 12.24,
   "excluded_reason": "",
   "first_seen": "2026-12-03",
+  "notified": false
+ },
+ {
+  "id": "koubo:402966",
+  "url": "https://koubo.jp/contest/402966",
+  "title": "はじまりの理由を知る 縁起実感キャンペーン",
+  "organizer": "島根県",
+  "prize": "松江しんじ湖温泉 旅館協議会宿泊補助券1万円分 ほか",
+  "content": "縁起に彩られた島根へ出かけてみませんか。 人気の温泉宿で使える宿泊補助券などを 抽選でプレゼント。 皆様のご応募をお待ちしております。",
+  "method_text": "当キャンペーンは2026年11月1日(日)から12月20日(日)23:59まで実施します。 応募フォームから、アンケートにご回答いただくことで応募完了となります。",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-20",
+  "entry_url": "https://www.kankou-shimane.com/shimaneengi2026/campaign.html",
+  "methods": [
+   "web"
+  ],
+  "winners": null,
+  "value_yen": 50000,
+  "avg_value_yen": 50000,
+  "score": 12.15,
+  "excluded_reason": "",
+  "first_seen": "2026-12-20",
   "notified": false
  },
  {
@@ -1340,6 +1340,29 @@
   "notified": false
  },
  {
+  "id": "koubo:425737",
+  "url": "https://koubo.jp/contest/425737",
+  "title": "\\師走も味方ブランパン!キャンペーン/",
+  "organizer": "株式会社ローソン",
+  "prize": "QUOカードPay 10,000円分",
+  "content": "抽選で1名様にQUOカードPay1万円分プレゼント",
+  "method_text": "1 @akiko_lawson をフォロー 2「師走も味方ブランパン」とコメントして引用ポスト",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-23",
+  "entry_url": "https://x.com/akiko_lawson/status/2133321276835987937",
+  "methods": [
+   "x"
+  ],
+  "winners": 1,
+  "value_yen": 10000,
+  "avg_value_yen": 10000,
+  "score": 10.8,
+  "excluded_reason": "",
+  "first_seen": "2026-12-18",
+  "notified": false
+ },
+ {
   "id": "koubo:425738",
   "url": "https://koubo.jp/contest/425738",
   "title": "名古屋市、マルチコピー機「コンビニ交付」開始リポストキャンペーン",
@@ -1618,6 +1641,29 @@
   "notified": false
  },
  {
+  "id": "koubo:416409",
+  "url": "https://koubo.jp/contest/416409",
+  "title": "FMVまいにち雑学クイズ 2026年 12月度キャンペーン",
+  "organizer": "富士通クライアントコンピューティング株式会社",
+  "prize": "Amazonギフトカード5,000円分",
+  "content": "正解者の中から抽選で10名様にAmazonギフトカード5,000円分をプレゼントいたします。",
+  "method_text": "◆キャンペーン期間 2026年12月2日(水)~2026年12月23日(水) ◆応募方法 ◯FMV members 未登録の場合 FMV members 登録」を選択すると別タブが開きますので、登録後、このページに戻って「解答・応募はこちら」ボタンから応募をしてください。 ◯FMV members 登録済みの場合 応募フォームより応募をして下さい。 ※当選のお知らせに必要になりますので、必ずメールアドレスをご登録ください。 ※ログイン画面が表示された場合は、FMV membersにログインしてから解答してください。",
+  "eligibility": "下記の条件をすべて満たす方が抽選の対象となります。 (1)FMV members に登録済みの方 (2)期間中に本キャンペーンへ応募した方のうち、クイズに正解された方 (3)抽選時点でFMV membersに継続して加入していて、メールアドレスの登録が完了している方 ※当社、ならびに関係会社従業員の方のご応募はお控えください。",
+  "registration": "必要",
+  "deadline": "2026-12-23",
+  "entry_url": "https://fmv-mypage.fmworld.net/quiz/",
+  "methods": [
+   "web"
+  ],
+  "winners": 10,
+  "value_yen": 5000,
+  "avg_value_yen": 5000,
+  "score": 10.43,
+  "excluded_reason": "",
+  "first_seen": "2026-12-03",
+  "notified": false
+ },
+ {
   "id": "koubo:424185",
   "url": "https://koubo.jp/contest/424185",
   "title": "ハイセンスから今年最後のクリスマスプレゼントキャンペーン",
@@ -1661,29 +1707,6 @@
   "score": 10.3,
   "excluded_reason": "",
   "first_seen": "2026-12-17",
-  "notified": false
- },
- {
-  "id": "koubo:425737",
-  "url": "https://koubo.jp/contest/425737",
-  "title": "\\師走も味方ブランパン!キャンペーン/",
-  "organizer": "株式会社ローソン",
-  "prize": "QUOカードPay 10,000円分",
-  "content": "抽選で1名様にQUOカードPay1万円分プレゼント",
-  "method_text": "1 @akiko_lawson をフォロー 2「師走も味方ブランパン」とコメントして引用ポスト",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-23",
-  "entry_url": "https://x.com/akiko_lawson/status/2133321276835987937",
-  "methods": [
-   "x"
-  ],
-  "winners": 1,
-  "value_yen": 10000,
-  "avg_value_yen": 10000,
-  "score": 10.3,
-  "excluded_reason": "",
-  "first_seen": "2026-12-18",
   "notified": false
  },
  {
@@ -1802,29 +1825,6 @@
   "notified": false
  },
  {
-  "id": "koubo:416409",
-  "url": "https://koubo.jp/contest/416409",
-  "title": "FMVまいにち雑学クイズ 2026年 12月度キャンペーン",
-  "organizer": "富士通クライアントコンピューティング株式会社",
-  "prize": "Amazonギフトカード5,000円分",
-  "content": "正解者の中から抽選で10名様にAmazonギフトカード5,000円分をプレゼントいたします。",
-  "method_text": "◆キャンペーン期間 2026年12月2日(水)~2026年12月23日(水) ◆応募方法 ◯FMV members 未登録の場合 FMV members 登録」を選択すると別タブが開きますので、登録後、このページに戻って「解答・応募はこちら」ボタンから応募をしてください。 ◯FMV members 登録済みの場合 応募フォームより応募をして下さい。 ※当選のお知らせに必要になりますので、必ずメールアドレスをご登録ください。 ※ログイン画面が表示された場合は、FMV membersにログインしてから解答してください。",
-  "eligibility": "下記の条件をすべて満たす方が抽選の対象となります。 (1)FMV members に登録済みの方 (2)期間中に本キャンペーンへ応募した方のうち、クイズに正解された方 (3)抽選時点でFMV membersに継続して加入していて、メールアドレスの登録が完了している方 ※当社、ならびに関係会社従業員の方のご応募はお控えください。",
-  "registration": "必要",
-  "deadline": "2026-12-23",
-  "entry_url": "https://fmv-mypage.fmworld.net/quiz/",
-  "methods": [
-   "web"
-  ],
-  "winners": 10,
-  "value_yen": 5000,
-  "avg_value_yen": 5000,
-  "score": 9.93,
-  "excluded_reason": "",
-  "first_seen": "2026-12-03",
-  "notified": false
- },
- {
   "id": "koubo:402766",
   "url": "https://koubo.jp/contest/402766",
   "title": "「フジッコ大感謝祭」Xフォロー&リポストキャンペーン",
@@ -1940,26 +1940,26 @@
   "notified": false
  },
  {
-  "id": "koubo:413759",
-  "url": "https://koubo.jp/contest/413759",
-  "title": "福島県大玉村のお米キャンペーン",
-  "organizer": "株式会社宮城読売IS福島支社",
-  "prize": "福島県大玉村のあだたらの恵5kg",
-  "content": "福島県大玉村についてのアンケートにご回答いただいた方の中から抽選で 50 名様に 福島県大玉村のあだたらの恵をプレゼント!",
-  "method_text": "応募期間 2026年11月20日(金)~12月19日(土) 応募方法 当サイトの応募フォームよりアンケートにご回答のうえ、ご応募ください。",
-  "eligibility": "応募期間中に、当サイトの応募フォームにてアンケートにご回答いただいた方 ※ただし、『福島再生加速化交付金』の目的より福島県在住者は対象外とさせて頂きます。",
+  "id": "koubo:425075",
+  "url": "https://koubo.jp/contest/425075",
+  "title": "国産豚総選挙 第3弾",
+  "organizer": "とんかつ 松のや",
+  "prize": "「1位」に輝いたお肉&松屋フーズお食事券5枚",
+  "content": "そして、本日より投票受付スタート🗳️ あなたの推し銘柄はどれ!? 🔥 エントリーする3銘柄はこちら! ・ 日本ハム「麦小町」 ・Sフーズ「ゆめの大地」 ・伊藤ハム「国産豚肉 穀うま®」 皆さまの一票をお待ちしております✨",
+  "method_text": "👇投票はこちら https://area31.smp.ne.jp/area/is?SMPFORM=liqi-mcngnb-e8ab552b7de5e176b90161d34e11c228 ⏰投票は12月23日(水)23時59分まで!",
+  "eligibility": "資格不問",
   "registration": "不要",
-  "deadline": "2026-12-19",
-  "entry_url": "https://otamalife-fukushima.jp/campaign/2026/",
+  "deadline": "2026-12-23",
+  "entry_url": "https://x.com/matsu_noya/status/2130588380102849005",
   "methods": [
-   "web"
+   "x"
   ],
-  "winners": 50,
+  "winners": null,
   "value_yen": 3000,
-  "avg_value_yen": 300,
-  "score": 9.41,
+  "avg_value_yen": 3000,
+  "score": 9.5,
   "excluded_reason": "",
-  "first_seen": "2026-12-19",
+  "first_seen": "2026-12-17",
   "notified": false
  },
  {
@@ -2006,6 +2006,29 @@
   "score": 9.39,
   "excluded_reason": "",
   "first_seen": "2026-12-17",
+  "notified": false
+ },
+ {
+  "id": "koubo:399105",
+  "url": "https://koubo.jp/contest/399105",
+  "title": "2026年「でんき保安」初冬号のクイズ",
+  "organizer": "一般財団法人北海道電気保安協会",
+  "prize": "QUOカード1000円分&ホ-ちゃんグッズ",
+  "content": "クイズにご回答された方の中から抽選で10名様にQUOカード1000円分&ホ-ちゃんグッズを進呈いたします",
+  "method_text": "当協会のHP掲載の「でんき保安」発行のお知らせにある「クイズ応募フォーム」から必須項目を入力し、ご応募ください。",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-20",
+  "entry_url": "https://www.hochan.jp/57172/",
+  "methods": [
+   "web"
+  ],
+  "winners": 10,
+  "value_yen": 1000,
+  "avg_value_yen": 1000,
+  "score": 9.38,
+  "excluded_reason": "",
+  "first_seen": "2026-12-20",
   "notified": false
  },
  {
@@ -2218,29 +2241,6 @@
   "notified": false
  },
  {
-  "id": "koubo:425075",
-  "url": "https://koubo.jp/contest/425075",
-  "title": "国産豚総選挙 第3弾",
-  "organizer": "とんかつ 松のや",
-  "prize": "「1位」に輝いたお肉&松屋フーズお食事券5枚",
-  "content": "そして、本日より投票受付スタート🗳️ あなたの推し銘柄はどれ!? 🔥 エントリーする3銘柄はこちら! ・ 日本ハム「麦小町」 ・Sフーズ「ゆめの大地」 ・伊藤ハム「国産豚肉 穀うま®」 皆さまの一票をお待ちしております✨",
-  "method_text": "👇投票はこちら https://area31.smp.ne.jp/area/is?SMPFORM=liqi-mcngnb-e8ab552b7de5e176b90161d34e11c228 ⏰投票は12月23日(水)23時59分まで!",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-23",
-  "entry_url": "https://x.com/matsu_noya/status/2130588380102849005",
-  "methods": [
-   "x"
-  ],
-  "winners": null,
-  "value_yen": 3000,
-  "avg_value_yen": 3000,
-  "score": 9.0,
-  "excluded_reason": "",
-  "first_seen": "2026-12-17",
-  "notified": false
- },
- {
   "id": "koubo:417319",
   "url": "https://koubo.jp/contest/417319",
   "title": "図書カードNEXT 2000円分が毎月当たる!ヨメルバ会員限定アンケート実施中!(12月)",
@@ -2307,6 +2307,29 @@
   "score": 8.76,
   "excluded_reason": "",
   "first_seen": "2026-12-09",
+  "notified": false
+ },
+ {
+  "id": "koubo:421556",
+  "url": "https://koubo.jp/contest/421556",
+  "title": "AKB48×JA共済 交通安全キャンペーン第2弾",
+  "organizer": "全国共済農業協同組合連合会",
+  "prize": "メンバーサイン入りポスター",
+  "content": "動画を見てオリジナルグッズがその場で当たる! 森川優さんが教える交通安全の神アクション✨",
+  "method_text": "1本アカウントをフォロー 2この投稿をリポスト 3画像をタップして動画を視聴🎦 締切:12/23(水) 23:59まで",
+  "eligibility": "日本国内にお住まいで、賞品の発送先が日本国内の方。 本規約に同意いただける方。 未成年の方は、親権者の同意を得たうえでご応募ください。未成年の方が応募された場合は、親権者の同意を得ているものとみなします。 SNSから応募する場合は、応募に使用する各SNSの利用規約を遵守し、公開設定のアカウントを保有している方。 JAおよびJA共済、および本キャンペーンの運営関係者ではない方。",
+  "registration": "不要",
+  "deadline": "2026-12-23",
+  "entry_url": "https://x.com/JAkyosai_safety",
+  "methods": [
+   "x"
+  ],
+  "winners": null,
+  "value_yen": 1500,
+  "avg_value_yen": 1500,
+  "score": 8.74,
+  "excluded_reason": "",
+  "first_seen": "2026-12-11",
   "notified": false
  },
  {
@@ -2402,29 +2425,6 @@
   "notified": false
  },
  {
-  "id": "koubo:425669",
-  "url": "https://koubo.jp/contest/425669",
-  "title": "1位芸人予想クイズキャンペーン",
-  "organizer": "TBS 芸人総選挙",
-  "prize": "1位芸人サイン入りポスター",
-  "content": "★応募方法★ 今年面白かった芸人1位を予想しよう! #TBS芸人総選挙2026 と 1位だと思う芸人を投稿すると抽選で豪華プレゼントが当たる🎁 \\さらに大チャンス✨/ 👇の投票用紙に1位芸人を予想して記入し画像を一緒に投稿すると当選確率がUP!💥",
-  "method_text": "📝応募方法 1フォロー 2指定のタグと「1位芸人予想」を投稿 🎯リプ欄の投票用紙に記入→画像投稿で当選確率UP✨",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-19",
-  "entry_url": "https://x.com/geinin_sosenkyo/status/2132671996526002590",
-  "methods": [
-   "x"
-  ],
-  "winners": null,
-  "value_yen": 1500,
-  "avg_value_yen": 1500,
-  "score": 8.54,
-  "excluded_reason": "",
-  "first_seen": "2026-12-18",
-  "notified": false
- },
- {
   "id": "koubo:425183",
   "url": "https://koubo.jp/contest/425183",
   "title": "気仙沼ファンクラブ会員3万人突破記念!「私の好きな気仙沼」コメントキャンペーン",
@@ -2446,29 +2446,6 @@
   "score": 8.3,
   "excluded_reason": "",
   "first_seen": "2026-12-18",
-  "notified": false
- },
- {
-  "id": "koubo:421556",
-  "url": "https://koubo.jp/contest/421556",
-  "title": "AKB48×JA共済 交通安全キャンペーン第2弾",
-  "organizer": "全国共済農業協同組合連合会",
-  "prize": "メンバーサイン入りポスター",
-  "content": "動画を見てオリジナルグッズがその場で当たる! 森川優さんが教える交通安全の神アクション✨",
-  "method_text": "1本アカウントをフォロー 2この投稿をリポスト 3画像をタップして動画を視聴🎦 締切:12/23(水) 23:59まで",
-  "eligibility": "日本国内にお住まいで、賞品の発送先が日本国内の方。 本規約に同意いただける方。 未成年の方は、親権者の同意を得たうえでご応募ください。未成年の方が応募された場合は、親権者の同意を得ているものとみなします。 SNSから応募する場合は、応募に使用する各SNSの利用規約を遵守し、公開設定のアカウントを保有している方。 JAおよびJA共済、および本キャンペーンの運営関係者ではない方。",
-  "registration": "不要",
-  "deadline": "2026-12-23",
-  "entry_url": "https://x.com/JAkyosai_safety",
-  "methods": [
-   "x"
-  ],
-  "winners": null,
-  "value_yen": 1500,
-  "avg_value_yen": 1500,
-  "score": 8.24,
-  "excluded_reason": "",
-  "first_seen": "2026-12-11",
   "notified": false
  },
  {
@@ -2633,29 +2610,6 @@
   "notified": false
  },
  {
-  "id": "koubo:414458",
-  "url": "https://koubo.jp/contest/414458",
-  "title": "中央区ブランドプレゼント",
-  "organizer": "NPO法人東京中央ネット",
-  "prize": "三井記念美術館 ペアご鑑賞券 ほか",
-  "content": "東京中央ネットでは毎月、中央区内の企業の商品や美術館チケットなどの「中央区ブランド」をプレゼントしています。 ぜひステキな賞品を手に入れてください。",
-  "method_text": "主催者WEBサイトにアクセスし、各プレゼント賞品の「応募する」をクリックし、リンクの応募フォームからご応募ください。",
-  "eligibility": "どなたでも応募できます。※賞品のうち酒類(日本橋美人梅酒を含む詰合せ)の当選は20歳以上の方に限ります。",
-  "registration": "不要",
-  "deadline": "2026-12-19",
-  "entry_url": "https://www.web.tokyochuo.net/blank-10",
-  "methods": [
-   "web"
-  ],
-  "winners": null,
-  "value_yen": null,
-  "avg_value_yen": null,
-  "score": 7.35,
-  "excluded_reason": "",
-  "first_seen": "2026-12-19",
-  "notified": false
- },
- {
   "id": "koubo:424217",
   "url": "https://koubo.jp/contest/424217",
   "title": "LOCTITEと楽しむ!あったかクリスマスプレゼントキャンペーン",
@@ -2679,17 +2633,17 @@
   "notified": false
  },
  {
-  "id": "koubo:412963",
-  "url": "https://koubo.jp/contest/412963",
-  "title": "モリモトレントプレゼント企画",
-  "organizer": "モリモトレント",
-  "prize": "Artek STOOL60/ブラックリノリウムなど",
-  "content": "モリモトレント【公式】モリモトクオリティ @morimotorent_officialでは、 暮らしに上質な彩りを添える、人気ブランドのデザインスツールが当たるプレゼント企画を開催中!",
-  "method_text": "1)公式アカウント(@morimotorent_official)をフォロー 2)キャンペーン投稿をいいね 3)欲しい商品を選んでコメント",
+  "id": "koubo:353662",
+  "url": "https://koubo.jp/contest/353662",
+  "title": "MOA美術館 プレゼントキャンペーン",
+  "organizer": "MOA美術館",
+  "prize": "MOA美術館ペア入館券 + 「La Pâtisserie du musée par Toshi Yoroizuka」ご招待券",
+  "content": "フォロー&いいね&コメントで 【MOA美術館ペア入館 + パティシエ鎧塚俊彦プロデュースのスイーツ店「La Pâtisserie du musée par Toshi Yoroizuka」ご招待】 MOA美術館公式Instagramは、皆さまのあたたかい応援のおかげでフォロワー10万人を達成いたしました👏😭 日頃の感謝の気持ちを込めて、プレゼントキャンペーンを開催いたします!",
+  "method_text": "1 MOA美術館公式アカウント( @moa_museum_of_art )をフォロー 2 キャンペーン投稿に「いいね!」 3 コメント欄に「MOA美術館の好きなところ」または「行ってみたい理由」を記入 例:「メインエントランスからの景観が好き!」「能楽堂に行ってみたい」など",
   "eligibility": "資格不問",
   "registration": "不要",
-  "deadline": "2026-12-19",
-  "entry_url": "https://www.instagram.com/p/Df7WxT1gBT8/",
+  "deadline": "2026-12-20",
+  "entry_url": "https://www.instagram.com/p/Dbz-G-vkTku/",
   "methods": [
    "instagram"
   ],
@@ -2698,7 +2652,7 @@
   "avg_value_yen": null,
   "score": 7.25,
   "excluded_reason": "",
-  "first_seen": "2026-12-19",
+  "first_seen": "2026-12-20",
   "notified": false
  },
  {
@@ -2815,6 +2769,29 @@
   "score": 7.05,
   "excluded_reason": "",
   "first_seen": "2026-12-15",
+  "notified": false
+ },
+ {
+  "id": "koubo:424546",
+  "url": "https://koubo.jp/contest/424546",
+  "title": "ナビトモ 映画「蜘蛛女のキス」チケットホルダープレゼントキャンペーン",
+  "organizer": "松竹ブロードキャスティング株式会社",
+  "prize": "映画「蜘蛛女のキス」チケットホルダー",
+  "content": "12月25日(金)より、TOHOシネマズ 日比谷にて先行公開、2027年1月1日(金)より、全国公開 『グレイテスト・ショーマン』『ドリームガールズ』のビル・コンドン監督×マット・デイモン&ベン・アフレック製作総指揮 ジェニファー・ロペスが魅せる、圧巻の歌とダンス! トニー賞を席巻した傑作ブロードウェイ・ミュージカル、待望の映画化! 映画「蜘蛛女のキス」のチケットホルダーを5名様にプレゼント!",
+  "method_text": "※応募するにはログインをする必要があります。 ・メンバー登録をしている方はログインしてください。 ・メンバー登録をしていない方はメンバー登録をしてください。",
+  "eligibility": "ナビトモメンバー限定",
+  "registration": "必要",
+  "deadline": "2026-12-23",
+  "entry_url": "https://www.navi-tomo.com/monitor/detail.php?id=557",
+  "methods": [
+   "web"
+  ],
+  "winners": 5,
+  "value_yen": null,
+  "avg_value_yen": 300,
+  "score": 7.05,
+  "excluded_reason": "",
+  "first_seen": "2026-12-17",
   "notified": false
  },
  {
@@ -3002,29 +2979,6 @@
   "score": 6.55,
   "excluded_reason": "",
   "first_seen": "2026-12-03",
-  "notified": false
- },
- {
-  "id": "koubo:424546",
-  "url": "https://koubo.jp/contest/424546",
-  "title": "ナビトモ 映画「蜘蛛女のキス」チケットホルダープレゼントキャンペーン",
-  "organizer": "松竹ブロードキャスティング株式会社",
-  "prize": "映画「蜘蛛女のキス」チケットホルダー",
-  "content": "12月25日(金)より、TOHOシネマズ 日比谷にて先行公開、2027年1月1日(金)より、全国公開 『グレイテスト・ショーマン』『ドリームガールズ』のビル・コンドン監督×マット・デイモン&ベン・アフレック製作総指揮 ジェニファー・ロペスが魅せる、圧巻の歌とダンス! トニー賞を席巻した傑作ブロードウェイ・ミュージカル、待望の映画化! 映画「蜘蛛女のキス」のチケットホルダーを5名様にプレゼント!",
-  "method_text": "※応募するにはログインをする必要があります。 ・メンバー登録をしている方はログインしてください。 ・メンバー登録をしていない方はメンバー登録をしてください。",
-  "eligibility": "ナビトモメンバー限定",
-  "registration": "必要",
-  "deadline": "2026-12-23",
-  "entry_url": "https://www.navi-tomo.com/monitor/detail.php?id=557",
-  "methods": [
-   "web"
-  ],
-  "winners": 5,
-  "value_yen": null,
-  "avg_value_yen": 300,
-  "score": 6.55,
-  "excluded_reason": "",
-  "first_seen": "2026-12-17",
   "notified": false
  },
  {
