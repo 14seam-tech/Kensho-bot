@@ -178,31 +178,8 @@
   "winners": 126,
   "value_yen": null,
   "avg_value_yen": 438,
-  "score": 10.21,
+  "score": 10.71,
   "excluded_reason": "",
-  "first_seen": "2026-12-03",
-  "notified": false
- },
- "koubo:416297": {
-  "id": "koubo:416297",
-  "url": "https://koubo.jp/contest/416297",
-  "title": "SK-II公式Xキャンペーン",
-  "organizer": "SK-II(エスケーツー)",
-  "prize": "MINAさん直筆サイン入りミニ写真付き ホリデースペシャルセット",
-  "content": "トライアルキットとハンドクリームのスペシャルセットが抽選で5名様に✨ カウンセリングチケットが抽選で20,000名様に当たる🤍",
-  "method_text": "応募方法 1️⃣@SKII_Japan をフォロー 2️⃣本投稿をリポスト 3️⃣画像タップで抽選結果をCheck 応募期間 2026年12月1日(火) ~ 12月7日(月)23:59まで",
-  "eligibility": "・SK-II(エスケーツー)公式Xアカウント「@SKII_Japan」をフォローし、対象投稿をリポストしていただける方 ・応募規約に同意していただいた方 ・日本国内にお住まいの方 ・満18歳以上の方",
-  "registration": "不要",
-  "deadline": "2026-12-07",
-  "entry_url": "https://x.com/SKII_Japan/status/2127689170139431151",
-  "methods": [
-   "x"
-  ],
-  "winners": 20005,
-  "value_yen": 3000,
-  "avg_value_yen": 300,
-  "score": -1.0,
-  "excluded_reason": "締切済み",
   "first_seen": "2026-12-03",
   "notified": false
  },
@@ -386,7 +363,7 @@
   "winners": 200,
   "value_yen": null,
   "avg_value_yen": 300,
-  "score": 10.5,
+  "score": 11.0,
   "excluded_reason": "",
   "first_seen": "2026-12-03",
   "notified": false
@@ -640,7 +617,7 @@
   "winners": 1006,
   "value_yen": 60000,
   "avg_value_yen": 606,
-  "score": 12.46,
+  "score": 12.96,
   "excluded_reason": "",
   "first_seen": "2026-12-03",
   "notified": false
@@ -714,29 +691,6 @@
   "first_seen": "2026-12-03",
   "notified": false
  },
- "koubo:416404": {
-  "id": "koubo:416404",
-  "url": "https://koubo.jp/contest/416404",
-  "title": "\\ 「勘定奉行クラウド杯 球王決定戦」放送記念 / 球王決定戦は“おまかせあれ”Xプレゼントキャンペーン",
-  "organizer": "勘定奉行のOBC",
-  "prize": "球王決定戦出場プロ野球選手の直筆サイン",
-  "content": "#球王決定戦 出場選手全員の直筆サインを3名様に! Wチャンスで!QUOカードPay3,000円分を10名様にプレゼント!",
-  "method_text": "【キャンペーン応募期間】 2026年12月1日(火)~12月7日(月) 23:59 【応募方法】 1.OBC公式Xアカウント @bugyocloud( https://x.com/bugyocloud)をフォロー 2.指定のキャンペーン投稿に番組の感想や応援コメントを記載の上、引用リポスト",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-07",
-  "entry_url": "https://corp.obc.co.jp/news/nr26112401",
-  "methods": [
-   "x"
-  ],
-  "winners": 13,
-  "value_yen": 3000,
-  "avg_value_yen": 2653,
-  "score": -1.0,
-  "excluded_reason": "締切済み",
-  "first_seen": "2026-12-03",
-  "notified": false
- },
  "koubo:415081": {
   "id": "koubo:415081",
   "url": "https://koubo.jp/contest/415081",
@@ -760,29 +714,6 @@
   "first_seen": "2026-12-03",
   "notified": false
  },
- "koubo:415085": {
-  "id": "koubo:415085",
-  "url": "https://koubo.jp/contest/415085",
-  "title": "#ゾンビのあふれた世界で俺だけが襲われない フォロー&リポストキャンペーン!",
-  "organizer": "株式会社フロンティアワークス",
-  "prize": "極選和牛セレクション1万円分",
-  "content": "合計777名様にその場で当たる🎯 高級お肉を手に入れて ゾンビのあふれた世界で生き残れ!",
-  "method_text": "🎁参加方法 1⃣このアカウントをフォロー 2⃣本投稿を12/7(月)17:59までにリポスト 3⃣抽選URLで結果を確認🔽 https://gcp.giftee.biz/@zom_ore_261201_m9egRyZt 12月7日(月)17:59まで!",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-07",
-  "entry_url": "https://x.com/zom_ore/status/2127598610741395750",
-  "methods": [
-   "x"
-  ],
-  "winners": 777,
-  "value_yen": 10000,
-  "avg_value_yen": 3000,
-  "score": -1.0,
-  "excluded_reason": "締切済み",
-  "first_seen": "2026-12-03",
-  "notified": false
- },
  "koubo:415087": {
   "id": "koubo:415087",
   "url": "https://koubo.jp/contest/415087",
@@ -801,7 +732,7 @@
   "winners": 260,
   "value_yen": 10000,
   "avg_value_yen": 1000,
-  "score": 12.03,
+  "score": 12.53,
   "excluded_reason": "",
   "first_seen": "2026-12-03",
   "notified": false
@@ -894,29 +825,6 @@
   "winners": null,
   "value_yen": 10000,
   "avg_value_yen": 10000,
-  "score": -1.0,
-  "excluded_reason": "締切済み",
-  "first_seen": "2026-12-03",
-  "notified": false
- },
- "koubo:413829": {
-  "id": "koubo:413829",
-  "url": "https://koubo.jp/contest/413829",
-  "title": "「ビックカメラギフトカード1万円分」プレゼントキャンペーン",
-  "organizer": "ビックカメラ【公式】",
-  "prize": "ビックカメラギフトカード10,000円分",
-  "content": "抽選で5名様に「ビックカメラギフトカード10,000円分」をプレゼント🎁",
-  "method_text": "@biccameraE をフォローしてリポスト! ⏰締切:12/7(月)23:59",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-07",
-  "entry_url": "https://x.com/biccameraE/status/2126149141571272722",
-  "methods": [
-   "x"
-  ],
-  "winners": 5,
-  "value_yen": 60000,
-  "avg_value_yen": 60000,
   "score": -1.0,
   "excluded_reason": "締切済み",
   "first_seen": "2026-12-03",
@@ -1034,7 +942,7 @@
   "winners": 50,
   "value_yen": 3000,
   "avg_value_yen": 3000,
-  "score": 11.51,
+  "score": 12.01,
   "excluded_reason": "",
   "first_seen": "2026-12-04",
   "notified": false
@@ -1058,29 +966,6 @@
   "winners": 12,
   "value_yen": null,
   "avg_value_yen": 300,
-  "score": -1.0,
-  "excluded_reason": "締切済み",
-  "first_seen": "2026-12-04",
-  "notified": false
- },
- "koubo:416561": {
-  "id": "koubo:416561",
-  "url": "https://koubo.jp/contest/416561",
-  "title": "「クリスマスの幸せを広げよう」プレゼントキャンペーン",
-  "organizer": "Post-it Japan ポスト・イット®",
-  "prize": "ポスト・イット® 製品",
-  "content": "クリスマスの幸せを広げよう🎄 「クリスマスの幸せを広げよう」プレゼントキャンペーンに参加しませんか? 大切な人へ心を込めたメッセージを贈ると、ポスト・イット® 製品が当たるチャンス!🎁✨ 応募方法はこちら👇",
-  "method_text": "❤️ @postitjapan をフォロー&この投稿にいいね! 💌 クリスマスメッセージを届けたい相手を教えてね! 💗 恋人 🏠 家族💼 同僚 🤝 友達 🎅 サンタ",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-07",
-  "entry_url": "https://www.instagram.com/p/Dgb92Ucy9Yn/",
-  "methods": [
-   "instagram"
-  ],
-  "winners": null,
-  "value_yen": null,
-  "avg_value_yen": null,
   "score": -1.0,
   "excluded_reason": "締切済み",
   "first_seen": "2026-12-04",
@@ -1132,29 +1017,6 @@
   "first_seen": "2026-12-05",
   "notified": false
  },
- "koubo:412073": {
-  "id": "koubo:412073",
-  "url": "https://koubo.jp/contest/412073",
-  "title": "新セイムスアプリ誕生記念キャンペーン",
-  "organizer": "株式会社富士薬品",
-  "prize": "Apple Gift Card (10,000円分)",
-  "content": "Apple Gift Card (10,000円分) が 15名様に当たります",
-  "method_text": "1このアカウントをフォロー 2この投稿をリポスト 3結果をすぐ確認▶︎ https://present.social-camp.com/seims_official/526008781195 12月7日(月)まで毎日1回参加できます",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-07",
-  "entry_url": "https://x.com/seims_official",
-  "methods": [
-   "x"
-  ],
-  "winners": 15,
-  "value_yen": 10000,
-  "avg_value_yen": 10000,
-  "score": -1.0,
-  "excluded_reason": "締切済み",
-  "first_seen": "2026-12-05",
-  "notified": false
- },
  "koubo:411610": {
   "id": "koubo:411610",
   "url": "https://koubo.jp/contest/411610",
@@ -1199,75 +1061,6 @@
   "score": 9.01,
   "excluded_reason": "",
   "first_seen": "2026-12-06",
-  "notified": false
- },
- "koubo:388403": {
-  "id": "koubo:388403",
-  "url": "https://koubo.jp/contest/388403",
-  "title": "ブラックフライデーキャンペーン",
-  "organizer": "ウエルシア薬局株式会社",
-  "prize": "Nintendo Switch2",
-  "content": "ウエルシアグループ対象店舗で対象商品3点以上かつ5,000円(税込)以上購入で Nintendo Switch2 が当たる!他キャンペーンも同時開催中!",
-  "method_text": "商品購入 ウエルシア薬局株式会社",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-07",
-  "entry_url": "https://m.e-welcia.com/drug/202610_blackfriday_cp?utm_source=out&utm_medium=sweepstakes&utm_campaign=202610_blackfriday_cp_039",
-  "methods": [
-   "web"
-  ],
-  "winners": null,
-  "value_yen": 60000,
-  "avg_value_yen": 60000,
-  "score": -1.0,
-  "excluded_reason": "締切済み",
-  "first_seen": "2026-12-07",
-  "notified": false
- },
- "koubo:400589": {
-  "id": "koubo:400589",
-  "url": "https://koubo.jp/contest/400589",
-  "title": "\\教えてください/ 冬に食べたい!おすすめのシチュー♪",
-  "organizer": "カモンハウス/ハウス食品グループ",
-  "prize": "ハウス食品製品詰め合わせ 抽選で10名様",
-  "content": "11月を迎えて、「あたたかいシチューが食べたい!」という方は多いのではないでしょうか。 皆さんのオススメのシチューを教えてください。旬の素材🦐の活用や野菜🥦🥔たっぷりの栄養バランス、この材料の組み合わせは我が家のテッパン!などなど...。 投稿いただいた方の中から、抽選で10名様に「ハウス食品製品詰め合わせ」をプレゼントします!「今夜はシチュー🍲にしよう♪」と笑顔になる投稿をお待ちしています。 <コメントの投稿例> ●甘みが増した「白菜」をたっぷり使うクリームシチューがおすすめです。多めに作って、翌日はチャウダーで楽しみます! ●冬と言えば、やはり「牡蠣」ですね。家族みんなが大好きなブロッコリーとの組み合わせでおいしくいただきます。 ●パイシチューです。冷凍のパイシートを使うと意外と簡単です。ビーフシチューで作ると「ごちそう感」倍増です♪ 投稿締切:2026年12月7日(月)13時まで",
-  "method_text": "ハウス食品グループコミュニティサイト「カモンハウス」に会員登録orログインして、「オススメのシチュー」をコメントしてください。",
-  "eligibility": "資格不問",
-  "registration": "必要",
-  "deadline": "2026-12-07",
-  "entry_url": "https://comeon-house.jp/talk/detail/?id=110&cid=news_talk110",
-  "methods": [
-   "web"
-  ],
-  "winners": 20,
-  "value_yen": 3000,
-  "avg_value_yen": 3000,
-  "score": -1.0,
-  "excluded_reason": "締切済み",
-  "first_seen": "2026-12-07",
-  "notified": false
- },
- "koubo:402767": {
-  "id": "koubo:402767",
-  "url": "https://koubo.jp/contest/402767",
-  "title": "11月11日はハウスの日 創業祭キャンペーン!",
-  "organizer": "ハウス食品グループ",
-  "prize": "ミライハウス創業祭セット (GABAN® スパイスコンプリートセット)",
-  "content": "日頃のご愛顧に感謝を込めて、昔から愛されている商品やミライハウスならではの商品をプレゼントします。",
-  "method_text": "会員登録後ご応募ください。",
-  "eligibility": "・会員登録が必要です。 ・お一人様1回限りとさせていただきます。 ・ご応募後の、内容の修正・取り消しはできません。 ・ハウス食品グループの社員、その家族並びに関係者はご応募できません。仮にご応募をいただいた場合もご応募は無効とさせていただきます。 ・ご応募に際し、必要な通信機器・ソフトウェア、さらにその他必要となる回線利用の契約と接続及び画像の送信を含む応募に必要な行為は、すべて応募者の費用と責任においてご応募いただき、弊社は一切の対応をいたしかねますのでご了承ください。 ・ご当選者様は個人情報の入力が必要となります。",
-  "registration": "必要",
-  "deadline": "2026-12-07",
-  "entry_url": "https://comeon-house.jp/activity/miraihouse2611/",
-  "methods": [
-   "web"
-  ],
-  "winners": null,
-  "value_yen": 20000,
-  "avg_value_yen": 20000,
-  "score": -1.0,
-  "excluded_reason": "締切済み",
-  "first_seen": "2026-12-07",
   "notified": false
  },
  "koubo:411867": {
@@ -1336,52 +1129,6 @@
   "avg_value_yen": 30000,
   "score": 11.99,
   "excluded_reason": "",
-  "first_seen": "2026-12-07",
-  "notified": false
- },
- "koubo:405443": {
-  "id": "koubo:405443",
-  "url": "https://koubo.jp/contest/405443",
-  "title": "「アビスチェア ブラック」プレゼント企画",
-  "organizer": "UJack",
-  "prize": "アビスチェア ブラック",
-  "content": "再入荷!今週は「アビスチェア ブラック」を2名様にプレゼント #その場で当たる🎁",
-  "method_text": "【応募方法】 ✅@UJack_JPをフォロー! ✅この投稿をいいね&リポスト! 締切12/07(月)の23:55まで",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-07",
-  "entry_url": "https://x.com/UJack_JP/status/2120384416560320536",
-  "methods": [
-   "x"
-  ],
-  "winners": 2,
-  "value_yen": 20000,
-  "avg_value_yen": 20000,
-  "score": -1.0,
-  "excluded_reason": "締切済み",
-  "first_seen": "2026-12-07",
-  "notified": false
- },
- "koubo:408220": {
-  "id": "koubo:408220",
-  "url": "https://koubo.jp/contest/408220",
-  "title": "Amazon全額還元抽選 フォロー&引用リポストキャンペーン",
-  "organizer": "株式会社ファミリーマート",
-  "prize": "Amazonギフトコード1万円分",
-  "content": "抽選で10名様に Amazonギフトコード1万円分をプレゼント✨",
-  "method_text": "1⃣@famima_nowをフォロー​ 2⃣この投稿を引用リポスト",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-07",
-  "entry_url": "https://x.com/famima_now/status/2122645929043857709",
-  "methods": [
-   "x"
-  ],
-  "winners": 10,
-  "value_yen": 10000,
-  "avg_value_yen": 10000,
-  "score": -1.0,
-  "excluded_reason": "締切済み",
   "first_seen": "2026-12-07",
   "notified": false
  },
@@ -1817,7 +1564,7 @@
   "winners": 43,
   "value_yen": null,
   "avg_value_yen": 300,
-  "score": 8.88,
+  "score": 9.38,
   "excluded_reason": "",
   "first_seen": "2026-12-08",
   "notified": false
@@ -2094,7 +1841,7 @@
   "winners": 100,
   "value_yen": 10000,
   "avg_value_yen": 10000,
-  "score": 13.71,
+  "score": 14.21,
   "excluded_reason": "",
   "first_seen": "2026-12-08",
   "notified": false
@@ -2117,7 +1864,7 @@
   "winners": 10,
   "value_yen": 10000,
   "avg_value_yen": 10000,
-  "score": 11.78,
+  "score": 12.28,
   "excluded_reason": "",
   "first_seen": "2026-12-08",
   "notified": false
@@ -2164,8 +1911,8 @@
   "winners": 150,
   "value_yen": 10000,
   "avg_value_yen": 10000,
-  "score": 14.56,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-08",
   "notified": false
  },
@@ -2650,7 +2397,7 @@
   "winners": 10,
   "value_yen": 10000,
   "avg_value_yen": 10000,
-  "score": 11.78,
+  "score": 12.28,
   "excluded_reason": "",
   "first_seen": "2026-12-09",
   "notified": false
@@ -2673,7 +2420,7 @@
   "winners": 10,
   "value_yen": 10000,
   "avg_value_yen": 3000,
-  "score": 10.48,
+  "score": 10.98,
   "excluded_reason": "",
   "first_seen": "2026-12-09",
   "notified": false
@@ -2857,7 +2604,7 @@
   "winners": 10,
   "value_yen": 10000,
   "avg_value_yen": 3000,
-  "score": 10.48,
+  "score": 10.98,
   "excluded_reason": "",
   "first_seen": "2026-12-09",
   "notified": false
@@ -2880,7 +2627,7 @@
   "winners": 10,
   "value_yen": 10000,
   "avg_value_yen": 3000,
-  "score": 10.48,
+  "score": 10.98,
   "excluded_reason": "",
   "first_seen": "2026-12-09",
   "notified": false
@@ -3134,8 +2881,8 @@
   "winners": null,
   "value_yen": 3000,
   "avg_value_yen": 3000,
-  "score": 8.6,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-09",
   "notified": false
  },
@@ -3272,7 +3019,7 @@
   "winners": 21,
   "value_yen": 1000,
   "avg_value_yen": 1000,
-  "score": 9.89,
+  "score": 10.39,
   "excluded_reason": "",
   "first_seen": "2026-12-10",
   "notified": false
@@ -3990,7 +3737,7 @@
   "winners": 2,
   "value_yen": null,
   "avg_value_yen": 300,
-  "score": 6.85,
+  "score": 7.35,
   "excluded_reason": "",
   "first_seen": "2026-12-15",
   "notified": false
@@ -4036,7 +3783,7 @@
   "winners": 30,
   "value_yen": null,
   "avg_value_yen": 300,
-  "score": 8.68,
+  "score": 9.18,
   "excluded_reason": "",
   "first_seen": "2026-12-15",
   "notified": false
@@ -4129,7 +3876,7 @@
   "winners": 100,
   "value_yen": 20000,
   "avg_value_yen": 500,
-  "score": 10.46,
+  "score": 10.96,
   "excluded_reason": "",
   "first_seen": "2026-12-15",
   "notified": false
@@ -4244,8 +3991,8 @@
   "winners": 1,
   "value_yen": 10000,
   "avg_value_yen": 300,
-  "score": 7.0,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-15",
   "notified": false
  },
@@ -4497,7 +4244,7 @@
   "winners": 1000,
   "value_yen": 50000,
   "avg_value_yen": 50000,
-  "score": 17.45,
+  "score": 17.95,
   "excluded_reason": "",
   "first_seen": "2026-12-15",
   "notified": false
@@ -4520,7 +4267,7 @@
   "winners": null,
   "value_yen": null,
   "avg_value_yen": null,
-  "score": 6.75,
+  "score": 7.25,
   "excluded_reason": "",
   "first_seen": "2026-12-15",
   "notified": false
@@ -4543,7 +4290,7 @@
   "winners": 1000,
   "value_yen": null,
   "avg_value_yen": 300,
-  "score": 11.9,
+  "score": 12.4,
   "excluded_reason": "",
   "first_seen": "2026-12-15",
   "notified": false
@@ -4612,8 +4359,8 @@
   "winners": null,
   "value_yen": 10000,
   "avg_value_yen": 10000,
-  "score": 10.8,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-15",
   "notified": false
  },
@@ -5235,7 +4982,7 @@
   "winners": null,
   "value_yen": 10000,
   "avg_value_yen": 10000,
-  "score": 10.3,
+  "score": 10.8,
   "excluded_reason": "",
   "first_seen": "2026-12-17",
   "notified": false
@@ -5373,8 +5120,8 @@
   "winners": 1,
   "value_yen": 10000,
   "avg_value_yen": 10000,
-  "score": 10.8,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-17",
   "notified": false
  },
@@ -5909,7 +5656,7 @@
   "winners": null,
   "value_yen": 20000,
   "avg_value_yen": 20000,
-  "score": 10.75,
+  "score": 11.25,
   "excluded_reason": "",
   "first_seen": "2026-12-18",
   "notified": false
@@ -6001,7 +5748,7 @@
   "winners": 10,
   "value_yen": 3000,
   "avg_value_yen": 3000,
-  "score": 10.18,
+  "score": 10.68,
   "excluded_reason": "",
   "first_seen": "2026-12-18",
   "notified": false
@@ -6393,8 +6140,8 @@
   "winners": 122,
   "value_yen": null,
   "avg_value_yen": 300,
-  "score": 9.68,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-21",
   "notified": false
  },
@@ -6416,8 +6163,8 @@
   "winners": null,
   "value_yen": 20000,
   "avg_value_yen": 20000,
-  "score": 11.55,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-21",
   "notified": false
  },
@@ -6439,7 +6186,7 @@
   "winners": 42,
   "value_yen": 3000,
   "avg_value_yen": 1650,
-  "score": 10.71,
+  "score": 11.21,
   "excluded_reason": "",
   "first_seen": "2026-12-21",
   "notified": false
@@ -6693,7 +6440,7 @@
   "winners": null,
   "value_yen": 50000,
   "avg_value_yen": 50000,
-  "score": 11.75,
+  "score": 12.25,
   "excluded_reason": "",
   "first_seen": "2026-12-21",
   "notified": false
@@ -6720,6 +6467,75 @@
   "score": 12.05,
   "excluded_reason": "",
   "first_seen": "2026-12-21",
+  "notified": false
+ },
+ "koubo:385342": {
+  "id": "koubo:385342",
+  "url": "https://koubo.jp/contest/385342",
+  "title": "救Q隊Cube発売記念キャンペーン",
+  "organizer": "住友生命「Vitality」プラザ",
+  "prize": "ミラブルzero ウルトラファインバブル生成シャワーヘッド",
+  "content": "アンケートに回答頂いた方の中から抽選で豪華賞品をプレゼント",
+  "method_text": "【キャンペーン期間】 2026年9月25日(金) ~ 2026年12月22日(火) 【応募方法】 ●ご自身のパソコンやスマートフォンからキャンペーンサイトにアクセスして、エントリー画面で必要な情報を入力してください。 ●キャンペーンサイトで、応募されるご本人さまのお名前、ご住所、生年月日、お電話番号、E-mailアドレス等を入力してください。 ※キャンペーンサイトへのアクセスの際、URLの入力間違いに十分にご注意ください。 ※サーバメンテナンスのため、ご応募できない場合がありますのでご了承ください。 ※ご応募入力時、お客さまの個人情報を保護するため、SSL暗号化通信を行っています。SSL暗号化通信に対応していないブラウザでは、キャンペーンにご参加いただけない場合や、個人情報が暗号化されない場合がありますのでご了承ください。 ※ご応募の際にかかる通信料は、応募者さまのご負担とさせていただきます。",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-22",
+  "entry_url": "https://cloud.mail.am.sumitomolife.co.jp/campaign-line",
+  "methods": [
+   "line"
+  ],
+  "winners": null,
+  "value_yen": null,
+  "avg_value_yen": null,
+  "score": 7.25,
+  "excluded_reason": "",
+  "first_seen": "2026-12-22",
+  "notified": false
+ },
+ "koubo:400597": {
+  "id": "koubo:400597",
+  "url": "https://koubo.jp/contest/400597",
+  "title": "くらしの安心&ウェルビーイングキャンペーン",
+  "organizer": "住友生命",
+  "prize": "九州産 黒毛和牛おまかせ焼肉(500g) eギフト",
+  "content": "アンケートにお答えいただいた方の中から抽選で、素敵なプレゼントが当たります!",
+  "method_text": "【キャンペーン期間】 2026年10月23日(金) ~ 2026年12月22日(火) 【応募方法】 ●ご自身のパソコンやスマートフォンからキャンペーンサイトにアクセスして、エントリー画面で必要な情報を入力してください。 ●キャンペーンサイトで、応募されるご本人さまのお名前、ご住所、生年月日、お電話番号、E-mailアドレス等を入力してください。 ※キャンペーンサイトへのアクセスの際、URLの入力間違いに十分にご注意ください。 ※サーバメンテナンスのため、ご応募できない場合がありますのでご了承ください。 ※ご応募入力時、お客さまの個人情報を保護するため、SSL暗号化通信を行っています。SSL暗号化通信に対応していないブラウザでは、キャンペーンにご参加いただけない場合や、個人情報が暗号化されない場合がありますのでご了承ください。 ※ご応募の際にかかる通信料は、応募者さまのご負担とさせていただきます。",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-22",
+  "entry_url": "https://www.sumitomolife.co.jp/djm/monetality/campaign202610/mail/",
+  "methods": [
+   "web"
+  ],
+  "winners": null,
+  "value_yen": 3000,
+  "avg_value_yen": 3000,
+  "score": 9.1,
+  "excluded_reason": "",
+  "first_seen": "2026-12-22",
+  "notified": false
+ },
+ "koubo:410595": {
+  "id": "koubo:410595",
+  "url": "https://koubo.jp/contest/410595",
+  "title": "人が行き交う、街がつながる★見て、知って、語ってみよう!街育キャンペーン",
+  "organizer": "Beach運営事務局",
+  "prize": "「森ビル デジタルアート ミュージアム:エプソン チームラボボーダレス」ペアチケット",
+  "content": "街には、暮らす人、働く人、遊びに来る人など、毎日さまざまな人が行き交っています。 新しいものに出会って思わず足を止めたり、誰かと会話が生まれたり、街に関わる人の想いを知ったり...。 そんな人と街とのさまざまな関わりが重なって、その街ならではの魅力が生まれているのかもしれません。 そこで、ここ「街育ひろば」では、この秋から冬にかけて、さまざまな切り口から「人と街」に目を向けて、みなさんと楽しく街づくりについて考えてみたいと思い、キャンペーンをご用意いたしました! さまざまな目線から「街」を見て、「街」のことをもっと知って、感じたことをみなさんで一緒に語り合いませんか? 期間中、3つのキャンペーン対象テーマのうち、2つ以上にコメントを投稿してくださった方の中から、15名様に「チームラボ ボーダレス」のペアチケットをプレゼント!",
+  "method_text": "【キャンペーン参加方法】 キャンペーン対象テーマにコメントを投稿しよう! 期間中、以下の3つのキャンペーン対象テーマのうち、2つ以上にコメントを投稿してくださいね。 ―――――――――― ・テーマ1: 街にアートがあると、何が変わる?アートから生まれる街の楽しさやつながりを語ろう! https://cs.beach.jp/scu/919sz ・テーマ2: \\街を支えるお仕事を知ろう!/いつもの安全・安心を守るヒミツ★ https://cs.beach.jp/scu/91a7q ・テーマ3: Coming soon(12月上旬ころ公開予定) ―――――――――― ※当サークルにまだ参加されていない方は、サークルページ上部にあります「サークルに参加する」ボタンから参加登録後、ご応募ください。",
+  "eligibility": "当サークルに参加された方",
+  "registration": "必要",
+  "deadline": "2026-12-22",
+  "entry_url": "https://www.beach.jp/circleboard/af10255/topictree/1100222451166",
+  "methods": [
+   "web"
+  ],
+  "winners": 15,
+  "value_yen": null,
+  "avg_value_yen": 300,
+  "score": 7.9,
+  "excluded_reason": "",
+  "first_seen": "2026-12-22",
   "notified": false
  }
 }
