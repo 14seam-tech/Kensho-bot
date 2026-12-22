@@ -46,29 +46,6 @@
   "notified": false
  },
  {
-  "id": "koubo:425042",
-  "url": "https://koubo.jp/contest/425042",
-  "title": "ロードマップ発表生配信カウントダウンキャンペーン",
-  "organizer": "株式会社バンダイナムコエンターテインメント",
-  "prize": "えらべるPay50,000円分 ほか",
-  "content": "​最大5万円分のえらべるPay® ​ が合計500名に当たる&Wチャンスつき🎁 参加でプロモーションコードが必ずもらえる!",
-  "method_text": "▼参加方法 1本アカウントをフォロー 2本ポストをリポスト 3動画をタップで結果を確認👇 ◯本キャンペーン期間 本キャンペーン期間は以下のとおりとなります。 1日目 12/15(火)17:00~12/16(水)11:59 2日目 12/16(水)12:00~12/17(木)11:59 3日目 12/17(木)12:00~12/18(金)11:59 4日目 12/18(金)12:00~12/19(土)11:59 5日目 12/19(土)12:00~12/20(日)11:59 6日目 12/20(日)12:00~12/21(月)11:59 7日目 12/21(月)12:00~12/22(火)11:59 8日目 12/22(火)12:00~12/22(火)23:59",
-  "eligibility": "本キャンペーンのご応募は、日本在住の方に限らせていただきます。また、賞品の発送先も日本国内に限定させていただきます。",
-  "registration": "不要",
-  "deadline": "2026-12-22",
-  "entry_url": "https://x.com/ggene_eternal",
-  "methods": [
-   "x"
-  ],
-  "winners": 500,
-  "value_yen": 50000,
-  "avg_value_yen": 50000,
-  "score": 17.35,
-  "excluded_reason": "",
-  "first_seen": "2026-12-17",
-  "notified": false
- },
- {
   "id": "koubo:427385",
   "url": "https://koubo.jp/contest/427385",
   "title": "東京ドームシティ公式X 3クリスマスキャンペーン第3弾",
@@ -92,6 +69,29 @@
   "notified": false
  },
  {
+  "id": "koubo:384715",
+  "url": "https://koubo.jp/contest/384715",
+  "title": "海外旅行応援キャンペーン",
+  "organizer": "ANAホールディングス株式会社",
+  "prize": "日本発国際線エコノミークラス往復航空券",
+  "content": "有効な旅券(パスポート)情報とともに、キャンペーンにお申し込みいただいた方の中から抽選で、合計60名様に日本発国際線エコノミークラス往復航空券が当たります。",
+  "method_text": "申し込み期間 2026年9月24日(木)10:00~2026年12月23日(水)23:59 応募方法 主催者WEBサイトの専用フォームより、必要事項を入力の上ご応募下さい。",
+  "eligibility": "有効な旅券(パスポート)をお持ちでキャンペーンに応募された方",
+  "registration": "不要",
+  "deadline": "2026-12-23",
+  "entry_url": "https://www.ana.co.jp/ja/jp/mycampaign/int_tkt_present/",
+  "methods": [
+   "web"
+  ],
+  "winners": 60,
+  "value_yen": 50000,
+  "avg_value_yen": 50000,
+  "score": 15.32,
+  "excluded_reason": "",
+  "first_seen": "2026-12-23",
+  "notified": false
+ },
+ {
   "id": "koubo:421909",
   "url": "https://koubo.jp/contest/421909",
   "title": "<オーストラリア旅行が当たる!>プレゼントキャンペーン",
@@ -112,6 +112,29 @@
   "score": 15.26,
   "excluded_reason": "",
   "first_seen": "2026-12-15",
+  "notified": false
+ },
+ {
+  "id": "koubo:428969",
+  "url": "https://koubo.jp/contest/428969",
+  "title": "Kstyle × 韓国観光公社 韓国推し旅キャンペーン",
+  "organizer": "Kstyle",
+  "prize": "韓国往復ペア旅行券",
+  "content": "1等は✨韓国往復ペア航空券✨ ※関西/中部発 ソウル/釜山行き オリヤン商品券、アマギフなど 全40名様に豪華プレゼント🎁",
+  "method_text": "1⃣@Kstyle_news と @kto_osaka をフォロー 2⃣ハッシュタグ「韓国推し旅」をつけて、あなたの推し旅を引用RP✍️",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-25",
+  "entry_url": "https://x.com/Kstyle_news/status/2133130358275412143",
+  "methods": [
+   "x"
+  ],
+  "winners": 40,
+  "value_yen": 50000,
+  "avg_value_yen": 50000,
+  "score": 15.17,
+  "excluded_reason": "",
+  "first_seen": "2026-12-23",
   "notified": false
  },
  {
@@ -253,6 +276,52 @@
   "notified": false
  },
  {
+  "id": "koubo:393106",
+  "url": "https://koubo.jp/contest/393106",
+  "title": "「#私があなたといる理由2 〜」公式Xプレゼントキャンペーン",
+  "organizer": "「#私があなたといる理由2 〜グアムを訪れた8人の男女の10日間〜」公式",
+  "prize": "グアムへのペア往復航空券& 宿泊券",
+  "content": "✈️グアムへのペア往復航空券& 宿泊券を抽選で10組にプレゼント☁️",
+  "method_text": "【応募方法】 1 @tx_guamprojectをフォロー 2 本投稿に #私があなたといる理由2 をつけて、 グアムで誰とどんな体験をしたいか引用リポスト 詳しくは番組HPまで! https://tv-tokyo.co.jp/guam10days/ 応募期間 10月7日~12月23日23:59",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-23",
+  "entry_url": "https://x.com/tx_guamproject/status/2107875097205977440",
+  "methods": [
+   "x"
+  ],
+  "winners": 10,
+  "value_yen": 50000,
+  "avg_value_yen": 50000,
+  "score": 14.03,
+  "excluded_reason": "",
+  "first_seen": "2026-12-23",
+  "notified": false
+ },
+ {
+  "id": "koubo:422374",
+  "url": "https://koubo.jp/contest/422374",
+  "title": "KOBE HOLIDAY GIFT CAMPAIGN 2026プレゼントキャンペーン",
+  "organizer": "神戸三宮東急REIホテル",
+  "prize": "神戸三宮東急REIホテル スタンダードツインルーム 1泊朝食付きペア宿泊ご招待",
+  "content": "神戸のホテルから、冬の特別な贈りもの🎁✨ 神戸三宮東急REIホテル・神戸元町東急REIホテルのペア宿泊ご招待をはじめ、レストラン「TORIKO」のペアランチご招待や、神戸生まれの老舗洋菓子ブランド「ゴンチャロフ」が贈るサクサク食感が楽しいクランチチョコレートなど素敵なプレゼントを抽選で合計14名さまにプレゼントいたします♪",
+  "method_text": "■応募期間 2026年12月1日(火)~12月26日(土)23:59 ■応募方法 1「【公式】神戸三宮東急REIホテル/神戸元町東急REIホテル」アカウント@tokyureihotel_kobeをフォローする。 2本投稿に「いいね」する。 3ご希望の賞品記号(A~D)をコメントで投稿する。",
+  "eligibility": "・日本国内にお住いの方。18歳未満の方が応募する場合は、保護者の同意が必要となります。 ・すでにフォローいただいているアカウントでの「いいね」も対象になります。",
+  "registration": "不要",
+  "deadline": "2026-12-26",
+  "entry_url": "https://www.instagram.com/tokyureihotel_kobe/p/DgYpFwpjRZA/",
+  "methods": [
+   "instagram"
+  ],
+  "winners": 14,
+  "value_yen": 50000,
+  "avg_value_yen": 50000,
+  "score": 14.0,
+  "excluded_reason": "",
+  "first_seen": "2026-12-15",
+  "notified": false
+ },
+ {
   "id": "koubo:409828",
   "url": "https://koubo.jp/contest/409828",
   "title": "送って当たる!総額100万円年賀状お年玉キャンペーン",
@@ -299,29 +368,6 @@
   "notified": false
  },
  {
-  "id": "koubo:422374",
-  "url": "https://koubo.jp/contest/422374",
-  "title": "KOBE HOLIDAY GIFT CAMPAIGN 2026プレゼントキャンペーン",
-  "organizer": "神戸三宮東急REIホテル",
-  "prize": "神戸三宮東急REIホテル スタンダードツインルーム 1泊朝食付きペア宿泊ご招待",
-  "content": "神戸のホテルから、冬の特別な贈りもの🎁✨ 神戸三宮東急REIホテル・神戸元町東急REIホテルのペア宿泊ご招待をはじめ、レストラン「TORIKO」のペアランチご招待や、神戸生まれの老舗洋菓子ブランド「ゴンチャロフ」が贈るサクサク食感が楽しいクランチチョコレートなど素敵なプレゼントを抽選で合計14名さまにプレゼントいたします♪",
-  "method_text": "■応募期間 2026年12月1日(火)~12月26日(土)23:59 ■応募方法 1「【公式】神戸三宮東急REIホテル/神戸元町東急REIホテル」アカウント@tokyureihotel_kobeをフォローする。 2本投稿に「いいね」する。 3ご希望の賞品記号(A~D)をコメントで投稿する。",
-  "eligibility": "・日本国内にお住いの方。18歳未満の方が応募する場合は、保護者の同意が必要となります。 ・すでにフォローいただいているアカウントでの「いいね」も対象になります。",
-  "registration": "不要",
-  "deadline": "2026-12-26",
-  "entry_url": "https://www.instagram.com/tokyureihotel_kobe/p/DgYpFwpjRZA/",
-  "methods": [
-   "instagram"
-  ],
-  "winners": 14,
-  "value_yen": 50000,
-  "avg_value_yen": 50000,
-  "score": 13.5,
-  "excluded_reason": "",
-  "first_seen": "2026-12-15",
-  "notified": false
- },
- {
   "id": "koubo:393364",
   "url": "https://koubo.jp/contest/393364",
   "title": "強く、濃く、大胆な夢 応援キャンペーン",
@@ -365,6 +411,29 @@
   "score": 13.41,
   "excluded_reason": "",
   "first_seen": "2026-12-22",
+  "notified": false
+ },
+ {
+  "id": "koubo:429003",
+  "url": "https://koubo.jp/contest/429003",
+  "title": "TBS「ふるさとの未来」クイズXキャンペーン",
+  "organizer": "無添くら寿司",
+  "prize": "くら寿司デジタルお食事券1万円分",
+  "content": "TBS「ふるさとの未来」を視聴して クイズ全3問に正解すると、 抽選で総額20万円分のくら寿司デジタルお食事券が当たる🎁",
+  "method_text": "【応募方法】 1 @mutenkurasushi をフォロー 2各問題を特別サイトの投稿ボタンから引用リポストで回答 特別サイトはこちら https://kurasushi.co.jp/topic/009283.html 12/30まで",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-30",
+  "entry_url": "https://x.com/mutenkurasushi/status/2135178508544758254",
+  "methods": [
+   "x"
+  ],
+  "winners": null,
+  "value_yen": 200000,
+  "avg_value_yen": 200000,
+  "score": 13.35,
+  "excluded_reason": "",
+  "first_seen": "2026-12-23",
   "notified": false
  },
  {
@@ -602,6 +671,30 @@
   "notified": false
  },
  {
+  "id": "koubo:429167",
+  "url": "https://koubo.jp/contest/429167",
+  "title": "Discover your LUCKY STARキャンペーン 第2弾",
+  "organizer": "株式会社MTG",
+  "prize": "ReFa ROOM導入ホテルを含めた「カード型旅行券 JTBトラベルギフト」",
+  "content": "ReFa公式Xをフォローし、 @mtg_ReFa へのメンションと #ReFaLUCKYSTAR を付けて診断結果を投稿すると、抽選で2組様にReFa ROOM導入ホテルを含めた「カード型旅行券 JTBトラベルギフト」をプレゼント🎁​ 心ときめく、特別な旅をあなたに。",
+  "method_text": "🗓️開催期間:12/18(金)~12/25(金)​ ✔︎ここから診断スタート!​ https://shindan.refa.net ■応募方法 キャンペーン期間中に、「Discover your LUCKY STAR」にて診断を行い、以下のいずれかの方法において、すべての条件を満たすことで、本キャンペーンへの応募が完了となります。 Discover your LUCKY STAR: https://shindan.refa.net <Xからご応募の場合> 1 ReFa公式Xアカウント( @mtg_ReFa )をフォローすること。 2 ご自身の診断結果に指定ハッシュタグ「#ReFaLUCKYSTAR」を付けてXに投稿すること。 <Instagramからご応募の場合> 1 ReFa公式Instagramアカウント(@refa_global)をフォローすること。 2 ご自身の診断結果画面にReFa公式Instagramアカウント(@refa_global)をメンションし、指定ハッシュタグ「#ReFaLUCKYSTAR」を付けてInstagramストーリーズに投稿すること。 ※キャンペーン期間内に投稿されたもののみ応募対象となります。 ※ご応募に使用するXまたはInstagramアカウントを非公開に設定されている場合は、応募対象外となります。",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-25",
+  "entry_url": "https://x.com/mtg_ReFa/status/2133733291039793283",
+  "methods": [
+   "x",
+   "instagram"
+  ],
+  "winners": 2,
+  "value_yen": 50000,
+  "avg_value_yen": 50000,
+  "score": 12.9,
+  "excluded_reason": "",
+  "first_seen": "2026-12-23",
+  "notified": false
+ },
+ {
   "id": "koubo:416363",
   "url": "https://koubo.jp/contest/416363",
   "title": "ミツモアのピックアップサービスプレゼントキャンペーン",
@@ -691,6 +784,29 @@
   "score": 12.8,
   "excluded_reason": "",
   "first_seen": "2026-12-22",
+  "notified": false
+ },
+ {
+  "id": "koubo:429503",
+  "url": "https://koubo.jp/contest/429503",
+  "title": "モトローラからクリスマスキャンペーン",
+  "organizer": "モトローラ・モビリティ・ジャパン合同会社",
+  "prize": "motorola signature 1台",
+  "content": "新フラッグシップモデル「motorola signature」を お好きなカラー(全2色)で抽選で1名様に🎅🎁 薄さ約6.99mm・軽さ約186gのボディに、 こだわりのカメラを搭載。 クリスマスにもらえるなら、どっち?🎄 🖤カーボンブラック 💛オリーブゴールド ぜひ皆さま、コメントでも教えてください!",
+  "method_text": "【応募方法】 1 @MotorolaJP をフォロー 2 本投稿をリポスト 3「モトローラ」とリプライで当選確率2倍!",
+  "eligibility": "・日本国内にお住まいで、賞品の発送先が日本国内の方。 ・ご本人が管理する公開状態のXアカウントをお持ちの方。 ・本応募規約に同意いただける方。 ・未成年の方は、保護者の同意を得たうえでご応募ください。",
+  "registration": "不要",
+  "deadline": "2026-12-25",
+  "entry_url": "https://x.com/MotorolaJP/status/2133397018429080046",
+  "methods": [
+   "x"
+  ],
+  "winners": 1,
+  "value_yen": 60000,
+  "avg_value_yen": 60000,
+  "score": 12.75,
+  "excluded_reason": "",
+  "first_seen": "2026-12-23",
   "notified": false
  },
  {
@@ -927,6 +1043,30 @@
   "notified": false
  },
  {
+  "id": "koubo:429035",
+  "url": "https://koubo.jp/contest/429035",
+  "title": "Gift Relay Campaign ~聖夜のスペシャルギフトストーリー。 X/Instagramフォローキャンペーン 最終弾「聖夜のスペシャルギフト」",
+  "organizer": "そごう横浜店",
+  "prize": "選べるグルメギフト「e.ごっつお便(15,000円相当)」",
+  "content": "選べるグルメギフト「e.ごっつお便(15,000円相当)」を、抽選で2アカウント合計6名さまにプレゼント!",
+  "method_text": "| 応募方法 ■X:抽選で3名さまにプレゼント [1]X そごう横浜店公式アカウント@sogoyokohamaをフォロー [2]キャンペーンポストをリポスト ■Instagram:抽選で3名さまにプレゼント [1]Instagram そごう横浜店公式アカウント @sogo.yokohamaをフォロー [2]「クリスマスギフトと一緒に贈りたい言葉は?」をキャンペーン投稿にコメント",
+  "eligibility": "X [1]X(旧Twitter)アカウントをお持ちであること。 [2]そごう横浜店公式X(旧Twitter)アカウント( @sogo.yokohama)をフォローしていること。 [3]当キャンペーン投稿をいいねしていること。 Instagram [1]Instagramアカウントをお持ちであること。 ※Instagramアカウントをお持ちでない方は、下記からアカウントを作成いただけます。アカウントの作成にあたっては、ご自身で利用規約などをご確認ください [2]そごう横浜店ビューティー公式Instagramアカウント( @sogo.yokohama)をフォローしていること。 [3]「あなたのお気に入りコスメ」を当キャンペーン投稿にコメントしていること。 ご応募は日本国内にお住まいの方に限らせていただきます。",
+  "registration": "不要",
+  "deadline": "2026-12-25",
+  "entry_url": "https://www.sogo-seibu.jp/yokohama/topics/gift-relay-campaign-4",
+  "methods": [
+   "x",
+   "instagram"
+  ],
+  "winners": 6,
+  "value_yen": 15000,
+  "avg_value_yen": 15000,
+  "score": 12.33,
+  "excluded_reason": "",
+  "first_seen": "2026-12-23",
+  "notified": false
+ },
+ {
   "id": "koubo:419536",
   "url": "https://koubo.jp/contest/419536",
   "title": "DAMUキャンペーン",
@@ -970,6 +1110,29 @@
   "score": 12.28,
   "excluded_reason": "",
   "first_seen": "2026-12-09",
+  "notified": false
+ },
+ {
+  "id": "koubo:429134",
+  "url": "https://koubo.jp/contest/429134",
+  "title": "ランモバ フォロー&リポストキャンペーン",
+  "organizer": "ZLONGAME",
+  "prize": "Amazonギフト券最大10,000円分",
+  "content": "抽選で10名様に最大 【Amazonギフト券10,000円分】をプレゼント🎁",
+  "method_text": "参加方法: 1@Langrisser_JP をフォロー 2このポストをリポスト 3歴代クリスマススキンの中から、お気に入りをリプライで回答すると当選率アップ! 英雄たちが聖夜の衣装でおめかしした歴代クリスマススキン🔔 指揮官の皆様の推しはどれですか? 締切:12/25(金)23:59",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-25",
+  "entry_url": "https://x.com/Langrisser_JP/status/2133759178346791370",
+  "methods": [
+   "x"
+  ],
+  "winners": 10,
+  "value_yen": 10000,
+  "avg_value_yen": 10000,
+  "score": 12.28,
+  "excluded_reason": "",
+  "first_seen": "2026-12-23",
   "notified": false
  },
  {
@@ -1040,6 +1203,29 @@
   "score": 12.25,
   "excluded_reason": "",
   "first_seen": "2026-12-21",
+  "notified": false
+ },
+ {
+  "id": "koubo:428970",
+  "url": "https://koubo.jp/contest/428970",
+  "title": "豪華賞品プレゼントキャンペーン",
+  "organizer": "ABstore_SHOW'S Group",
+  "prize": "ホテル宿泊券(SAKURA HOTEL HAKATA)ほか",
+  "content": "特選近江牛、ホテル宿泊券、食事券、モバイルバッテリー、ワイヤレスイヤホンなど全19種の豪華賞品をご用意しました✨ 大阪・兵庫・京都・奈良・和歌山・愛知に11店舗のスマホアクセサリー専門店ABstore(エービーストア)が、メーカー様や地域のお店のご協力でお届けする特別企画です🎄",
+  "method_text": "📌応募方法 1 ABstore公式アカウント(@abstore_showsgroup)をフォロー 2 この投稿のコメント欄へ、欲しい賞品の番号をコメント(例:No.5/5/5) 希望カラーがあればあわせて教えてください♡ 📅応募期間 2026年12月15日(火)〜12月25日(金)23:59まで",
+  "eligibility": "【応募資格】 ・日本国内にお住まいの方 ・@abstore_showsgroupをフォローされている方 ・本キャンペーンの応募規約に同意いただける方 ・未成年の方は保護者の同意を得てご応募ください ・非公開アカウントも応募可(当選連絡DMを受け取れる設定をご確認ください) ・商品購入や来店は不要です。無料でご応募いただけます ・主催企業および協賛企業の関係者はご応募いただけません",
+  "registration": "不要",
+  "deadline": "2026-12-25",
+  "entry_url": "https://www.instagram.com/abstore_showsgroup/p/Dg9jLjPk8_v/",
+  "methods": [
+   "instagram"
+  ],
+  "winners": null,
+  "value_yen": 50000,
+  "avg_value_yen": 50000,
+  "score": 12.25,
+  "excluded_reason": "",
+  "first_seen": "2026-12-23",
   "notified": false
  },
  {
@@ -1320,6 +1506,29 @@
   "notified": false
  },
  {
+  "id": "koubo:429166",
+  "url": "https://koubo.jp/contest/429166",
+  "title": "ラップで物申ちゅ。 クリスマスキャンペーン",
+  "organizer": "ラップで物申ちゅ公式",
+  "prize": "Amazonギフト券10,000円分",
+  "content": "抽選で5名様に Amazonギフト券10,000円分をプレゼント!",
+  "method_text": "《キャンペーン参加方法》 1@ai_rap_officialをフォロー 2本投稿をリポスト 3当選者のみXチャットが届く ▼当選確率UP!? 📣 ラップを作ってXで投稿してみてね!",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-25",
+  "entry_url": "https://x.com/ai_rap_official/status/2132333881928151049",
+  "methods": [
+   "x"
+  ],
+  "winners": 5,
+  "value_yen": 10000,
+  "avg_value_yen": 10000,
+  "score": 11.76,
+  "excluded_reason": "",
+  "first_seen": "2026-12-23",
+  "notified": false
+ },
+ {
   "id": "koubo:420761",
   "url": "https://koubo.jp/contest/420761",
   "title": "エディオンアプリを登録して 簡単応募!えらべる Pay 最大 50,000 円分が当たるキャンペーン",
@@ -1570,6 +1779,29 @@
   "score": 11.26,
   "excluded_reason": "",
   "first_seen": "2026-12-22",
+  "notified": false
+ },
+ {
+  "id": "koubo:429234",
+  "url": "https://koubo.jp/contest/429234",
+  "title": "魔法のタイツ新春プレゼントキャンペーン",
+  "organizer": "魔法のタイツ★着圧タイツ・着圧ストッキング専門店",
+  "prize": "魔法のタイツ2027福袋",
+  "content": "『魔法のタイツ2027福袋』を抽選で5名様にプレゼント🎁 大人気リカバリーウェア「魔法のリカバリーウェア OreVia」💫 冬の新作フェイクタイツ「素肌のふり あったか魔法のタイツ」を含む大人気商品から10,000円相当をプレゼント! 魔法のタイツアイテムで素敵な一年の始まりを! 美の魔法をぜひご体感ください♪",
+  "method_text": "〆1/4(月)23:59まで 1⃣@maho_uno_tights をフォロー 2⃣この投稿を引用リポスト",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2027-01-04",
+  "entry_url": "https://x.com/maho_uno_tights/status/2134824040703697087",
+  "methods": [
+   "x"
+  ],
+  "winners": 5,
+  "value_yen": 10000,
+  "avg_value_yen": 10000,
+  "score": 11.26,
+  "excluded_reason": "",
+  "first_seen": "2026-12-23",
   "notified": false
  },
  {
@@ -1850,29 +2082,6 @@
   "notified": false
  },
  {
-  "id": "koubo:425046",
-  "url": "https://koubo.jp/contest/425046",
-  "title": "#原神Ver.7.3 リリース記念 キャンペーン!第1弾",
-  "organizer": "原神(Genshin)公式",
-  "prize": "Amazonギフトカード1万円分",
-  "content": "12月22日(火)23:59まで毎日参加可能! 🎁1万円分ギフトカードがその場で当たるチャンス!",
-  "method_text": "参加方法: 1@Genshin_7をフォロー 2本投稿をリポスト",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-22",
-  "entry_url": "https://x.com/Genshin_7",
-  "methods": [
-   "x"
-  ],
-  "winners": null,
-  "value_yen": 10000,
-  "avg_value_yen": 10000,
-  "score": 10.8,
-  "excluded_reason": "",
-  "first_seen": "2026-12-17",
-  "notified": false
- },
- {
   "id": "koubo:425737",
   "url": "https://koubo.jp/contest/425737",
   "title": "\\師走も味方ブランパン!キャンペーン/",
@@ -1884,29 +2093,6 @@
   "registration": "不要",
   "deadline": "2026-12-23",
   "entry_url": "https://x.com/akiko_lawson/status/2133321276835987937",
-  "methods": [
-   "x"
-  ],
-  "winners": 1,
-  "value_yen": 10000,
-  "avg_value_yen": 10000,
-  "score": 10.8,
-  "excluded_reason": "",
-  "first_seen": "2026-12-18",
-  "notified": false
- },
- {
-  "id": "koubo:425738",
-  "url": "https://koubo.jp/contest/425738",
-  "title": "名古屋市、マルチコピー機「コンビニ交付」開始リポストキャンペーン",
-  "organizer": "株式会社ローソン",
-  "prize": "QUOカード1万円分&「なごやめし」詰め合わせ",
-  "content": "1万円分のQUOカードと「なごやめし」詰め合わせが抽選で1名様に当たる!",
-  "method_text": "◆応募方法 期間中、ローソンマルチコピー機公式Xアカウント 「 ローソンマルチコピー機(@lawsonmulticopy) 」をフォローし、対象ポストをリポスト ■リポスト期間 2026年12月16日(水)11:00(予定)~2026年12月22日(火)23:59 ※キャンペーン開始時刻は、ローソンマルチコピー機公式で対象ポストを投稿してからとなります。 ※当選者通知メッセージ(DM)は2027年2月末までに送信予定です。",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-22",
-  "entry_url": "https://x.com/lawsonmulticopy/status/2133080959146930357",
   "methods": [
    "x"
   ],
@@ -2011,6 +2197,29 @@
   "notified": false
  },
  {
+  "id": "koubo:410620",
+  "url": "https://koubo.jp/contest/410620",
+  "title": "疲労回復ウェア クリスマスギフトキャンペーン",
+  "organizer": "宝島社",
+  "prize": "【疲労回復ウェア上下セット(レギュラー・無地)】",
+  "content": "抽選で10名様に着るだけで疲労回復をサポートする 【疲労回復ウェア上下セット(レギュラー・無地)】をプレゼント🎁ˊ˗ ※ また、ご応募いただいた方全員に、シークレットクーポンをDMでお届けいたします💌 ※一部応募対象外の商品があります",
+  "method_text": "【参加方法】 1@store.tkj をフォロー 2疲労回復ウェアが当たったらどうしたい? 当てはまる絵文字をこのコメント欄へ投稿 🌟 この投稿を@store.tkjをつけてストーリーズにシェアで当選確率2倍にアップ! 🎁 今年一年頑張った自分へのご褒美に 🎄 毎日お疲れ様な大切な人へ贈りたい ❄️ とにかく冬の寒さ・冷えを乗り切りたい 応募は12/23(水)まで⏰ たくさんのご応募、お待ちしております!",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-23",
+  "entry_url": "https://www.instagram.com/store.tkj/p/DgG8NCloZDr/",
+  "methods": [
+   "instagram"
+  ],
+  "winners": 10,
+  "value_yen": 3000,
+  "avg_value_yen": 3000,
+  "score": 10.68,
+  "excluded_reason": "",
+  "first_seen": "2026-12-23",
+  "notified": false
+ },
+ {
   "id": "koubo:423273",
   "url": "https://koubo.jp/contest/423273",
   "title": "\\12月年末大感謝/フォロー&リポストキャンペーン",
@@ -2054,6 +2263,29 @@
   "score": 10.64,
   "excluded_reason": "",
   "first_seen": "2026-12-22",
+  "notified": false
+ },
+ {
+  "id": "koubo:429501",
+  "url": "https://koubo.jp/contest/429501",
+  "title": "ドクター・フィッシャー クリスマスキャンペーン",
+  "organizer": "ドクター・フィッシャー",
+  "prize": "UVカットサングラス ほか",
+  "content": "今年のクリスマスは、目元にも特別な贈り物を。 30,000円相当のクリスマスギフトが当たる!大切な目元にも、いつもより少し特別なケアを。 3種類のアイケアギフトから、お好きなプレゼントをお選びいただけます。",
+  "method_text": "【応募方法】 ドクター・フィッシャーのニュースレターに登録するだけで応募完了! ※新規登録者限定となります。",
+  "eligibility": "ドクター・フィッシャーのニュースレターに登録された方 ※新規登録者限定となります。",
+  "registration": "必要",
+  "deadline": "2026-12-27",
+  "entry_url": "https://dr-fischer.jp/blog/xmascp-2026/",
+  "methods": [
+   "web"
+  ],
+  "winners": null,
+  "value_yen": 30000,
+  "avg_value_yen": 30000,
+  "score": 10.59,
+  "excluded_reason": "",
+  "first_seen": "2026-12-23",
   "notified": false
  },
  {
@@ -2215,6 +2447,52 @@
   "score": 10.3,
   "excluded_reason": "",
   "first_seen": "2026-12-22",
+  "notified": false
+ },
+ {
+  "id": "koubo:429100",
+  "url": "https://koubo.jp/contest/429100",
+  "title": "クルスタ もうすぐ3.5周年前夜祭キャンペーン",
+  "organizer": "株式会社Studio KUMASAN(DMMグループ)",
+  "prize": "Amazonギフトカード番号最大1万円分",
+  "content": "#Amazonギフトカード番号 が当たるチャンス🎁",
+  "method_text": "1. @starknights_PR をフォロー 2.このポストをリポスト 3.URLから結果をすぐに確認! https://present.social-camp.com/starknights_PR/483740726629",
+  "eligibility": "本キャンペーンへのご応募には、Xへの登録(無料)が必要です。X連携して、「 @starknights_PR 」をフォローしたのち、指定の投稿をリポストすることで応募可能になります。複数のXアカウントで応募された場合、当選資格を無効とさせていただきます。景品の発送先は日本国内に限らせていただきますので、日本国内で賞品を受け取れる方のみご応募ください。未成年の方は、親権者の方が応募規約に同意いただいた上でキャンペーンの応募をお願いいたします。",
+  "registration": "不要",
+  "deadline": "2026-12-27",
+  "entry_url": "https://x.com/starknights_PR/status/2134952153999650984",
+  "methods": [
+   "x"
+  ],
+  "winners": null,
+  "value_yen": 10000,
+  "avg_value_yen": 10000,
+  "score": 10.3,
+  "excluded_reason": "",
+  "first_seen": "2026-12-23",
+  "notified": false
+ },
+ {
+  "id": "koubo:429168",
+  "url": "https://koubo.jp/contest/429168",
+  "title": "『鳴潮』キャンペーン",
+  "organizer": "株式会社LAWSON",
+  "prize": "オリジナルQUOカード1万円分",
+  "content": "抽選で1名様にオリジナルQUOカード1万円分をプレゼント🎁",
+  "method_text": "1 @akiko_lawson をフォロー✨ 2「ローソンメイチョウ」のコメントを入れて引用ポスト♪",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-28",
+  "entry_url": "https://x.com/akiko_lawson/status/2135148501449523696",
+  "methods": [
+   "x"
+  ],
+  "winners": 1,
+  "value_yen": 10000,
+  "avg_value_yen": 10000,
+  "score": 10.3,
+  "excluded_reason": "",
+  "first_seen": "2026-12-23",
   "notified": false
  },
  {
@@ -2635,29 +2913,6 @@
   "notified": false
  },
  {
-  "id": "koubo:400597",
-  "url": "https://koubo.jp/contest/400597",
-  "title": "くらしの安心&ウェルビーイングキャンペーン",
-  "organizer": "住友生命",
-  "prize": "九州産 黒毛和牛おまかせ焼肉(500g) eギフト",
-  "content": "アンケートにお答えいただいた方の中から抽選で、素敵なプレゼントが当たります!",
-  "method_text": "【キャンペーン期間】 2026年10月23日(金) ~ 2026年12月22日(火) 【応募方法】 ●ご自身のパソコンやスマートフォンからキャンペーンサイトにアクセスして、エントリー画面で必要な情報を入力してください。 ●キャンペーンサイトで、応募されるご本人さまのお名前、ご住所、生年月日、お電話番号、E-mailアドレス等を入力してください。 ※キャンペーンサイトへのアクセスの際、URLの入力間違いに十分にご注意ください。 ※サーバメンテナンスのため、ご応募できない場合がありますのでご了承ください。 ※ご応募入力時、お客さまの個人情報を保護するため、SSL暗号化通信を行っています。SSL暗号化通信に対応していないブラウザでは、キャンペーンにご参加いただけない場合や、個人情報が暗号化されない場合がありますのでご了承ください。 ※ご応募の際にかかる通信料は、応募者さまのご負担とさせていただきます。",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-22",
-  "entry_url": "https://www.sumitomolife.co.jp/djm/monetality/campaign202610/mail/",
-  "methods": [
-   "web"
-  ],
-  "winners": null,
-  "value_yen": 3000,
-  "avg_value_yen": 3000,
-  "score": 9.1,
-  "excluded_reason": "",
-  "first_seen": "2026-12-22",
-  "notified": false
- },
- {
   "id": "koubo:412072",
   "url": "https://koubo.jp/contest/412072",
   "title": "第1弾イオンペイでしあわせ時間 投稿キャンペーン",
@@ -2843,6 +3098,29 @@
   "notified": false
  },
  {
+  "id": "koubo:428321",
+  "url": "https://koubo.jp/contest/428321",
+  "title": "ドリームスローチャレンジ",
+  "organizer": "秋田ノーザンハピネッツ株式会社",
+  "prize": "スズキ ハスラー ハイブリッドG 4WD(新車)",
+  "content": "ハーフラインから1発でシュートを決めることができれば... なんとっ!車をプレゼント!! 今年は人気の軽SUVをご用意!これはビッグなプレゼントです!!! 今年こそ車GETなるか!? 2026年を締めくくる一大イベント、みなさんお楽しみに~♪",
+  "method_text": "チャレンジャーの選出方法 抽選会で3名を選び、予選会で勝ち抜いた1名が本戦に挑戦します。 1 抽選会(11:30~)11:00~に変更となりました! 参加を希望する方は、12月26日(土)11:30から、メイン側2F通路の特設ブースで行う抽選会にご参加ください。抽選で、予選会に出場する3名を決定します。 ※3名が決まり次第、抽選会は終了します。 2 予選会(13:10頃~) 3名がコート内で、ハーフラインから1投ずつシュートします。次の順で、最も良い結果を出した1名が本戦に出場します。 ❶シュートを決めた方 ❷リングに当てた方 ❸バックボードに当てた方 ※同じ結果の方が2名以上の場合は、サドンデスで決定します。 ※❶~❸に当てはまる方がいない場合は、もう一度チャレンジしていただきます。 3 本戦(ハーフタイム) 予選会を勝ち抜いた1名が、ハーフラインから1投限りのシュートに挑戦します。見事決まれば、車をプレゼント! ハーフラインからリングまでは皆さまの想像以上に遠いかもしれません! 我こそはリングまで届くぞ!という皆さまの抽選会への参加をお待ちしております♪",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-26",
+  "entry_url": "https://northern-happinets.com/news/detail/id=23145",
+  "methods": [
+   "web"
+  ],
+  "winners": 17,
+  "value_yen": null,
+  "avg_value_yen": 300,
+  "score": 8.71,
+  "excluded_reason": "",
+  "first_seen": "2026-12-22",
+  "notified": false
+ },
+ {
   "id": "koubo:428322",
   "url": "https://koubo.jp/contest/428322",
   "title": "2026年 年末感謝プレゼントキャンペーン",
@@ -2982,26 +3260,49 @@
   "notified": false
  },
  {
-  "id": "koubo:428321",
-  "url": "https://koubo.jp/contest/428321",
-  "title": "ドリームスローチャレンジ",
-  "organizer": "秋田ノーザンハピネッツ株式会社",
-  "prize": "スズキ ハスラー ハイブリッドG 4WD(新車)",
-  "content": "ハーフラインから1発でシュートを決めることができれば... なんとっ!車をプレゼント!! 今年は人気の軽SUVをご用意!これはビッグなプレゼントです!!! 今年こそ車GETなるか!? 2026年を締めくくる一大イベント、みなさんお楽しみに~♪",
-  "method_text": "チャレンジャーの選出方法 抽選会で3名を選び、予選会で勝ち抜いた1名が本戦に挑戦します。 1 抽選会(11:30~)11:00~に変更となりました! 参加を希望する方は、12月26日(土)11:30から、メイン側2F通路の特設ブースで行う抽選会にご参加ください。抽選で、予選会に出場する3名を決定します。 ※3名が決まり次第、抽選会は終了します。 2 予選会(13:10頃~) 3名がコート内で、ハーフラインから1投ずつシュートします。次の順で、最も良い結果を出した1名が本戦に出場します。 ❶シュートを決めた方 ❷リングに当てた方 ❸バックボードに当てた方 ※同じ結果の方が2名以上の場合は、サドンデスで決定します。 ※❶~❸に当てはまる方がいない場合は、もう一度チャレンジしていただきます。 3 本戦(ハーフタイム) 予選会を勝ち抜いた1名が、ハーフラインから1投限りのシュートに挑戦します。見事決まれば、車をプレゼント! ハーフラインからリングまでは皆さまの想像以上に遠いかもしれません! 我こそはリングまで届くぞ!という皆さまの抽選会への参加をお待ちしております♪",
+  "id": "koubo:429502",
+  "url": "https://koubo.jp/contest/429502",
+  "title": "宇佐美公式Instagram クリスマスプレゼントキャンペーン",
+  "organizer": "宇佐美鉱油【公式】",
+  "prize": "遠藤航選手 直筆サイン入りミニサッカーボール",
+  "content": "今年のクリスマスは、宇佐美からサッカーファンの皆さまへ特別なプレゼント!⚽ 宇佐美鉱油のCMにも出演している、遠藤航選手の直筆サイン入りミニサッカーボールを、 【抽選で2名様】にプレゼントいたします!🎉 今回のコメントテーマは、 「2026年、一番心に残った瞬間は?」 嬉しかったこと、感動したこと、忘れられない出来事など、皆さまの2026年の思い出をぜひコメントで教えてください!💬 たくさんのご応募をお待ちしております!",
+  "method_text": "【📅応募期間】 2026年12月27日(日)まで 【📝応募方法】 1 宇佐美鉱油【公式】アカウント(@usami.koyu)をフォロー 2 この投稿に「2026年、一番心に残った瞬間」をコメント! 💬コメント例 「家族みんなで旅行に行ったこと!」 「応援しているチームの試合を観に行った瞬間!」",
   "eligibility": "資格不問",
   "registration": "不要",
-  "deadline": "2026-12-26",
-  "entry_url": "https://northern-happinets.com/news/detail/id=23145",
+  "deadline": "2026-12-27",
+  "entry_url": "https://www.instagram.com/usami.koyu/p/DhCKdvSngAy/",
   "methods": [
-   "web"
+   "instagram"
   ],
-  "winners": 17,
+  "winners": 2,
+  "value_yen": 1500,
+  "avg_value_yen": 1500,
+  "score": 8.3,
+  "excluded_reason": "",
+  "first_seen": "2026-12-23",
+  "notified": false
+ },
+ {
+  "id": "koubo:429506",
+  "url": "https://koubo.jp/contest/429506",
+  "title": "モデルプレスプレゼント企画",
+  "organizer": "モデルプレス",
+  "prize": "『17歳のプルーフ』完成披露試写会プレゼント",
+  "content": "映画「17歳のプルーフ」完成披露試写会に 15組30名様をご招待🎁",
+  "method_text": "1️⃣モデルプレスX(@modelpress)をフォロー 2️⃣「#モデルプレス読者プレゼント」とハッシュタグを添えてこの投稿を引用ポスト 📅1/11(月)〆切 https://mdpr.jp/news/4891192",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2027-01-11",
+  "entry_url": "https://x.com/modelpress/status/2132400374372061585",
+  "methods": [
+   "x"
+  ],
+  "winners": 15,
   "value_yen": null,
   "avg_value_yen": 300,
-  "score": 8.21,
+  "score": 8.3,
   "excluded_reason": "",
-  "first_seen": "2026-12-22",
+  "first_seen": "2026-12-23",
   "notified": false
  },
  {
@@ -3143,26 +3444,27 @@
   "notified": false
  },
  {
-  "id": "koubo:410595",
-  "url": "https://koubo.jp/contest/410595",
-  "title": "人が行き交う、街がつながる★見て、知って、語ってみよう!街育キャンペーン",
-  "organizer": "Beach運営事務局",
-  "prize": "「森ビル デジタルアート ミュージアム:エプソン チームラボボーダレス」ペアチケット",
-  "content": "街には、暮らす人、働く人、遊びに来る人など、毎日さまざまな人が行き交っています。 新しいものに出会って思わず足を止めたり、誰かと会話が生まれたり、街に関わる人の想いを知ったり...。 そんな人と街とのさまざまな関わりが重なって、その街ならではの魅力が生まれているのかもしれません。 そこで、ここ「街育ひろば」では、この秋から冬にかけて、さまざまな切り口から「人と街」に目を向けて、みなさんと楽しく街づくりについて考えてみたいと思い、キャンペーンをご用意いたしました! さまざまな目線から「街」を見て、「街」のことをもっと知って、感じたことをみなさんで一緒に語り合いませんか? 期間中、3つのキャンペーン対象テーマのうち、2つ以上にコメントを投稿してくださった方の中から、15名様に「チームラボ ボーダレス」のペアチケットをプレゼント!",
-  "method_text": "【キャンペーン参加方法】 キャンペーン対象テーマにコメントを投稿しよう! 期間中、以下の3つのキャンペーン対象テーマのうち、2つ以上にコメントを投稿してくださいね。 ―――――――――― ・テーマ1: 街にアートがあると、何が変わる?アートから生まれる街の楽しさやつながりを語ろう! https://cs.beach.jp/scu/919sz ・テーマ2: \\街を支えるお仕事を知ろう!/いつもの安全・安心を守るヒミツ★ https://cs.beach.jp/scu/91a7q ・テーマ3: Coming soon(12月上旬ころ公開予定) ―――――――――― ※当サークルにまだ参加されていない方は、サークルページ上部にあります「サークルに参加する」ボタンから参加登録後、ご応募ください。",
-  "eligibility": "当サークルに参加された方",
-  "registration": "必要",
-  "deadline": "2026-12-22",
-  "entry_url": "https://www.beach.jp/circleboard/af10255/topictree/1100222451166",
+  "id": "koubo:429069",
+  "url": "https://koubo.jp/contest/429069",
+  "title": "SOGO CHIBA ADVENT CHRISTMAS",
+  "organizer": "そごう千葉店【公式】",
+  "prize": "えらべるグルメギフト「e.ごっつお便」1万円相当",
+  "content": "\\チャンスは2回!/ 選べるグルメギフトが抽選で計5名さまに当たる! 今年のクリスマスギフトに選んだ/贈った物をコメントして当選確率UP!",
+  "method_text": "■応募期間:12月14日(月)~25日(金)午後11時59分 【チャンス1(Instagram)】抽選で3名さまに当たる! 1⃣そごう千葉店【公式】Instagram( @sogo_chiba_)をフォロー 2⃣キャンペーンポストに「いいね」 【チャンス2(X)】抽選で2名さまに当たる! 1⃣そごう千葉店公式Xアカウントをフォロー 2⃣キャンペーンポストをリポスト/ 引用リポスト",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-25",
+  "entry_url": "https://www.instagram.com/p/Dg6aVRfkvAR/?img_index=1",
   "methods": [
-   "web"
+   "x",
+   "instagram"
   ],
-  "winners": 15,
-  "value_yen": null,
+  "winners": 5,
+  "value_yen": 10000,
   "avg_value_yen": 300,
-  "score": 7.9,
+  "score": 7.95,
   "excluded_reason": "",
-  "first_seen": "2026-12-22",
+  "first_seen": "2026-12-23",
   "notified": false
  },
  {
@@ -3258,6 +3560,29 @@
   "notified": false
  },
  {
+  "id": "koubo:429508",
+  "url": "https://koubo.jp/contest/429508",
+  "title": "モデルプレスプレゼント企画",
+  "organizer": "モデルプレス",
+  "prize": "映画「存在のすべてを」スペシャルナイトご招待",
+  "content": "俳優の西島秀俊が主演を務める映画「存在のすべてを」が2027年2月5日(金)に公開。同作のスペシャルナイトに、“モデルプレス読者”5組10名様をご招待します。",
+  "method_text": "1️⃣モデルプレスX(@modelpress)をフォロー 2️⃣「#モデルプレス読者プレゼント」とハッシュタグを添えてこの投稿を引用ポスト 📅1/6(水)〆切 https://mdpr.jp/news/4894869",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2027-01-06",
+  "entry_url": "https://x.com/modelpress/status/2133125520825127216",
+  "methods": [
+   "x"
+  ],
+  "winners": 5,
+  "value_yen": null,
+  "avg_value_yen": 300,
+  "score": 7.45,
+  "excluded_reason": "",
+  "first_seen": "2026-12-23",
+  "notified": false
+ },
+ {
   "id": "koubo:422404",
   "url": "https://koubo.jp/contest/422404",
   "title": "⁠⋱ 選んで応募! ⋰クリスマスプレゼントキャンペーン",
@@ -3305,6 +3630,29 @@
   "notified": false
  },
  {
+  "id": "koubo:429171",
+  "url": "https://koubo.jp/contest/429171",
+  "title": "NIPLUX お気に入り投稿キャンペーン",
+  "organizer": "NIPLUX(ニップラックス)",
+  "prize": "武井咲さん直筆サイン入りMEGURiS",
+  "content": "皆さまのお気に入りの使い方や、購入の決め手など、NIPLUX商品の魅力をぜひ教えてください! 抽選で【合計6名様】に、素敵な賞品をプレゼント 皆さまのお気に入りのNIPLUX商品や、素敵な投稿を楽しみにお待ちしております!",
+  "method_text": "【応募方法】 1NIPLUX公式Instagramアカウント(@niplux_official)をフォロー 2 お持ちのNIPLUX商品のお気に入りの使い方や購入の決め手をハッシュタグ「#NIPLUXでリラックス」をつけて、Instagramにて投稿 📸 リールでの投稿は当選率アップ! 【応募・投稿期間】 2027年1月7日(木)23:59まで ※過去に購入したNIPLUX商品も対象です。",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2027-01-07",
+  "entry_url": "https://www.instagram.com/niplux_official/p/Dg9A30nkqrh/",
+  "methods": [
+   "instagram"
+  ],
+  "winners": 6,
+  "value_yen": 1500,
+  "avg_value_yen": 300,
+  "score": 7.29,
+  "excluded_reason": "",
+  "first_seen": "2026-12-23",
+  "notified": false
+ },
+ {
   "id": "koubo:423261",
   "url": "https://koubo.jp/contest/423261",
   "title": "冬のちょこたび埼玉プレゼントキャンペーン",
@@ -3325,29 +3673,6 @@
   "score": 7.25,
   "excluded_reason": "",
   "first_seen": "2026-12-15",
-  "notified": false
- },
- {
-  "id": "koubo:385342",
-  "url": "https://koubo.jp/contest/385342",
-  "title": "救Q隊Cube発売記念キャンペーン",
-  "organizer": "住友生命「Vitality」プラザ",
-  "prize": "ミラブルzero ウルトラファインバブル生成シャワーヘッド",
-  "content": "アンケートに回答頂いた方の中から抽選で豪華賞品をプレゼント",
-  "method_text": "【キャンペーン期間】 2026年9月25日(金) ~ 2026年12月22日(火) 【応募方法】 ●ご自身のパソコンやスマートフォンからキャンペーンサイトにアクセスして、エントリー画面で必要な情報を入力してください。 ●キャンペーンサイトで、応募されるご本人さまのお名前、ご住所、生年月日、お電話番号、E-mailアドレス等を入力してください。 ※キャンペーンサイトへのアクセスの際、URLの入力間違いに十分にご注意ください。 ※サーバメンテナンスのため、ご応募できない場合がありますのでご了承ください。 ※ご応募入力時、お客さまの個人情報を保護するため、SSL暗号化通信を行っています。SSL暗号化通信に対応していないブラウザでは、キャンペーンにご参加いただけない場合や、個人情報が暗号化されない場合がありますのでご了承ください。 ※ご応募の際にかかる通信料は、応募者さまのご負担とさせていただきます。",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-22",
-  "entry_url": "https://cloud.mail.am.sumitomolife.co.jp/campaign-line",
-  "methods": [
-   "line"
-  ],
-  "winners": null,
-  "value_yen": null,
-  "avg_value_yen": null,
-  "score": 7.25,
-  "excluded_reason": "",
-  "first_seen": "2026-12-22",
   "notified": false
  },
  {
@@ -3578,29 +3903,6 @@
   "winners": null,
   "value_yen": 500,
   "avg_value_yen": 500,
-  "score": 6.65,
-  "excluded_reason": "",
-  "first_seen": "2026-12-17",
-  "notified": false
- },
- {
-  "id": "koubo:425108",
-  "url": "https://koubo.jp/contest/425108",
-  "title": "【新規入会限定】メトポクリスマスキャンペーン2026",
-  "organizer": "東京地下鉄株式会社(東京メトロ)",
-  "prize": "2,500メトポ",
-  "content": "期間中、メトポに新規入会いただいたお客様を対象に、「メトポクリスマスキャンペーン」を実施します!キャンペーンにご応募いただいた方へ、抽選で500~2,500メトポまたはオリジナルスマートフォン壁紙のいずれかをプレゼント。 何が届くかは、クリスマス当日までのお楽しみ。12月25日(金)に、メールでプレゼント内容をお知らせします。 ぜひメトポに登録して、クリスマスを楽しみにお待ちください!",
-  "method_text": "応募期間 2026年12月2日(水)10:00 ~ 12月22日(火)23:59",
-  "eligibility": "応募条件 応募期間中に、メトポへ新規会員登録していること 応募期間終了までに、メトポにPASMOを登録していること 応募期間中に、応募フォームでの応募が完了していること",
-  "registration": "必要",
-  "deadline": "2026-12-22",
-  "entry_url": "https://www.metpo.jp/campaign/metpochristmas2026",
-  "methods": [
-   "web"
-  ],
-  "winners": null,
-  "value_yen": null,
-  "avg_value_yen": null,
   "score": 6.65,
   "excluded_reason": "",
   "first_seen": "2026-12-17",
