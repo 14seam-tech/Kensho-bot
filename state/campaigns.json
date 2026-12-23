@@ -7716,5 +7716,74 @@
   "excluded_reason": "",
   "first_seen": "2026-12-23",
   "notified": false
+ },
+ "koubo:429628": {
+  "id": "koubo:429628",
+  "url": "https://koubo.jp/contest/429628",
+  "title": "今年のアイデア総決算。思いついたアイデア、なんでも大募集!",
+  "organizer": "PitchPark",
+  "prize": "Amazonギフト券3,000円",
+  "content": "本公募は、「今年のアイデア総決算」として、あなたが2026年に思いついたアイデアをなんでも広く募集します。 「これがあったら便利なのに」「誰か作ってくれないかな」 今年もそう思いついたのに、そのままになっているアイデアはありませんか? スマホのメモに書いたきり、友人との雑談で盛り上がったきり、、、 形にする機会がないまま、年を越してしまいそうなアイデアもあるかもしれません。 小さな思いつきでも大歓迎!今年のアイデア総決算として、まとめてPitchParkへお寄せください! テーマは自由です。暮らし、仕事、学校、趣味、遊び、どんなジャンルでも構いません。 今回はグランプリの代わりに、7つの賞をご用意しました!狙いたい賞を選んでご応募ください。 ・2026年らしいで賞 ・いい意味でどうでもいいで賞 ・ありそうでなかったで賞 ・大切な人に贈りたいで賞 ・月曜がちょっと楽しみになるで賞 ・10年後には当たり前になってそうで賞 ・ありがとうが増えるで賞 大掃除で見つけた古いメモを読み返すような気持ちで、思い出した言葉を入れてみてください。 あとはAIがひとつのアイデアにまとめてくれます。",
+  "method_text": "PitchParkに登録後、コンペ詳細ページからアイデアを作成してご応募ください。",
+  "eligibility": "資格不問",
+  "registration": "必要",
+  "deadline": "2026-12-31",
+  "entry_url": "https://pitchpark.ai/competition/UJZpVBzRIibavjP2WBqh",
+  "methods": [
+   "web"
+  ],
+  "winners": null,
+  "value_yen": 3000,
+  "avg_value_yen": 3000,
+  "score": 8.1,
+  "excluded_reason": "",
+  "first_seen": "2026-12-23",
+  "notified": false
+ },
+ "koubo:426560": {
+  "id": "koubo:426560",
+  "url": "https://koubo.jp/contest/426560",
+  "title": "ふなばし冬ほたるミラージュ2026",
+  "organizer": "アイラブふなばし実行委員会",
+  "prize": "アイラブふなばし会長賞 寒い冬を彩る、豪華鉢花(株式会社伊東屋より)",
+  "content": "被写体が「ふなばし冬ほたるミラージュのイルミネーション」であればお好きなスポットで撮影OK! ぜひ、お気に入りのイルミネーションスポットを写真に収めてください。 審査会によって選ばれた写真は、公式ページでも公開いたします。 https://funabashi.mypl.net/article/winter-hotaru_funabashi 入賞した方には、アイラブふなばし実行委員会より豪華景品をプレゼント!",
+  "method_text": "まいぷれ船橋市版「ふなばし冬ほたるミラージュ2026【公式】」ページ内の「いますぐ応募する」ボタンからご応募ください。 https://funabashi.mypl.net/article/winter-hotaru_funabashi",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2027-02-14",
+  "entry_url": "https://funabashi.mypl.net/article/winter-hotaru_funabashi",
+  "methods": [
+   "web"
+  ],
+  "winners": null,
+  "value_yen": null,
+  "avg_value_yen": null,
+  "score": 6.85,
+  "excluded_reason": "",
+  "first_seen": "2026-12-23",
+  "notified": false
+ },
+ "koubo:425182": {
+  "id": "koubo:425182",
+  "url": "https://koubo.jp/contest/425182",
+  "title": "教えて!あなたの新NISA3年目の成功談・失敗談",
+  "organizer": "株式会社想研",
+  "prize": "Amazonギフトカード(Eメールタイプ)2000円分",
+  "content": "資産形成Webメディア「Finasee」編集部では新NISA3年目の成功談・失敗談を大募集中! ・新NISAを始めたきっかけ・時期 ・選んだ銘柄と投資の工夫 ・現在の損益(どれくらい増えた・減ったか) ・これまでの感想や、これから始める人へのメッセージ などなど...あなたの思いを聞かせてください!",
+  "method_text": "応募フォームからエントリーください https://www.soken-inc.co.jp/finasee/form/nisa2026/3story/kobo_guide",
+  "eligibility": "資格不問",
+  "registration": "必要",
+  "deadline": "2027-01-24",
+  "entry_url": "https://www.soken-inc.co.jp/finasee/form/nisa2026/3story/kobo_guide",
+  "methods": [
+   "web"
+  ],
+  "winners": null,
+  "value_yen": 2000,
+  "avg_value_yen": 2000,
+  "score": 7.66,
+  "excluded_reason": "",
+  "first_seen": "2026-12-23",
+  "notified": false
  }
 }
