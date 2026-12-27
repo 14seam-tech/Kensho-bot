@@ -2770,75 +2770,6 @@
   "first_seen": "2026-12-11",
   "notified": false
  },
- "koubo:418214": {
-  "id": "koubo:418214",
-  "url": "https://koubo.jp/contest/418214",
-  "title": "【BIOHEAL BOH × RAXY】プレゼントキャンペーン",
-  "organizer": "楽天グループ株式会社",
-  "prize": "プロバイオダームTM3Dリフティングクリーム50ml",
-  "content": "BIOHEAL BOH の 「プロバイオダームTM 3Dリフティングクリーム 50ml」を 抽選で毎日1名様にプレゼント!",
-  "method_text": "開催期間 2026年12月3日(木)10:00~12月12日(土)23:59 応募方法 1:応募はこちら」ボタンをクリック 2:ラッキーくじの『 Start > 』をクリック 3:当選結果発表",
-  "eligibility": "キャンペーン期間内に、以下の条件を全て満たした楽天会員の方を対象に抽選にて当選を決定いたします。 ・当キャンペーンページより応募された方 ・日本在住の方",
-  "registration": "不要",
-  "deadline": "2026-12-12",
-  "entry_url": "https://raxy.rakuten.co.jp/campaign/202612pre-biohealboh/",
-  "methods": [
-   "web"
-  ],
-  "winners": 1,
-  "value_yen": null,
-  "avg_value_yen": 300,
-  "score": -1.0,
-  "excluded_reason": "締切済み",
-  "first_seen": "2026-12-12",
-  "notified": false
- },
- "koubo:419400": {
-  "id": "koubo:419400",
-  "url": "https://koubo.jp/contest/419400",
-  "title": "Flower Factoryプレゼントキャンペーン",
-  "organizer": "Flower Factory",
-  "prize": "ガラスドーム雪だるま+選べるBRUNOの冬家電",
-  "content": "今回は、ホリデーシーズンを彩るクリスマスアイテムと、 寒い季節を快適に過ごせる「BRUNO」の家電を セットでプレゼントいたします🎅💞",
-  "method_text": "◼️応募条件⁠ ・このアカウント【@flowerfactory_shizuoka】をフォロー⁠⁠ ・この投稿にいいね♡⁠ ・1と2どちらが欲しいかをコメント ・お届けから1ヶ月以内に、ご自身のアカウントでご紹介をいただける方優先📣 ⁠ ◼️キャンペーン期間⁠ 2026年11月13日(金)~ 12月12日(土)まで⁠ ※期間中、フォローを外さずに当選連絡を⁠お待ちください!",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-12",
-  "entry_url": "https://www.instagram.com/flowerfactory_shizuoka/p/DfrphETNP2u/",
-  "methods": [
-   "instagram"
-  ],
-  "winners": null,
-  "value_yen": 20000,
-  "avg_value_yen": 20000,
-  "score": -1.0,
-  "excluded_reason": "締切済み",
-  "first_seen": "2026-12-12",
-  "notified": false
- },
- "koubo:419638": {
-  "id": "koubo:419638",
-  "url": "https://koubo.jp/contest/419638",
-  "title": "毎月開催! プレゼントキャンペーン",
-  "organizer": "ゴルフダイジェスト",
-  "prize": "アディダスゴルフ「CLIMAWARM」の3アイテム",
-  "content": "気温が下がり、朝晩の冷え込みや冷たい風が気になる季節のゴルフでは、ウェア選びがスコアメイクを大きく左右する。暖かさを確保しつつも、スウィングを妨げない快適さが求められるからだ。今回は、肌寒いコンディションでもプレーに集中できるアディダスゴルフの「CLIMAWARM」シリーズ注目ウェア3点を抽選で3名様にプレゼント!",
-  "method_text": "【応募締め切り】2026年12月12日(土)23:59 <応募方法> ●非会員の方は、まずMyゴルフダイジェスト無料会員または有料会員にご登録ください。 ●会員登録後、上記の「プレゼントに応募する」ボタンをクリック。表示されたフォームで希望商品を選択し、「次へ」をクリック。その後、発送先の情報やアンケート項目を入力いただき、送信ボタンを押すと応募が完了します。 ●すべての項目に回答する前に「完了」ボタンを押してしまった場合、再度上記の「プレゼントに応募する」ボタンを押すと、入力されていない項目を入力できます。 ●応募フォームには、すでに過去に入力した項目につきましては反映された状態で表示されます。未入力の項目のみ回答をお願いいたします。",
-  "eligibility": "※応募にはMyゴルフダイジェスト無料会員登録が必要です",
-  "registration": "必要",
-  "deadline": "2026-12-12",
-  "entry_url": "https://my-golfdigest.jp/present/",
-  "methods": [
-   "web"
-  ],
-  "winners": 3,
-  "value_yen": null,
-  "avg_value_yen": 300,
-  "score": -1.0,
-  "excluded_reason": "締切済み",
-  "first_seen": "2026-12-12",
-  "notified": false
- },
  "koubo:391319": {
   "id": "koubo:391319",
   "url": "https://koubo.jp/contest/391319",
@@ -3230,8 +3161,8 @@
   "winners": 14,
   "value_yen": 50000,
   "avg_value_yen": 50000,
-  "score": 14.0,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-15",
   "notified": false
  },
@@ -5979,8 +5910,8 @@
   "winners": 17,
   "value_yen": null,
   "avg_value_yen": 300,
-  "score": 8.71,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-22",
   "notified": false
  },
@@ -7017,7 +6948,7 @@
   "winners": null,
   "value_yen": 200000,
   "avg_value_yen": 200000,
-  "score": 13.35,
+  "score": 13.85,
   "excluded_reason": "",
   "first_seen": "2026-12-23",
   "notified": false
@@ -7917,8 +7848,8 @@
   "winners": 5,
   "value_yen": 10000,
   "avg_value_yen": 10000,
-  "score": 11.76,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-24",
   "notified": false
  },
@@ -7940,8 +7871,8 @@
   "winners": 1000,
   "value_yen": 50000,
   "avg_value_yen": 50000,
-  "score": 17.95,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-24",
   "notified": false
  },
@@ -8564,8 +8495,8 @@
   "winners": 5,
   "value_yen": null,
   "avg_value_yen": 300,
-  "score": 7.95,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-26",
   "notified": false
  },
@@ -8588,8 +8519,77 @@
   "value_yen": 3000,
   "avg_value_yen": 3000,
   "score": -1.0,
-  "excluded_reason": "除外ワード: イラスト",
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-26",
+  "notified": false
+ },
+ "koubo:391585": {
+  "id": "koubo:391585",
+  "url": "https://koubo.jp/contest/391585",
+  "title": "ジャパネット40周年 利益還元祭キャンペーン",
+  "organizer": "ジャパネットタカタ",
+  "prize": "純金Jくん フィギュア約500万円相当",
+  "content": "なんと!!抽選で1名様に、 約500万円相当※の #純金Jくん フィギュアが当たる✨ ※2026年8月25日時点の金相場で換算。画像はイメージです ※当選や税金に関する諸条件・注意事項がございますので、キャンペーン詳細はコメント欄にあるWEBサイトをご確認ください",
+  "method_text": "締切:12/27(日) 23:59まで 👇応募方法👇 1⃣@JAPANET_media をフォロー 2⃣この投稿をリポスト",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-27",
+  "entry_url": "https://x.com/JAPANET_media/status/2109818906516869344",
+  "methods": [
+   "x"
+  ],
+  "winners": 1,
+  "value_yen": 5000000,
+  "avg_value_yen": 5000000,
+  "score": 17.55,
+  "excluded_reason": "",
+  "first_seen": "2026-12-27",
+  "notified": false
+ },
+ "koubo:393118": {
+  "id": "koubo:393118",
+  "url": "https://koubo.jp/contest/393118",
+  "title": "春日井市・小牧市・豊山町 FDAメンバーズご登録キャンペーン",
+  "organizer": "フジドリームエアラインズ",
+  "prize": "FDA富士山遊覧フライトご招待",
+  "content": "期間中にご登録いただいた方全員に旅行クーポンをプレゼント!さらにWチャンスとして、抽選で遊覧フライトご招待や割引クーポンを多数ご用意しています。 期間限定のお得なキャンペーンを利用して空の旅に出かけましょう!",
+  "method_text": "実施期間 2026年10月9日(金)~2026年12月27日(日) 応募方法 主催者WEBサイト応募フォームより受付します。",
+  "eligibility": "下記(1)(2)の両方を満たす方 (1春日井市、小牧市、豊山町のいずれかにお住まいの方 (2)キャンペーン期間中にFDAメンバーズへ新規ご登録の上「メールマガジンを希望する」をOKとした方",
+  "registration": "必要",
+  "deadline": "2026-12-27",
+  "entry_url": "https://www.fujidream.co.jp/campaign/aichi-members2026/",
+  "methods": [
+   "web"
+  ],
+  "winners": 100000,
+  "value_yen": 50000,
+  "avg_value_yen": 301,
+  "score": 15.5,
+  "excluded_reason": "",
+  "first_seen": "2026-12-27",
+  "notified": false
+ },
+ "koubo:401677": {
+  "id": "koubo:401677",
+  "url": "https://koubo.jp/contest/401677",
+  "title": "ラクしてキレイ年末お掃除キャンペーン",
+  "organizer": "ユニリーバ・ジャパン・カスタマーマーケティング株式会社",
+  "prize": "Dyson掃除機",
+  "content": "冬の大掃除のこの季節 豪華景品が抽選で当たる『買わずに応募!Dyson掃除機コース!』🎁",
+  "method_text": "《参加方法》 1この投稿をいいね 2#ジフドメストでラクしてキレイ をつけて引用リポスト #ジフ #ドメスト と一緒に、手軽にピカピカ✨",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-27",
+  "entry_url": "https://x.com/domesto_japan/status/2113421682669133855",
+  "methods": [
+   "x"
+  ],
+  "winners": null,
+  "value_yen": 20000,
+  "avg_value_yen": 20000,
+  "score": 11.55,
+  "excluded_reason": "",
+  "first_seen": "2026-12-27",
   "notified": false
  }
 }
