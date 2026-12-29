@@ -41,7 +41,7 @@
   "winners": 500,
   "value_yen": 50000,
   "avg_value_yen": 50000,
-  "score": 16.85,
+  "score": 17.35,
   "excluded_reason": "",
   "first_seen": "2026-12-25",
   "notified": false
@@ -320,29 +320,6 @@
   "score": 13.3,
   "excluded_reason": "",
   "first_seen": "2026-12-03",
-  "notified": false
- },
- {
-  "id": "koubo:430851",
-  "url": "https://koubo.jp/contest/430851",
-  "title": "Trip.com クリスマスプレゼントキャンペーン",
-  "organizer": "Trip.com JP",
-  "prize": "人気ホテルと宿のペア宿泊券",
-  "content": "人気ホテルと宿のペア宿泊券を 抽選で3組6名様にプレゼント🎁",
-  "method_text": "応募方法は簡単💫 1@TripcomJPをフォロー 2この投稿をリポスト 3宿泊したい施設名をコメント 応募締切:2026/12/28(月)18:00 IGでもキャンペーン開催中!!",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-28",
-  "entry_url": "https://x.com/TripcomJP/status/2127958469336781116",
-  "methods": [
-   "x"
-  ],
-  "winners": 3,
-  "value_yen": 50000,
-  "avg_value_yen": 50000,
-  "score": 13.15,
-  "excluded_reason": "",
-  "first_seen": "2026-12-25",
   "notified": false
  },
  {
@@ -736,29 +713,6 @@
   "score": 11.86,
   "excluded_reason": "",
   "first_seen": "2026-12-03",
-  "notified": false
- },
- {
-  "id": "koubo:423477",
-  "url": "https://koubo.jp/contest/423477",
-  "title": "Pontaと行く年末海外旅行お小遣いプレゼントキャンペーン",
-  "organizer": "株式会社ロイヤリティマーケティング",
-  "prize": "1万Pontaポイント",
-  "content": "総計532名様に最大【10,000Pontaポイント】がその場で当たる🎁✨ 海外でもPontaポイントがたまる・つかえるんです🌎",
-  "method_text": "👇応募方法 1 詳細は画像をチェック❤️ 2 下の画像をタップして抽選結果をチェック🎯 (毎日参加OK) 12/28(月) 23:59まで",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-28",
-  "entry_url": "https://x.com/Ponta_Oversea",
-  "methods": [
-   "x"
-  ],
-  "winners": 532,
-  "value_yen": 50000,
-  "avg_value_yen": 300,
-  "score": 11.85,
-  "excluded_reason": "",
-  "first_seen": "2026-12-15",
   "notified": false
  },
  {
@@ -1292,29 +1246,6 @@
   "notified": false
  },
  {
-  "id": "koubo:429168",
-  "url": "https://koubo.jp/contest/429168",
-  "title": "『鳴潮』キャンペーン",
-  "organizer": "株式会社LAWSON",
-  "prize": "オリジナルQUOカード1万円分",
-  "content": "抽選で1名様にオリジナルQUOカード1万円分をプレゼント🎁",
-  "method_text": "1 @akiko_lawson をフォロー✨ 2「ローソンメイチョウ」のコメントを入れて引用ポスト♪",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-28",
-  "entry_url": "https://x.com/akiko_lawson/status/2135148501449523696",
-  "methods": [
-   "x"
-  ],
-  "winners": 1,
-  "value_yen": 10000,
-  "avg_value_yen": 10000,
-  "score": 10.8,
-  "excluded_reason": "",
-  "first_seen": "2026-12-23",
-  "notified": false
- },
- {
   "id": "koubo:430288",
   "url": "https://koubo.jp/contest/430288",
   "title": "まちすば布教キャンペーン",
@@ -1707,29 +1638,6 @@
   "notified": false
  },
  {
-  "id": "koubo:430395",
-  "url": "https://koubo.jp/contest/430395",
-  "title": "フォロワー1万人達成祝いキャンペーン",
-  "organizer": "うまじむら農協",
-  "prize": "超豪華セット1万円分",
-  "content": "日頃の感謝を込めて、フォロワーの中から抽選で2名様に豪華賞品をプレゼントいたします! \\ 合計17点の超豪華セット /",
-  "method_text": "■参加方法 1.@insta_umaji59 をフォローをする 2.この投稿にいいね!をする ※さらに「馬路村農協の投稿で気になった商品やレシピ 」をコメントしていただくと当選確率UP!",
-  "eligibility": "■プレゼント対象 ・日本在住の方 ・Instagramを公開設定にしている方",
-  "registration": "不要",
-  "deadline": "2026-12-28",
-  "entry_url": "https://www.instagram.com/insta_umaji59/p/DgoadlHp3m6/",
-  "methods": [
-   "instagram"
-  ],
-  "winners": 2,
-  "value_yen": 10000,
-  "avg_value_yen": 3000,
-  "score": 9.55,
-  "excluded_reason": "",
-  "first_seen": "2026-12-24",
-  "notified": false
- },
- {
   "id": "koubo:429991",
   "url": "https://koubo.jp/contest/429991",
   "title": "すみっコぐらしとお祝いキャンペーン",
@@ -1796,29 +1704,6 @@
   "score": 9.31,
   "excluded_reason": "",
   "first_seen": "2026-12-15",
-  "notified": false
- },
- {
-  "id": "koubo:420763",
-  "url": "https://koubo.jp/contest/420763",
-  "title": "ピッコマくじ1周年記念キャンペーン",
-  "organizer": "ピッコマくじ",
-  "prize": "えらべるPay10,000ポイント",
-  "content": "えらべるPay10,000ポイントが抽選で5名様に当たる✨",
-  "method_text": "このポストに【 #ピッコマくじ1周年で夢のコンプ 】をつけて引用リポスト",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-28",
-  "entry_url": "https://x.com/piccoma_kuji_jp/status/2130135291532881947",
-  "methods": [
-   "x"
-  ],
-  "winners": 5,
-  "value_yen": 1000,
-  "avg_value_yen": 1000,
-  "score": 9.26,
-  "excluded_reason": "",
-  "first_seen": "2026-12-09",
   "notified": false
  },
  {
@@ -2148,29 +2033,6 @@
   "notified": false
  },
  {
-  "id": "koubo:428379",
-  "url": "https://koubo.jp/contest/428379",
-  "title": "推し活マウスプレゼントキャンペーン",
-  "organizer": "サンワサプライ株式会社",
-  "prize": "推し活マウス(400-MAWB217BK/W)",
-  "content": "応募者全員に『推し活マウスに使えるクーポン』 を #プレゼント さらに抽選で 推し活マウスが合計6名様に当たる!",
-  "method_text": "【応募方法】 1 @sanwadirect をフォロー 2 この投稿をリポストする 3 https://present.social-camp.com/sanwadirect/117606351586 でX連携して結果をチェック! 【応募期間】 12月28日 23:59まで",
-  "eligibility": "本キャンペーンへのご応募には、Xへの登録(無料)が必要です。X連携して、「 @sanwadirect 」をフォローしたのち、指定の投稿をリポストすることで応募可能になります。複数のXアカウントで応募された場合、当選資格を無効とさせていただきます。景品の発送先は日本国内に限らせていただきますので、日本国内で賞品を受け取れる方のみご応募ください。未成年の方は、親権者の方が応募規約に同意いただいた上でキャンペーンの応募をお願いいたします。",
-  "registration": "不要",
-  "deadline": "2026-12-28",
-  "entry_url": "https://x.com/sanwadirect",
-  "methods": [
-   "x"
-  ],
-  "winners": 6,
-  "value_yen": 300,
-  "avg_value_yen": 300,
-  "score": 8.09,
-  "excluded_reason": "",
-  "first_seen": "2026-12-22",
-  "notified": false
- },
- {
   "id": "koubo:419167",
   "url": "https://koubo.jp/contest/419167",
   "title": "第2弾 絵本ナビ大感謝祭2026‐2027",
@@ -2283,29 +2145,6 @@
   "score": 7.78,
   "excluded_reason": "",
   "first_seen": "2026-12-23",
-  "notified": false
- },
- {
-  "id": "koubo:415043",
-  "url": "https://koubo.jp/contest/415043",
-  "title": "日本ハムふるさと納税ポータルサイト12月のプレゼントキャンペーン",
-  "organizer": "日本ハム株式会社",
-  "prize": "チーズハンバーグ デミグラスソース 20個入(95g×20個 計1.9kg)",
-  "content": "12月は三重県木曽岬町 “チーズハンバーグ デミグラスソース”を抽選で5名様にプレゼントします!!",
-  "method_text": "応募フォームよりご応募ください。",
-  "eligibility": "当選後、当選品へのレビュー(食べた感想)を書いていただける方",
-  "registration": "不要",
-  "deadline": "2026-12-28",
-  "entry_url": "https://www.nipponham-furusato.jp/cp/202612_001",
-  "methods": [
-   "web"
-  ],
-  "winners": 5,
-  "value_yen": null,
-  "avg_value_yen": 300,
-  "score": 7.75,
-  "excluded_reason": "",
-  "first_seen": "2026-12-28",
   "notified": false
  },
  {
@@ -2471,52 +2310,6 @@
   "notified": false
  },
  {
-  "id": "koubo:391893",
-  "url": "https://koubo.jp/contest/391893",
-  "title": "プレママ・ママ・パパ限定 豪華商品プレゼントキャンペーン",
-  "organizer": "ママリ運営事務局",
-  "prize": "パナソニック電動アシスト自転車 ほか",
-  "content": "抽選プレゼントをおひとつ選んでご応募ください",
-  "method_text": "主催者WEBサイトの応募フォームより、必要事項を入力の上ご応募下さい。",
-  "eligibility": "日本国内にお住まいで、妊娠中の方 または未就学のお子さまがいる方 ※過去に申し込んだ方は応募できません",
-  "registration": "不要",
-  "deadline": "2026-12-28",
-  "entry_url": "https://brochure.mamari.jp/campaigns/for_all_mother?gcid=220&utm_source=paid&utm_medium=felmat&utm_campaign=mamariAffiliate&fmcs=fm.7dd26d1a45837accd9b5739b6f2889ac",
-  "methods": [
-   "web"
-  ],
-  "winners": null,
-  "value_yen": null,
-  "avg_value_yen": null,
-  "score": 7.35,
-  "excluded_reason": "",
-  "first_seen": "2026-12-28",
-  "notified": false
- },
- {
-  "id": "koubo:429892",
-  "url": "https://koubo.jp/contest/429892",
-  "title": "エストニア政府観光局 冬のプレゼントキャンペーン",
-  "organizer": "エストニア政府観光局",
-  "prize": "スタッフがエストニアで選んできた素敵なプレゼント",
-  "content": "🇪🇪エストニアの素敵なプレゼントを、抽選で3名様にお届けします🎉 ⠀ 🌟ご応募お待ちしております!",
-  "method_text": "1. 公式アカウント(@visitestoniajapan)をフォロー 2. キャンペーン投稿に”イイネ“ ※これまでにフォローして下さっている方も対象です。",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-28",
-  "entry_url": "https://www.instagram.com/p/DhRLtWTsu6X/",
-  "methods": [
-   "instagram"
-  ],
-  "winners": 3,
-  "value_yen": null,
-  "avg_value_yen": 300,
-  "score": 7.3,
-  "excluded_reason": "",
-  "first_seen": "2026-12-23",
-  "notified": false
- },
- {
   "id": "koubo:430992",
   "url": "https://koubo.jp/contest/430992",
   "title": "#エコwithくらし キャンペーン",
@@ -2580,29 +2373,6 @@
   "winners": 2,
   "value_yen": null,
   "avg_value_yen": 300,
-  "score": 7.15,
-  "excluded_reason": "",
-  "first_seen": "2026-12-17",
-  "notified": false
- },
- {
-  "id": "koubo:425074",
-  "url": "https://koubo.jp/contest/425074",
-  "title": "ユンケルクイズチャレンジ",
-  "organizer": "佐藤製薬株式会社",
-  "prize": "ユンケルオリジナルデザイン QUOカードPay 500円分",
-  "content": "◯今月のクイズ かぜで熱がでたときの栄養補給にもおすすめの『ユンケル黄帝液DCF』に配合されていない有効成分は?(発熱性消耗性疾患時の栄養補給) A ビタミンB6 B ローヤルゼリー C ジオウ D カフェイン",
-  "method_text": "応募締切:2026年12月28日(月) 17:00 応募方法:主催サイトよりクイズに回答のうえご応募ください。",
-  "eligibility": "日本国内在住の方 この規約に同意された方 ※当社社員、及びその関係者の応募はできません。",
-  "registration": "不要",
-  "deadline": "2026-12-28",
-  "entry_url": "https://www.yunker.jp/quiz_cp/",
-  "methods": [
-   "web"
-  ],
-  "winners": null,
-  "value_yen": 500,
-  "avg_value_yen": 500,
   "score": 7.15,
   "excluded_reason": "",
   "first_seen": "2026-12-17",
@@ -2677,29 +2447,6 @@
   "score": 6.85,
   "excluded_reason": "",
   "first_seen": "2026-12-23",
-  "notified": false
- },
- {
-  "id": "koubo:414184",
-  "url": "https://koubo.jp/contest/414184",
-  "title": "藤巻百貨店 プレゼントキャンペーン",
-  "organizer": "藤巻百貨店",
-  "prize": "【DOPE&DRAKKAR】フーディージャージーコート",
-  "content": "【DOPE&DRAKKAR】フーディージャージーコートを抽選で1名様にプレゼントいたします。",
-  "method_text": "応募フォームよりご応募ください。",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-28",
-  "entry_url": "https://fujimaki-select.com/apply.html?id=APPLY22",
-  "methods": [
-   "web"
-  ],
-  "winners": 1,
-  "value_yen": null,
-  "avg_value_yen": 300,
-  "score": 6.8,
-  "excluded_reason": "",
-  "first_seen": "2026-12-28",
   "notified": false
  },
  {
