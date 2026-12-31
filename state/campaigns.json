@@ -735,7 +735,7 @@
   "value_yen": 10000,
   "avg_value_yen": 10000,
   "score": -1.0,
-  "excluded_reason": "除外ワード: 作品",
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-05",
   "notified": false
  },
@@ -1285,29 +1285,6 @@
    "x"
   ],
   "winners": 10,
-  "value_yen": 10000,
-  "avg_value_yen": 10000,
-  "score": -1.0,
-  "excluded_reason": "締切済み",
-  "first_seen": "2026-12-08",
-  "notified": false
- },
- "koubo:418047": {
-  "id": "koubo:418047",
-  "url": "https://koubo.jp/contest/418047",
-  "title": "グラクロ7.5周年記念プレゼントキャンペーン",
-  "organizer": "ネットマーブルジャパン株式会社",
-  "prize": "えらべるPay10,000円分",
-  "content": "抽選で7,000名様に 最大1万円分のえらべるPayが毎日当たる!",
-  "method_text": "▼参加方法 1 @7taizai_GrandX フォロー 2本投稿をリポスト 3ゲーム内で結果確認 🔹開催期間 2026年12月3日(木) ~ 12月16日(水)16:59",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-16",
-  "entry_url": "https://x.com/7taizai_GrandX",
-  "methods": [
-   "x"
-  ],
-  "winners": 7000,
   "value_yen": 10000,
   "avg_value_yen": 10000,
   "score": -1.0,
@@ -1867,29 +1844,6 @@
   "first_seen": "2026-12-11",
   "notified": false
  },
- "koubo:421513": {
-  "id": "koubo:421513",
-  "url": "https://koubo.jp/contest/421513",
-  "title": "リリコレ始動キャンペーン",
-  "organizer": "リリコレ",
-  "prize": "Amazonギフトカード番号10,000円分",
-  "content": "その場でAmazonギフトカード番号が 【999名】に当たるチャンス!",
-  "method_text": "▼参加方法 1@Relecolle_STAFF をフォロー 2本投稿をリポスト 3ツリー投稿にあるURLから結果を確認 応募期限:12/16(水) 16:59まで",
-  "eligibility": "本キャンペーンへのご応募には、Xへの登録(無料)が必要です。X連携して、「 @Relecolle_STAFF 」をフォローしたのち、指定の投稿をリポストすることで応募可能になります。複数のXアカウントで応募された場合、当選資格を無効とさせていただきます。景品の発送先は日本国内に限らせていただきますので、日本国内で賞品を受け取れる方のみご応募ください。未成年の方は、親権者の方が応募規約に同意いただいた上でキャンペーンの応募をお願いいたします。",
-  "registration": "不要",
-  "deadline": "2026-12-16",
-  "entry_url": "https://x.com/Relecolle_STAFF/status/2130603364132299135",
-  "methods": [
-   "x"
-  ],
-  "winners": 999,
-  "value_yen": 10000,
-  "avg_value_yen": 1000,
-  "score": -1.0,
-  "excluded_reason": "締切済み",
-  "first_seen": "2026-12-11",
-  "notified": false
- },
  "koubo:421512": {
   "id": "koubo:421512",
   "url": "https://koubo.jp/contest/421512",
@@ -2094,7 +2048,7 @@
   "winners": 50,
   "value_yen": null,
   "avg_value_yen": 300,
-  "score": 9.31,
+  "score": 9.81,
   "excluded_reason": "",
   "first_seen": "2026-12-15",
   "notified": false
@@ -2284,52 +2238,6 @@
   "first_seen": "2026-12-15",
   "notified": false
  },
- "koubo:423284": {
-  "id": "koubo:423284",
-  "url": "https://koubo.jp/contest/423284",
-  "title": "カーネクスト#冬の大感謝祭 キャンペーン",
-  "organizer": "カーネクスト",
-  "prize": "Amazonギフトカード 10,000円分",
-  "content": "/ 🎁Amazonギフトカード 10,000円分が抽選で5名様に! \\",
-  "method_text": "応募方法👇 1@CARNEXT_JP をフォロー 2この投稿をリポスト さらに、 カーネクストの車買取サービスといえば○○! を添えて引用リポストで当選確率UP🎯 ⏰12/16(水)23:59まで",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-16",
-  "entry_url": "https://x.com/CARNEXT_JP/status/2129882861910249498",
-  "methods": [
-   "x"
-  ],
-  "winners": 5,
-  "value_yen": 10000,
-  "avg_value_yen": 10000,
-  "score": -1.0,
-  "excluded_reason": "締切済み",
-  "first_seen": "2026-12-15",
-  "notified": false
- },
- "koubo:423279": {
-  "id": "koubo:423279",
-  "url": "https://koubo.jp/contest/423279",
-  "title": "#モバミ生誕祭2026 キャンペーン",
-  "organizer": "株式会社ディー・エヌ・エー(DeNA)",
-  "prize": "Amazonギフトカード1万円分",
-  "content": "今年もモバミの誕生日がやってきました! 記念して、みなさんにプレゼントをお配りします!🎁",
-  "method_text": "■参加方法 1.@mobage_campaignをフォロー 2.このポストにリプライ ※注意事項はスレッドをご確認ください たくさんお祝いしてくれるとうれしいです!🙏",
-  "eligibility": "●応募条件 ・モバフェス/SkyLeap/Mobage の公式 X アカウントである「モバミ@SkyLeap・モバフェス・Mobage 公式」(@mobage_campaign)をフォローしていること ・キャンペーン期間中、対象ポストにリプライしていること ・当選連絡時に X の DM を受け取れること",
-  "registration": "不要",
-  "deadline": "2026-12-16",
-  "entry_url": "https://x.com/mobage_campaign/status/2130678868872761805",
-  "methods": [
-   "x"
-  ],
-  "winners": null,
-  "value_yen": 10000,
-  "avg_value_yen": 10000,
-  "score": -1.0,
-  "excluded_reason": "締切済み",
-  "first_seen": "2026-12-15",
-  "notified": false
- },
  "koubo:423260": {
   "id": "koubo:423260",
   "url": "https://koubo.jp/contest/423260",
@@ -2371,7 +2279,7 @@
   "winners": 1,
   "value_yen": 100000,
   "avg_value_yen": 100000,
-  "score": 12.5,
+  "score": 13.0,
   "excluded_reason": "",
   "first_seen": "2026-12-15",
   "notified": false
@@ -2719,167 +2627,6 @@
   "score": -1.0,
   "excluded_reason": "締切済み",
   "first_seen": "2026-12-15",
-  "notified": false
- },
- "koubo:423485": {
-  "id": "koubo:423485",
-  "url": "https://koubo.jp/contest/423485",
-  "title": "ありがとう2026!Mr.Nの歳末肉祭りキャンペーン",
-  "organizer": "株式会社ネクソン",
-  "prize": "選べる肉ギフト1万円相当",
-  "content": "ネクソン公式Xアカウント (@nexon_shikyoku)をフォローして、キャンペーン投稿にハッシュタグ「#Nの肉祭り」をつけてリプライした方の中から、抽選で40名様に1万円相当の「選べる肉ギフト」🍖をプレゼントします🎁",
-  "method_text": "📍参加方法 1@nexon_shikyokuをフォロー ➁この投稿に「#Nの肉祭り」をつけてリプライ 🗓️2026/12/16(水)23:59まで",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-16",
-  "entry_url": "https://x.com/nexon_shikyoku/status/2127961219260940602",
-  "methods": [
-   "x"
-  ],
-  "winners": 40,
-  "value_yen": 10000,
-  "avg_value_yen": 3000,
-  "score": -1.0,
-  "excluded_reason": "締切済み",
-  "first_seen": "2026-12-15",
-  "notified": false
- },
- "koubo:423282": {
-  "id": "koubo:423282",
-  "url": "https://koubo.jp/contest/423282",
-  "title": "マイシアタープラスクリスマスプレゼントキャンペーン",
-  "organizer": "マイシアターD.D.株式会社",
-  "prize": "Amazonギフトカード1万円分",
-  "content": "🎁抽選でAmazonギフトカードをプレゼント ・1万円×1名 ・4千円×5名",
-  "method_text": "1️⃣ @mytheater_plusフォロー 2️⃣本投稿をRPかリプライ リプライで、マイシアタープラスで配信中の好きな作品を書くと当選確率UP! 👇作品はこちら👇 http://amazon.co.jp/gp/video/storefront/?benefitId=mytheplusjp ⏰締切:12/16(水)15:00",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-16",
-  "entry_url": "https://x.com/mytheater_plus/status/2129742691441516775",
-  "methods": [
-   "x"
-  ],
-  "winners": 6,
-  "value_yen": 10000,
-  "avg_value_yen": 1916,
-  "score": -1.0,
-  "excluded_reason": "締切済み",
-  "first_seen": "2026-12-15",
-  "notified": false
- },
- "koubo:423280": {
-  "id": "koubo:423280",
-  "url": "https://koubo.jp/contest/423280",
-  "title": "新規職業レテPV拡散キャンペーン",
-  "organizer": "メイプルストーリー公式",
-  "prize": "Amazonギフトコード 最大10,000円分",
-  "content": "12/9(水)に実装された新規職業レテを記念して PV拡散キャンペーンを実施 期間中フォロー&リポストで 10名様にAmazonギフトカードが当たる🍄",
-  "method_text": "⏰応募期間 12/16(水)23:59まで <参加方法> 1.『メイプルストーリー』公式Xをフォロー 2. 該当ポストをリポスト",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-16",
-  "entry_url": "https://x.com/MapleStory_JP/status/2130950653073670341",
-  "methods": [
-   "x"
-  ],
-  "winners": 10,
-  "value_yen": 10000,
-  "avg_value_yen": 1000,
-  "score": -1.0,
-  "excluded_reason": "締切済み",
-  "first_seen": "2026-12-15",
-  "notified": false
- },
- "koubo:423268": {
-  "id": "koubo:423268",
-  "url": "https://koubo.jp/contest/423268",
-  "title": "マックカード プレゼントキャンペーン",
-  "organizer": "株式会社bitFlyer",
-  "prize": "「マクドナルドの商品券 マックカード」10,000円分(500円券×20枚)",
-  "content": "ビットフライヤー公式アカウントをフォローして、クイズに答えよう! 正解した方の中から、抽選で10名さまに「マクドナルドの商品券 マックカード」10,000円分(500円券×20枚)をプレゼントします! 【クイズ】 私たちの名前は何でしょう? 「ビッ〇〇〇〇〇ー」",
-  "method_text": "【応募期間】 12/10(木)~12/16(水) 【応募方法】 1 @bitFlyer をフォロー 2 クイズの〇を埋めて、完成した言葉をこの投稿に返信",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-16",
-  "entry_url": "https://x.com/bitFlyer/status/2130950650251108849",
-  "methods": [
-   "x"
-  ],
-  "winners": 10,
-  "value_yen": 10000,
-  "avg_value_yen": 10000,
-  "score": -1.0,
-  "excluded_reason": "締切済み",
-  "first_seen": "2026-12-15",
-  "notified": false
- },
- "koubo:385411": {
-  "id": "koubo:385411",
-  "url": "https://koubo.jp/contest/385411",
-  "title": "南アフリカ行き航空券& 観光局オリジナルグッズ プレゼント",
-  "organizer": "VELTRA(ベルトラ)株式会社",
-  "prize": "日本↔南アフリカ 往復エコノミークラス航空券",
-  "content": "アンケートにご回答いただいた方の中から 抽選で1組2名様に「日本 ⇔ 南アフリカ 往復航空券」 、5名様に「南アフリカ観光局オリジナルグッズ」をプレゼント!!",
-  "method_text": "応募期間 2026年9月17日(木) ~ 12月16日(水) 応募方法 主催者WEBサイトの応募フォームよりアンケートに回答の上ご応募下さい。",
-  "eligibility": "日本国内にお住まいの20歳以上の方",
-  "registration": "不要",
-  "deadline": "2026-12-16",
-  "entry_url": "https://www.veltra.com/jp/special/africa/south-africa/come-find-your-joy/",
-  "methods": [
-   "web"
-  ],
-  "winners": 6,
-  "value_yen": 50000,
-  "avg_value_yen": 9583,
-  "score": -1.0,
-  "excluded_reason": "締切済み",
-  "first_seen": "2026-12-16",
-  "notified": false
- },
- "koubo:399515": {
-  "id": "koubo:399515",
-  "url": "https://koubo.jp/contest/399515",
-  "title": "Oliveもってニシダとマクドナルドキャンペーン",
-  "organizer": "三井住友銀行 公式(ミドすけ)",
-  "prize": "VポイントPayギフト1万円分",
-  "content": "◆クイズ #ラランドニシダ さんも驚いた👀 マクドナルドでOlive決済をした際の最大還元率は? A:8% B:11% C:20%",
-  "method_text": "▼参加方法 1️⃣@smbc_midosuke をフォロー 2️⃣この投稿を引用ポスト 3️⃣当選者に即時DM \\Wチャンス実施中/ フォロー&引用ポストキャンペーンにご参加のうえ、 クイズが記載された元投稿に【 #Oliveもってニシダとマクドナルド 】をつけてリプライすると、 抽選で20名さまにVポイントPayギフト10,000円分が当たる✨",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-16",
-  "entry_url": "https://x.com/smbc_midosuke",
-  "methods": [
-   "x"
-  ],
-  "winners": 20,
-  "value_yen": 10000,
-  "avg_value_yen": 10000,
-  "score": -1.0,
-  "excluded_reason": "締切済み",
-  "first_seen": "2026-12-16",
-  "notified": false
- },
- "koubo:408977": {
-  "id": "koubo:408977",
-  "url": "https://koubo.jp/contest/408977",
-  "title": "\\\\ハイアール感謝祭//第2弾プレゼントキャンペーン",
-  "organizer": "ハイアールジャパンセールス株式会社",
-  "prize": "13.0kg ドラム式洗濯乾燥機 JW-FXH130A ほか",
-  "content": "いつも @haier_japan をご覧いただき、ありがとうございます! 皆様の日頃のご愛顧に感謝いたしまして、 フォロー&いいねキャンペーンを実施いたします🎉 抽選で1名様に、ハイアールの最新洗濯機3種の中から お好きな1台をプレゼント🎁 応募方法は、当アカウント @haier_japan をフォローと 本キャンペーン投稿へいいねするだけ❣️ ※こちらのアカウントをフォローしている方はこの投稿に いいね👍 のみで参加となります♪ たくさんのご応募、心よりお待ちしております🤗",
-  "method_text": "●応募方法: 1ハイアール公式Instagram( @haier_japan )をフォロー 2こちらの投稿に いいね👍 で応募完了 ●応募期間: 2026/11/18(水)〜12/16(水)",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-16",
-  "entry_url": "https://www.instagram.com/haier_japan/p/Df3fWB9HzIy/",
-  "methods": [
-   "instagram"
-  ],
-  "winners": 1,
-  "value_yen": null,
-  "avg_value_yen": 300,
-  "score": -1.0,
-  "excluded_reason": "締切済み",
-  "first_seen": "2026-12-16",
   "notified": false
  },
  "koubo:423287": {
@@ -4106,7 +3853,7 @@
   "winners": null,
   "value_yen": 3000,
   "avg_value_yen": 3000,
-  "score": 8.3,
+  "score": 8.8,
   "excluded_reason": "",
   "first_seen": "2026-12-18",
   "notified": false
@@ -5836,8 +5583,8 @@
   "winners": null,
   "value_yen": 200000,
   "avg_value_yen": 200000,
-  "score": 13.85,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-23",
   "notified": false
  },
@@ -6391,7 +6138,7 @@
   "winners": 3,
   "value_yen": 20000,
   "avg_value_yen": 20000,
-  "score": 11.66,
+  "score": 12.16,
   "excluded_reason": "",
   "first_seen": "2026-12-24",
   "notified": false
@@ -6967,7 +6714,7 @@
   "winners": 5,
   "value_yen": 3000,
   "avg_value_yen": 3000,
-  "score": 9.65,
+  "score": 10.15,
   "excluded_reason": "",
   "first_seen": "2026-12-25",
   "notified": false
@@ -7221,7 +6968,7 @@
   "winners": 32,
   "value_yen": null,
   "avg_value_yen": 300,
-  "score": 8.93,
+  "score": 9.43,
   "excluded_reason": "",
   "first_seen": "2026-12-25",
   "notified": false
@@ -7590,8 +7337,8 @@
   "winners": null,
   "value_yen": 3000,
   "avg_value_yen": 3000,
-  "score": 9.1,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-30",
   "notified": false
  },
@@ -7613,9 +7360,78 @@
   "winners": 2,
   "value_yen": 60000,
   "avg_value_yen": 60000,
-  "score": 13.1,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-30",
+  "notified": false
+ },
+ "koubo:312269": {
+  "id": "koubo:312269",
+  "url": "https://koubo.jp/contest/312269",
+  "title": "JTBパブリッシング 図書アンケート",
+  "organizer": "JTBパブリッシング",
+  "prize": "商品券5000円分",
+  "content": "JTBパブリッシングが発行する「図書」に関するアンケートにお答えいただきご応募ください! 毎年3・6・9・12月末日までにご応募いただいた方に抽選でプレゼントいたします。抽選後、ご当選された方には、ご登録いただいた住所に賞品を送付させていただきます。 また、本アンケートは図書をお持ちでない方でもご応募可能です。",
+  "method_text": "公式サイトから回答したい図書を選んでアンケートに参加 ※アンケートによって締切が異なりますので、ご注意ください。",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-31",
+  "entry_url": "https://jtbpublishing.co.jp/enquetelist/book/",
+  "methods": [
+   "web"
+  ],
+  "winners": null,
+  "value_yen": 5000,
+  "avg_value_yen": 5000,
+  "score": 9.65,
+  "excluded_reason": "",
+  "first_seen": "2026-12-31",
+  "notified": false
+ },
+ "koubo:320595": {
+  "id": "koubo:320595",
+  "url": "https://koubo.jp/contest/320595",
+  "title": "みなさまと歩んだ60年の「おいしい思い出」大募集!",
+  "organizer": "京都銘菓「おたべ」",
+  "prize": "”おたべがおいしいひみつセット”",
+  "content": "ご投稿いただいたお写真やエピソードは、おたべ60周年特設サイトでご紹介。 さらに、おたべのおいしさを支える「こだわり素材」のプレゼントをご用意しました。 皆さまからの温かいご投稿をお待ちしております!",
+  "method_text": "■ 応募方法 1公式Instagram(@otabe_8284)または X(@bijuu_jp)をフォロー 2おたべと一緒に撮った写真や、おたべにまつわる思い出・メッセージを、指定のハッシュタグをつけてご自身のアカウントに投稿してください。 ■ 指定ハッシュタグ #おたべ60周年おめでとう さらに追加で...こちらもおすすめ!? #私とおたべの60年 #おたべ推し #おたべ語りが止まらない #おたべ好きが過ぎる",
+  "eligibility": "応募は日本国内在住の方のみとし、賞品の発送先は日本国内に限らせていただきます。",
+  "registration": "不要",
+  "deadline": "2026-12-31",
+  "entry_url": "https://www.otabe.kyoto.jp/news/detail.html?id=Xjs0Up9lQTORib01t8N-i",
+  "methods": [
+   "instagram"
+  ],
+  "winners": null,
+  "value_yen": 3000,
+  "avg_value_yen": 3000,
+  "score": 9.2,
+  "excluded_reason": "",
+  "first_seen": "2026-12-31",
+  "notified": false
+ },
+ "koubo:320629": {
+  "id": "koubo:320629",
+  "url": "https://koubo.jp/contest/320629",
+  "title": "文春文庫「FOREVER MUKOUDA KUNIKO 45th」プレゼントキャンペーン",
+  "organizer": "株式会社文藝春秋",
+  "prize": "ポルカドット シルクスカーフ",
+  "content": "抽選にて20名様に〈uncrave(アンクレイヴ)〉が向田邦子さんをオマージュしたスカーフをプレゼントいたします。",
+  "method_text": "◆申込締切 2026年12月31日(木)23:59 ◆応募方法 主催者WEBサイトの応募フォームに必要事項をご入力いただき、ページ下の「次へ」ボタンを押してご応募ください。 ※(必須) のついた項目は必ず入力してください。 ※半角カタカナ、特殊文字はご使用にならないでください。 ※ブラウザの「戻る」ボタンを押すと入力内容が消えてしまう場合があります。前のページに戻る場合は、必ず画面下の「戻る」ボタンをクリックしてください。",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2026-12-31",
+  "entry_url": "https://bunshun.jp/feature/mukoda45th",
+  "methods": [
+   "web"
+  ],
+  "winners": 20,
+  "value_yen": null,
+  "avg_value_yen": 300,
+  "score": 8.84,
+  "excluded_reason": "",
+  "first_seen": "2026-12-31",
   "notified": false
  }
 }
