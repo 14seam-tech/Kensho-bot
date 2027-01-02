@@ -137,29 +137,6 @@
   "first_seen": "2026-12-03",
   "notified": false
  },
- "koubo:416397": {
-  "id": "koubo:416397",
-  "url": "https://koubo.jp/contest/416397",
-  "title": "ポイント11周年記念キャンペーン",
-  "organizer": "dポイントクラブ",
-  "prize": "dポイント11万pt",
-  "content": "下のボタンから好きなお題を選んで投稿してね✨ 抽選で最大11万ptがその場で当たる🎁",
-  "method_text": "🔽応募方法 1@dpoint_clubをフォロー 2下のボタンからお題を選んで投稿 3結果がすぐに届く",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-18",
-  "entry_url": "https://x.com/dpoint_club",
-  "methods": [
-   "x"
-  ],
-  "winners": null,
-  "value_yen": null,
-  "avg_value_yen": null,
-  "score": -1.0,
-  "excluded_reason": "締切済み",
-  "first_seen": "2026-12-03",
-  "notified": false
- },
  "koubo:409597": {
   "id": "koubo:409597",
   "url": "https://koubo.jp/contest/409597",
@@ -1223,29 +1200,6 @@
   "first_seen": "2026-12-08",
   "notified": false
  },
- "koubo:419604": {
-  "id": "koubo:419604",
-  "url": "https://koubo.jp/contest/419604",
-  "title": "「組織を守るセキュリティの心がけ」キャンペーン",
-  "organizer": "三菱電機デジタルイノベーション株式会社",
-  "prize": "Amazonギフトカード 1万円分",
-  "content": "Amazonギフトカード1万円分を10名様にプレゼント!",
-  "method_text": "【応募方法】 1 @medigital_offcl をフォロー 2 あなたの「守りの心がけ」を1行添えて、この投稿を引用リポスト 3 抽選結果が自動リプライですぐに届く!",
-  "eligibility": "日本国内にお住まいの方に限ります。",
-  "registration": "不要",
-  "deadline": "2026-12-18",
-  "entry_url": "https://x.com/medigital_offcl/status/2129002816760844317",
-  "methods": [
-   "x"
-  ],
-  "winners": 10,
-  "value_yen": 10000,
-  "avg_value_yen": 10000,
-  "score": -1.0,
-  "excluded_reason": "締切済み",
-  "first_seen": "2026-12-08",
-  "notified": false
- },
  "koubo:419695": {
   "id": "koubo:419695",
   "url": "https://koubo.jp/contest/419695",
@@ -2141,7 +2095,7 @@
   "winners": 14,
   "value_yen": 50000,
   "avg_value_yen": 10757,
-  "score": 11.73,
+  "score": 12.23,
   "excluded_reason": "",
   "first_seen": "2026-12-15",
   "notified": false
@@ -2422,29 +2376,6 @@
   "first_seen": "2026-12-15",
   "notified": false
  },
- "koubo:423277": {
-  "id": "koubo:423277",
-  "url": "https://koubo.jp/contest/423277",
-  "title": "「シンデレラ」PV公開記念キャンペーン",
-  "organizer": "ミステリーアクションRPG『白銀の城(はくぎんのしろ)』",
-  "prize": "PlayStation®5デジタル・エディション",
-  "content": "🎁抽選キャンペーン開催! PS5やえらべるPay 5,000ポイント、グッズなどが当たる!",
-  "method_text": "▍応募方法 1@SilverPalace_JA をフォロー&本文をRP 2👇から事前ダウンロードまたは入手して結果確認 ▍締切: 12/18 (金) 23:59",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-18",
-  "entry_url": "https://x.com/SilverPalace_JA/status/2131607479461040555",
-  "methods": [
-   "x"
-  ],
-  "winners": null,
-  "value_yen": 60000,
-  "avg_value_yen": 60000,
-  "score": -1.0,
-  "excluded_reason": "締切済み",
-  "first_seen": "2026-12-15",
-  "notified": false
- },
  "koubo:423287": {
   "id": "koubo:423287",
   "url": "https://koubo.jp/contest/423287",
@@ -2488,29 +2419,6 @@
   "avg_value_yen": 300,
   "score": 6.1,
   "excluded_reason": "",
-  "first_seen": "2026-12-17",
-  "notified": false
- },
- "koubo:424227": {
-  "id": "koubo:424227",
-  "url": "https://koubo.jp/contest/424227",
-  "title": "MOFT クリスマス キャンペーン",
-  "organizer": "MOFT",
-  "prize": "お好きなMOFT製品",
-  "content": "抽選で4名様に「お好きなMOFT製品」や「GODIVAチョコレート」をプレゼント",
-  "method_text": "【応募方法】 1 フォロー&この投稿をリポスト 2 公式LINEで「メリークリスマス」と送ると当選率UP✨ 📅 12/18(金)まで ぜひお気軽にご参加ください🎅",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-18",
-  "entry_url": "https://x.com/JpMoft/status/2129774675500925094",
-  "methods": [
-   "x"
-  ],
-  "winners": 4,
-  "value_yen": null,
-  "avg_value_yen": 300,
-  "score": -1.0,
-  "excluded_reason": "締切済み",
   "first_seen": "2026-12-17",
   "notified": false
  },
@@ -3185,145 +3093,6 @@
   "score": -1.0,
   "excluded_reason": "締切済み",
   "first_seen": "2026-12-17",
-  "notified": false
- },
- "koubo:424221": {
-  "id": "koubo:424221",
-  "url": "https://koubo.jp/contest/424221",
-  "title": "事前登録者数40万人突破記念企画",
-  "organizer": "JOYSTAR GAME INFORMATION TECHNOLOGY CO.,LIMITED(JOYSTAR GAME)",
-  "prize": "Amazonギフト券10,000円分",
-  "content": "フォロー&RPで Amazonギフト券10,000円分を5名様に🎁",
-  "method_text": "🗓️締切:12/18(金)23:59まで 応募方法 1:公式アカウントをフォロー 2:この投稿をリポスト",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-18",
-  "entry_url": "https://x.com/jpperfectone/status/2132430415700918436",
-  "methods": [
-   "x"
-  ],
-  "winners": 5,
-  "value_yen": 10000,
-  "avg_value_yen": 10000,
-  "score": -1.0,
-  "excluded_reason": "締切済み",
-  "first_seen": "2026-12-17",
-  "notified": false
- },
- "koubo:424216": {
-  "id": "koubo:424216",
-  "url": "https://koubo.jp/contest/424216",
-  "title": "Lemon8の12月応援キャンペーン",
-  "organizer": "Lemon8_Japan",
-  "prize": "AirPods Pro 3",
-  "content": "今年最後の運試し!豪華賞品をプレゼント🎅💛",
-  "method_text": "📝 【応募方法は2STEP!】 1 @Lemon8_Japan をフォロー 2 この投稿をリポスト🔁 📅 【応募期間】 12/5(土)〜12/18(金) 🍋 Lemon8は、レシピ・美容・収納など、暮らしに役立つ情報がたっぷりのアプリ! 💬 さらに当選率アップのチャンス! Lemon8アプリをダウンロードして、コメント欄で報告してね👀✨ あなたの12月に、ちょっと嬉しいプレゼントが届きますように🎄🎁",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-18",
-  "entry_url": "https://x.com/Lemon8_Japan/status/2129048118335590831",
-  "methods": [
-   "x"
-  ],
-  "winners": null,
-  "value_yen": null,
-  "avg_value_yen": null,
-  "score": -1.0,
-  "excluded_reason": "締切済み",
-  "first_seen": "2026-12-17",
-  "notified": false
- },
- "koubo:401248": {
-  "id": "koubo:401248",
-  "url": "https://koubo.jp/contest/401248",
-  "title": "BabyTech® Awards 2026-27",
-  "organizer": "BTA実行委員会(運営:株式会社パパスマイル)",
-  "prize": "各部門大賞:トロフィー、表彰状、大賞受賞マークの使用権、授賞式(2027年3月・東京)での受賞者プレゼンテーション、受賞商品カタログ掲載。賞金はありません",
-  "content": "妊娠希望者、妊娠・出産期の母親と胎児、産後期の母親、新生児・乳児・幼児(未就学児)、その保護者や親類縁者、保育者・施設運営者のいずれかを対象とし、次のいずれかに該当する商品・サービスを募集します。1単体で動作する電子デバイス・電化製品・家電、2スマートフォンやPC、インターネットと連動するデバイス・機器・家電、3スマートフォン・PC向けアプリケーション、4Webサイトやオンラインサービスなど、ICTを活用したサービス・取り組み。発売・リリース時期は問いません。2027年3月31日までに提供開始されている、または提供開始予定のものが対象です(公表する名称は仮称でも可)。全13部門(授乳と食事/子どもの学びと遊び/安全対策と見守り/妊活と妊娠/健康・毎日のお世話/記念・思い出/保護者支援サービス〔一般・キャリア支援〕/保育ICT〔一般・保育中の事故防止〕/育児家事向け家電/発達支援ツール/企業・自治体向け支援)に分類して審査します。部門が分からない場合は「おまかせ」を選べます。",
-  "method_text": "応募は2段階です。 応募登録(第1段階・所要5〜8分) 応募登録フォーム( https://form.run/@bta2026-27-entry)から、企業・団体名、担当者情報、応募予定の商品・サービス数を登録してください。複数の商品・サービスを応募する場合も、応募登録は1回です。審査料の早期割引は、この応募登録の完了日時で判定されます。 審査書面の提出(第2段階) 応募登録後、通常2営業日以内に事務局から「応募登録受付メール」が届きます。メールに記載のWebフォーム(推奨)または指定様式のExcelファイルで、商品ごとに審査書面を提出してください。Excelの場合は、記入したファイルをメールで事務局へお送りください。審査書面は英語でも提出できます(英語用のExcel様式を提供)。 応募受付期間:2026年10月23日(金)〜12月18日(金)24:00(審査書面の提出期限も同日) 認定リスト発表:2026年12月24日(木) 二次審査:2026年12月上旬〜2027年1月29日(金) 受賞商品発表:2027年2月25日(木) 授賞式・展示会:2027年3月中旬(平日)、Tokyo Innovation Base(東京・有楽町)にて開催予定 募集要項: https://babytech.jp/bta2026-27 お問い合わせ:BabyTech® Awards 2026-27 事務局(株式会社パパスマイル) メール btaj_staff@papasmile.jp/電話 03-6555-2350(平日9:00〜18:00)",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-18",
-  "entry_url": "https://babytech.jp/bta2026-27/",
-  "methods": [
-   "web"
-  ],
-  "winners": null,
-  "value_yen": 20000,
-  "avg_value_yen": 20000,
-  "score": -1.0,
-  "excluded_reason": "締切済み",
-  "first_seen": "2026-12-18",
-  "notified": false
- },
- "koubo:407122": {
-  "id": "koubo:407122",
-  "url": "https://koubo.jp/contest/407122",
-  "title": "「遊・悠・WesT」【11月号】読者プレゼント",
-  "organizer": "西日本高速道路サービス・ホールディングズ",
-  "prize": "【Aコース】黒丸パーキングエリア(下り線)お土産セット(5,000円相当)/5名さま",
-  "content": "今月は「パーキングエリアのお土産セット」と「冷凍糸切餅 2個セット」をご用意いたしました! お好きなコースへご応募ください♪ 実施期間 2026年11月13日(金)9:00~2026年12月18日(金)8:59",
-  "method_text": "1.キャンペーンページ下部の「マイページはこちら」ボタンからマイページにログイン(会員登録が必要です) ↓ 2.マイページから「プレゼント応募」のボタンを選択 ↓ 3.プレゼント応募ページにて「応募フォームはこちら」のボタンを選択し、応募フォームからアンケートに回答 ↓ 4.応募したいプレゼントのコースを選択 ↓ 5.アンケート内でキャンペーンページ下部に記載のクイズが出題されます。 クイズの正解は、最新記事内に隠れているので、キャンペーンページ下部のヒントをご覧ください。 ↓ 6.「これまでのいくつかの結果を表示できます。採点が完了すると、最終スコアの準備が整います。」と表示されれば応募完了です。",
-  "eligibility": "・「遊・悠・WesT」サイトの最新記事をご覧いただいた方。 ・日本国内にお住まいの方で、応募規約に同意していただいた方。",
-  "registration": "不要",
-  "deadline": "2026-12-18",
-  "entry_url": "https://yuyu-west.com/present/",
-  "methods": [
-   "web"
-  ],
-  "winners": 5,
-  "value_yen": 5000,
-  "avg_value_yen": 5000,
-  "score": -1.0,
-  "excluded_reason": "締切済み",
-  "first_seen": "2026-12-18",
-  "notified": false
- },
- "koubo:410092": {
-  "id": "koubo:410092",
-  "url": "https://koubo.jp/contest/410092",
-  "title": "TOKYO GROWN みずほ育ちのシクラメン プレゼント",
-  "organizer": "公益財団法人 東京都農林水産振興財団",
-  "prize": "東京・瑞穂町の特産品「みずほ育ちのシクラメン」 抽選で10名",
-  "content": "「TOKYOGROWNクイズ」の解答を入力してください。 クイズに正解すると、プレゼントに応募することができます(アンケート企画を開催している場合は、アンケートにすべてお答えください)。 今回のプレゼントは、東京都瑞穂町の「栗原園芸」で、種まきから約1年かけて大切に育てられたシクラメンです。 東京では年間約22万鉢のシクラメンが出荷されており、なかでも瑞穂町は生産が盛んな地域。 町内で栽培が始まったのは約50年前といわれ、2011年には地域の生産者が品質向上を目指して「みずほ育ちのシクラメン」ブランドを立ち上げました。岩蔵街道沿いを中心に農家が並ぶ「シクラメン街道」としても親しまれています。 栗原園芸は、シクラメンの生産直売にこだわり続けて36年。 購入した人が花を長く楽しめるよう、満開になる前の鉢を届けているほか、自宅での管理に役立つ「育て方マニュアル」も添えています。 応募期間:2026年11月21日~2026年12月18日",
-  "method_text": "「TOKYOGROWNクイズ」の解答を入力してください。 クイズに正解すると、プレゼントに応募することができます(アンケート企画を開催している場合は、アンケートにすべてお答えください)。 クイズの正しい解答を入力したら(アンケートに答えたら)、応募フォームにメールアドレス、お住いの地域、年齢、性別を選んで送信ボタンを押したのち、登録ボタンを押して応募完了です。 なお、プレゼントに申し込まれた方には、「とうきょうの恵み TOKYO GROWN」から、東京都の情報満載のメールマガジンをお届けいたします。 ※メールマガジンを希望されない方は、応募申込時にチェックボックスからチェックを外してください。 ※本プレゼント企画へのご応募は、当サイトの応募フォームからのみ受け付けております。 はがき・メール・お電話等、応募フォーム以外からのご応募は無効となりますので、あらかじめご了承ください。",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2026-12-18",
-  "entry_url": "https://tokyogrown.jp/node/1914591",
-  "methods": [
-   "postcard",
-   "web"
-  ],
-  "winners": 10,
-  "value_yen": null,
-  "avg_value_yen": 300,
-  "score": -1.0,
-  "excluded_reason": "締切済み",
-  "first_seen": "2026-12-18",
-  "notified": false
- },
- "koubo:412582": {
-  "id": "koubo:412582",
-  "url": "https://koubo.jp/contest/412582",
-  "title": "「スキクレプレミアム」をみんなで研究しよう!キャンペーン",
-  "organizer": "アテニア ファンコミュニティ",
-  "prize": "「スキンクリア クレンズ オイル プレミアム",
-  "content": "そこで、この新商品の魅力をもっと知ってほしい...という願いを込めて、「スキクレプレミアム」をみんなで研究しよう!キャンペーンを開催します。 キャンペーンでは、3つのミッションテーマに挑戦いただき、コメントしてくださった方の中から、この新アイテムを30名の方にプレゼント! “クレンジングで美しさをはぐくむ” 「スキンクリア クレンズ オイル プレミアム」で新たな扉を開きませんか? ぜひお気軽にご参加くださいね。",
-  "method_text": "【キャンペーン期間】 2026年11月16日(月)~ 2026年12月18日(金)正午まで 【応募方法】 「スキクレプレミアム」の商品説明を読んで、あなたが「プレミアム感がある」「魅力的だな」と感じたことを教えてください。 ▼投稿はこちら https://cs.beach.jp/scu/41a7u ※投稿するには「アテニア ファンコミュニティ」への登録・ログインが必要です。 ▼ログインがまだの方はこちらから https://cs.beach.jp/scu/9rhq ▼「アテニア ファンコミュニティ」の新規登録(無料)がまだの方はこちら https://www.beach.jp/user/crtregisterurl?spv=ATTENIR",
-  "eligibility": "「アテニア ファンコミュニティ」登録された方",
-  "registration": "必要",
-  "deadline": "2026-12-18",
-  "entry_url": "https://www.beach.jp/circleboard/af02641/topic/1100222609080",
-  "methods": [
-   "web"
-  ],
-  "winners": 30,
-  "value_yen": null,
-  "avg_value_yen": 300,
-  "score": -1.0,
-  "excluded_reason": "締切済み",
-  "first_seen": "2026-12-18",
   "notified": false
  },
  "koubo:425736": {
@@ -5883,7 +5652,7 @@
   "winners": null,
   "value_yen": 10000,
   "avg_value_yen": 10000,
-  "score": 10.3,
+  "score": 10.8,
   "excluded_reason": "",
   "first_seen": "2026-12-24",
   "notified": false
@@ -6021,7 +5790,7 @@
   "winners": 200,
   "value_yen": null,
   "avg_value_yen": 300,
-  "score": 10.2,
+  "score": 10.7,
   "excluded_reason": "",
   "first_seen": "2026-12-24",
   "notified": false
@@ -6713,7 +6482,7 @@
   "winners": null,
   "value_yen": 10000,
   "avg_value_yen": 10000,
-  "score": 10.3,
+  "score": 10.8,
   "excluded_reason": "",
   "first_seen": "2026-12-25",
   "notified": false
@@ -6760,8 +6529,8 @@
   "winners": 500,
   "value_yen": 50000,
   "avg_value_yen": 50000,
-  "score": 17.35,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2026-12-25",
   "notified": false
  },
@@ -7220,8 +6989,8 @@
   "winners": 11,
   "value_yen": 50000,
   "avg_value_yen": 3000,
-  "score": 10.75,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2027-01-01",
   "notified": false
  },
@@ -7243,8 +7012,8 @@
   "winners": 10,
   "value_yen": null,
   "avg_value_yen": 300,
-  "score": 8.28,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2027-01-01",
   "notified": false
  },
@@ -7266,8 +7035,8 @@
   "winners": 6,
   "value_yen": 3000,
   "avg_value_yen": 1650,
-  "score": 9.73,
-  "excluded_reason": "",
+  "score": -1.0,
+  "excluded_reason": "締切済み",
   "first_seen": "2027-01-01",
   "notified": false
  },
@@ -7292,6 +7061,75 @@
   "score": 6.9,
   "excluded_reason": "",
   "first_seen": "2027-01-01",
+  "notified": false
+ },
+ "koubo:414814": {
+  "id": "koubo:414814",
+  "url": "https://koubo.jp/contest/414814",
+  "title": "ホテルエピナール那須 プレゼントクイズ",
+  "organizer": "ホテルエピナール那須",
+  "prize": "ホテルエピナール那須1泊2食付ペア平日宿泊券",
+  "content": "クイズに答えると抽選でホテルエピナール那須1泊2食付ペア平日宿泊券が1組2名様にあたります。",
+  "method_text": "応募期間:2026年12月1日~2027年1月3日 応募方法:公式サイトの応募フォームからご応募ください",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2027-01-03",
+  "entry_url": "http://epinard.jp/presentquiz/",
+  "methods": [
+   "web"
+  ],
+  "winners": 1,
+  "value_yen": 50000,
+  "avg_value_yen": 50000,
+  "score": 12.15,
+  "excluded_reason": "",
+  "first_seen": "2027-01-02",
+  "notified": false
+ },
+ "koubo:419134": {
+  "id": "koubo:419134",
+  "url": "https://koubo.jp/contest/419134",
+  "title": "セントレアから、南国リゾートセブへ! 新規就航記念プレゼントキャンペーン",
+  "organizer": "中部国際空港 セントレア",
+  "prize": "セブパシフィック航空 セントレアーセブ ペア往復航空券ペア ほか",
+  "content": "セントレアからセブへの直行便新規就航を記念して、 プレゼントキャンペーンを開催! 3つのプレゼントの中から選んで応募するだけ! 沢山のご応募お待ちしております。",
+  "method_text": "応募期間 2026年12月1日(火)~2027年1月3日(日)23:59 .応募方法 1 下記フォームにアクセスしてください。 https://centrair.ownly.jp/join/39444 2 「メールアドレスで参加する」ボタンを押して、参加するメールアドレスを入力してください。 3 画面の案内に従って、必要事項をご入力ください。 4 「応募する」ボタンを押してください。",
+  "eligibility": "ご応募は日本国発行の有効なパスポートを保有している方に限ります。",
+  "registration": "不要",
+  "deadline": "2027-01-03",
+  "entry_url": "https://www.centrair.jp/special/campaign/fly-to-cebu/index.html",
+  "methods": [
+   "web"
+  ],
+  "winners": null,
+  "value_yen": 50000,
+  "avg_value_yen": 50000,
+  "score": 12.35,
+  "excluded_reason": "",
+  "first_seen": "2027-01-02",
+  "notified": false
+ },
+ "koubo:419617": {
+  "id": "koubo:419617",
+  "url": "https://koubo.jp/contest/419617",
+  "title": "東京ビューティー メルマガ登録でプレゼントキャンペーン",
+  "organizer": "東京ビューティー",
+  "prize": "ヴァシリーサ ヌードワン ミニ香水&ハンドクリームセット",
+  "content": "今回のプレゼントはこちら ・ヴァシリーサ ヌードワン ミニ香水&ハンドクリームセット 1名様 ・乾燥さん 保湿力うるひたマスク 7枚入り 1名様",
+  "method_text": "主催者WEBサイトの応募フォームより必要事項を入力の上ご応募下さい。 ※ご応募にはメールマガジンの登録が必要です。",
+  "eligibility": "当サイト「東京ビューティー」のメールマガジン会員様が対象となります。",
+  "registration": "必要",
+  "deadline": "2027-01-03",
+  "entry_url": "https://tokyo-beauty.jp/present/",
+  "methods": [
+   "web"
+  ],
+  "winners": 2,
+  "value_yen": 3000,
+  "avg_value_yen": 1650,
+  "score": 8.3,
+  "excluded_reason": "",
+  "first_seen": "2027-01-02",
   "notified": false
  }
 }

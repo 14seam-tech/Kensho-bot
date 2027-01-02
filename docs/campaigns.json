@@ -23,30 +23,6 @@
   "notified": false
  },
  {
-  "id": "koubo:430854",
-  "url": "https://koubo.jp/contest/430854",
-  "title": "『Gのレコンギスタ』参戦記念 Xカウントダウンキャンペーン",
-  "organizer": "株式会社バンダイナムコエンターテインメント",
-  "prize": "えらべるPay 50,000円分",
-  "content": "​最大5万円分のえらべるPay® ​ が合計500名に当たる&Wチャンスつき🎁 参加でプロモーションコードが必ずもらえる!",
-  "method_text": "▼参加方法 1本アカウントをフォロー 2本ポストをリポスト 3動画をタップで結果を確認👇 >>>>>>>>>>>>>>>> 結果確認サイトからWチャンスにも毎日参加しよう! お題に沿った回答をXに投稿でオリジナル卓上カレンダーが抽選で2,000名様にあたる🎯 ✅お題 好きなライバル機は? >>>>>>>>>>>>>>>>",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2027-01-01",
-  "entry_url": "https://x.com/ggene_eternal",
-  "methods": [
-   "x",
-   "web"
-  ],
-  "winners": 500,
-  "value_yen": 50000,
-  "avg_value_yen": 50000,
-  "score": 17.35,
-  "excluded_reason": "",
-  "first_seen": "2026-12-25",
-  "notified": false
- },
- {
   "id": "koubo:430849",
   "url": "https://koubo.jp/contest/430849",
   "title": "日本発国際線航空券が合計60名様にあたる!海外旅行応援キャンペーン",
@@ -346,6 +322,52 @@
   "notified": false
  },
  {
+  "id": "koubo:419134",
+  "url": "https://koubo.jp/contest/419134",
+  "title": "セントレアから、南国リゾートセブへ! 新規就航記念プレゼントキャンペーン",
+  "organizer": "中部国際空港 セントレア",
+  "prize": "セブパシフィック航空 セントレアーセブ ペア往復航空券ペア ほか",
+  "content": "セントレアからセブへの直行便新規就航を記念して、 プレゼントキャンペーンを開催! 3つのプレゼントの中から選んで応募するだけ! 沢山のご応募お待ちしております。",
+  "method_text": "応募期間 2026年12月1日(火)~2027年1月3日(日)23:59 .応募方法 1 下記フォームにアクセスしてください。 https://centrair.ownly.jp/join/39444 2 「メールアドレスで参加する」ボタンを押して、参加するメールアドレスを入力してください。 3 画面の案内に従って、必要事項をご入力ください。 4 「応募する」ボタンを押してください。",
+  "eligibility": "ご応募は日本国発行の有効なパスポートを保有している方に限ります。",
+  "registration": "不要",
+  "deadline": "2027-01-03",
+  "entry_url": "https://www.centrair.jp/special/campaign/fly-to-cebu/index.html",
+  "methods": [
+   "web"
+  ],
+  "winners": null,
+  "value_yen": 50000,
+  "avg_value_yen": 50000,
+  "score": 12.35,
+  "excluded_reason": "",
+  "first_seen": "2027-01-02",
+  "notified": false
+ },
+ {
+  "id": "koubo:423260",
+  "url": "https://koubo.jp/contest/423260",
+  "title": "SKYWARD今月のアンケート・プレゼント",
+  "organizer": "株式会社JALブランドコミュニケーション",
+  "prize": "「PGMホテルリゾート沖縄」デラックスツイン1泊宿泊券",
+  "content": "◆SKYWARD今月のアンケート・プレゼントはこちら↓ ・「PGMホテルリゾート沖縄」デラックスツイン1泊宿泊券 2組4名様 ・[BEAMS GOLF] JALオリジナルシューズケース付き ボストンバッグ グレー 2名様 ・QUOカード 5,000円分 10名様",
+  "method_text": "◆応募方法 アンケートフォームより必要項目を入力の上、ご応募ください。 応募者の中から厳正な抽選で当選者を決定します。応募は、お一人様1回にてお願いいたします。 ◆締切 2027年1月5日(火)23:59(日本時間)まで",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2027-01-05",
+  "entry_url": "https://www.jalbrand.co.jp/skyward202612/",
+  "methods": [
+   "web"
+  ],
+  "winners": 14,
+  "value_yen": 50000,
+  "avg_value_yen": 10757,
+  "score": 12.23,
+  "excluded_reason": "",
+  "first_seen": "2026-12-15",
+  "notified": false
+ },
+ {
   "id": "koubo:430325",
   "url": "https://koubo.jp/contest/430325",
   "title": "クリスマス&年末プレゼントキャンペーン",
@@ -366,6 +388,29 @@
   "score": 12.16,
   "excluded_reason": "",
   "first_seen": "2026-12-24",
+  "notified": false
+ },
+ {
+  "id": "koubo:414814",
+  "url": "https://koubo.jp/contest/414814",
+  "title": "ホテルエピナール那須 プレゼントクイズ",
+  "organizer": "ホテルエピナール那須",
+  "prize": "ホテルエピナール那須1泊2食付ペア平日宿泊券",
+  "content": "クイズに答えると抽選でホテルエピナール那須1泊2食付ペア平日宿泊券が1組2名様にあたります。",
+  "method_text": "応募期間:2026年12月1日~2027年1月3日 応募方法:公式サイトの応募フォームからご応募ください",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2027-01-03",
+  "entry_url": "http://epinard.jp/presentquiz/",
+  "methods": [
+   "web"
+  ],
+  "winners": 1,
+  "value_yen": 50000,
+  "avg_value_yen": 50000,
+  "score": 12.15,
+  "excluded_reason": "",
+  "first_seen": "2027-01-02",
   "notified": false
  },
  {
@@ -527,29 +572,6 @@
   "score": 11.75,
   "excluded_reason": "",
   "first_seen": "2026-12-21",
-  "notified": false
- },
- {
-  "id": "koubo:423260",
-  "url": "https://koubo.jp/contest/423260",
-  "title": "SKYWARD今月のアンケート・プレゼント",
-  "organizer": "株式会社JALブランドコミュニケーション",
-  "prize": "「PGMホテルリゾート沖縄」デラックスツイン1泊宿泊券",
-  "content": "◆SKYWARD今月のアンケート・プレゼントはこちら↓ ・「PGMホテルリゾート沖縄」デラックスツイン1泊宿泊券 2組4名様 ・[BEAMS GOLF] JALオリジナルシューズケース付き ボストンバッグ グレー 2名様 ・QUOカード 5,000円分 10名様",
-  "method_text": "◆応募方法 アンケートフォームより必要項目を入力の上、ご応募ください。 応募者の中から厳正な抽選で当選者を決定します。応募は、お一人様1回にてお願いいたします。 ◆締切 2027年1月5日(火)23:59(日本時間)まで",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2027-01-05",
-  "entry_url": "https://www.jalbrand.co.jp/skyward202612/",
-  "methods": [
-   "web"
-  ],
-  "winners": 14,
-  "value_yen": 50000,
-  "avg_value_yen": 10757,
-  "score": 11.73,
-  "excluded_reason": "",
-  "first_seen": "2026-12-15",
   "notified": false
  },
  {
@@ -784,26 +806,72 @@
   "notified": false
  },
  {
-  "id": "koubo:391028",
-  "url": "https://koubo.jp/contest/391028",
-  "title": "LeaLeaマガジン20周年記念企画",
-  "organizer": "LeaLeaマガジン",
-  "prize": "「カ・ライ・ワイキキビーチ、LXRホテルズ&リゾーツ」1ベッドルーム・オーシャンビュー3泊宿泊券 ほか",
-  "content": "20周年を記念して、今回だけの豪華2点セットが当たるプレゼント企画第4弾を開催します🎁 その他にもアクティビティやレストラン、マッサージ、ヨガなど合計11名様に当たります🥳🌴",
-  "method_text": "🔻応募方法🔻 1 @lealeahawaii と @kalaiwaikikijp をフォローしてくださっている方 2「LeaLeaウェブ」メールマガジンに登録をしてくださっている方 3 本告知投稿をストーリーズでシェアしてくださっている方 ・素敵なストーリーズで拡散してくれた人は当選確率が上がるかも! ・賞品は選べません。あらかじめご了承ください。 ✅応募〆切 日本時間2027年1月1日(金)18:59",
+  "id": "koubo:430289",
+  "url": "https://koubo.jp/contest/430289",
+  "title": "ちょっと早めのクリスマスプレゼントキャンペーン",
+  "organizer": "株式会社ファミリーマート",
+  "prize": "Google Play ギフトコード1万円分",
+  "content": "🎁Google Play ギフトコード1万円分当たる🎁",
+  "method_text": "1⃣@famima_nowをフォロー​ 2⃣この投稿を引用ポスト キャンペーン期間 2026年12月22日 (火) 火曜日20:00 ~ 2027年1月5日 (火) 火曜日23:59",
   "eligibility": "資格不問",
   "registration": "不要",
-  "deadline": "2027-01-01",
-  "entry_url": "https://www.instagram.com/lealeahawaii/p/Dd97whUm82j/",
+  "deadline": "2027-01-05",
+  "entry_url": "https://x.com/famima_now/status/2135329516302295254",
+  "methods": [
+   "x"
+  ],
+  "winners": null,
+  "value_yen": 10000,
+  "avg_value_yen": 10000,
+  "score": 10.8,
+  "excluded_reason": "",
+  "first_seen": "2026-12-24",
+  "notified": false
+ },
+ {
+  "id": "koubo:430916",
+  "url": "https://koubo.jp/contest/430916",
+  "title": "Apple Gift Card&AppleAccountにチャージ10%還元 フォロー&引用ポストキャンペーン",
+  "organizer": "ファミリーマート",
+  "prize": "Apple Gift Card 10,000円分",
+  "content": "✨Apple Gift Card 10,000円分をプレゼント✨ 今年最後の運試しにぜひ挑戦してね♪",
+  "method_text": "1️⃣ @famima_now をフォロー​ 2️⃣ この投稿を引用してポスト キャンペーン期間 2026年12月23日 (水) 水曜日20:00 ~ 2027年1月5日 (火) 火曜日23:59",
+  "eligibility": "資格不問",
+  "registration": "不要",
+  "deadline": "2027-01-05",
+  "entry_url": "https://x.com/famima_now/status/2135691895552770405",
+  "methods": [
+   "x"
+  ],
+  "winners": null,
+  "value_yen": 10000,
+  "avg_value_yen": 10000,
+  "score": 10.8,
+  "excluded_reason": "",
+  "first_seen": "2026-12-25",
+  "notified": false
+ },
+ {
+  "id": "koubo:430552",
+  "url": "https://koubo.jp/contest/430552",
+  "title": "BMW NEW YEAR CAMPAIGN 2027",
+  "organizer": "ビー・エム・ダブリュー株式会社",
+  "prize": "BMW トローリー・ケー",
+  "content": "「2027年、BMWで行ってみたいドライブスポットは?」 あなたの答えを、ぜひコメントで教えてください。 ご応募いただいた方の中から、抽選で合計200名様に素敵なプレゼントをご用意しました。 【応募規約】 本規約は、ビー・エム・ダブリュー株式会社(以下「当社」)が実施する本キャンペーンに適用されます。",
+  "method_text": "1 BMW Service Lounge公式 @bmwservice_japan をフォロー 2 キャンペーン投稿に上記の質問の答えをコメント",
+  "eligibility": "・20歳以上で、日本国内で有効な普通自動車運転免許を保有する方 ・日本国内在住で、宅配で賞品を受け取れる方 ・Instagramアカウントを公開設定にしている方 ・本規約のすべてに同意し、当社の規定事項を遵守できる方 ・期間中から当選連絡まで @bmwservice_japan のフォローを継続し、DMを受信できる方 ※BMW Group Japanおよび正規ディーラー・グループの社員・関係者は応募不可。",
+  "registration": "不要",
+  "deadline": "2027-01-05",
+  "entry_url": "https://www.instagram.com/p/DhRZcqojekB/",
   "methods": [
    "instagram"
   ],
-  "winners": 11,
-  "value_yen": 50000,
-  "avg_value_yen": 3000,
-  "score": 10.75,
+  "winners": 200,
+  "value_yen": null,
+  "avg_value_yen": 300,
+  "score": 10.7,
   "excluded_reason": "",
-  "first_seen": "2027-01-01",
+  "first_seen": "2026-12-24",
   "notified": false
  },
  {
@@ -830,29 +898,6 @@
   "notified": false
  },
  {
-  "id": "koubo:430289",
-  "url": "https://koubo.jp/contest/430289",
-  "title": "ちょっと早めのクリスマスプレゼントキャンペーン",
-  "organizer": "株式会社ファミリーマート",
-  "prize": "Google Play ギフトコード1万円分",
-  "content": "🎁Google Play ギフトコード1万円分当たる🎁",
-  "method_text": "1⃣@famima_nowをフォロー​ 2⃣この投稿を引用ポスト キャンペーン期間 2026年12月22日 (火) 火曜日20:00 ~ 2027年1月5日 (火) 火曜日23:59",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2027-01-05",
-  "entry_url": "https://x.com/famima_now/status/2135329516302295254",
-  "methods": [
-   "x"
-  ],
-  "winners": null,
-  "value_yen": 10000,
-  "avg_value_yen": 10000,
-  "score": 10.3,
-  "excluded_reason": "",
-  "first_seen": "2026-12-24",
-  "notified": false
- },
- {
   "id": "koubo:430883",
   "url": "https://koubo.jp/contest/430883",
   "title": "甲鉄城乗車キャンペーン",
@@ -873,52 +918,6 @@
   "score": 10.3,
   "excluded_reason": "",
   "first_seen": "2026-12-25",
-  "notified": false
- },
- {
-  "id": "koubo:430916",
-  "url": "https://koubo.jp/contest/430916",
-  "title": "Apple Gift Card&AppleAccountにチャージ10%還元 フォロー&引用ポストキャンペーン",
-  "organizer": "ファミリーマート",
-  "prize": "Apple Gift Card 10,000円分",
-  "content": "✨Apple Gift Card 10,000円分をプレゼント✨ 今年最後の運試しにぜひ挑戦してね♪",
-  "method_text": "1️⃣ @famima_now をフォロー​ 2️⃣ この投稿を引用してポスト キャンペーン期間 2026年12月23日 (水) 水曜日20:00 ~ 2027年1月5日 (火) 火曜日23:59",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2027-01-05",
-  "entry_url": "https://x.com/famima_now/status/2135691895552770405",
-  "methods": [
-   "x"
-  ],
-  "winners": null,
-  "value_yen": 10000,
-  "avg_value_yen": 10000,
-  "score": 10.3,
-  "excluded_reason": "",
-  "first_seen": "2026-12-25",
-  "notified": false
- },
- {
-  "id": "koubo:430552",
-  "url": "https://koubo.jp/contest/430552",
-  "title": "BMW NEW YEAR CAMPAIGN 2027",
-  "organizer": "ビー・エム・ダブリュー株式会社",
-  "prize": "BMW トローリー・ケー",
-  "content": "「2027年、BMWで行ってみたいドライブスポットは?」 あなたの答えを、ぜひコメントで教えてください。 ご応募いただいた方の中から、抽選で合計200名様に素敵なプレゼントをご用意しました。 【応募規約】 本規約は、ビー・エム・ダブリュー株式会社(以下「当社」)が実施する本キャンペーンに適用されます。",
-  "method_text": "1 BMW Service Lounge公式 @bmwservice_japan をフォロー 2 キャンペーン投稿に上記の質問の答えをコメント",
-  "eligibility": "・20歳以上で、日本国内で有効な普通自動車運転免許を保有する方 ・日本国内在住で、宅配で賞品を受け取れる方 ・Instagramアカウントを公開設定にしている方 ・本規約のすべてに同意し、当社の規定事項を遵守できる方 ・期間中から当選連絡まで @bmwservice_japan のフォローを継続し、DMを受信できる方 ※BMW Group Japanおよび正規ディーラー・グループの社員・関係者は応募不可。",
-  "registration": "不要",
-  "deadline": "2027-01-05",
-  "entry_url": "https://www.instagram.com/p/DhRZcqojekB/",
-  "methods": [
-   "instagram"
-  ],
-  "winners": 200,
-  "value_yen": null,
-  "avg_value_yen": 300,
-  "score": 10.2,
-  "excluded_reason": "",
-  "first_seen": "2026-12-24",
   "notified": false
  },
  {
@@ -1057,29 +1056,6 @@
   "score": 9.74,
   "excluded_reason": "",
   "first_seen": "2026-12-21",
-  "notified": false
- },
- {
-  "id": "koubo:425867",
-  "url": "https://koubo.jp/contest/425867",
-  "title": "Cha&の「ダージリン」と「アールグレイ」プレゼントキャンペーン",
-  "organizer": "元気ママ応援プロジェクト",
-  "prize": "Cha&の「ダージリン」と「アールグレイ」のセット",
-  "content": "今回は、元気ママをご覧の方の中から抽選で3名様に、Cha&の「ダージリン」と「アールグレイ」のセットをプレゼントいたします。日本の水に合う茶葉を厳選する紅茶ブランド「Cha&(チャアン)」の2種セットを、抽選で3名様にプレゼントいたします!",
-  "method_text": "応募期間 2026年12月12日(土)〜2027年1月1日(金) 応募方法 下記プレゼント応募フォームより、必要事項を入力のうえご応募ください。",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2027-01-01",
-  "entry_url": "https://genki-mama.com/articles/4OBnV",
-  "methods": [
-   "web"
-  ],
-  "winners": 6,
-  "value_yen": 3000,
-  "avg_value_yen": 1650,
-  "score": 9.73,
-  "excluded_reason": "",
-  "first_seen": "2027-01-01",
   "notified": false
  },
  {
@@ -1317,26 +1293,26 @@
   "notified": false
  },
  {
-  "id": "koubo:415096",
-  "url": "https://koubo.jp/contest/415096",
-  "title": "アンパンマン ドリンクパーティーをひらこう!",
-  "organizer": "アサヒ飲料株式会社",
-  "prize": "アサヒ 十六茶1ケース(PET2L×6本入)",
-  "content": "ご応募いただいた方の中から、抽選で毎月10名様に 『アサヒ 十六茶』1ケース(PET2L×6本入)をプレゼント!",
-  "method_text": "ドリンクをもっているなかまをクリックしてね。 ゲームは1日1回。10人のなかまが集まるとプレゼントに応募できます。",
-  "eligibility": "資格不問",
-  "registration": "不要",
-  "deadline": "2027-01-01",
-  "entry_url": "https://www.asahiinryo.co.jp/anpanman/party/index.html",
+  "id": "koubo:419617",
+  "url": "https://koubo.jp/contest/419617",
+  "title": "東京ビューティー メルマガ登録でプレゼントキャンペーン",
+  "organizer": "東京ビューティー",
+  "prize": "ヴァシリーサ ヌードワン ミニ香水&ハンドクリームセット",
+  "content": "今回のプレゼントはこちら ・ヴァシリーサ ヌードワン ミニ香水&ハンドクリームセット 1名様 ・乾燥さん 保湿力うるひたマスク 7枚入り 1名様",
+  "method_text": "主催者WEBサイトの応募フォームより必要事項を入力の上ご応募下さい。 ※ご応募にはメールマガジンの登録が必要です。",
+  "eligibility": "当サイト「東京ビューティー」のメールマガジン会員様が対象となります。",
+  "registration": "必要",
+  "deadline": "2027-01-03",
+  "entry_url": "https://tokyo-beauty.jp/present/",
   "methods": [
    "web"
   ],
-  "winners": 10,
-  "value_yen": null,
-  "avg_value_yen": 300,
-  "score": 8.28,
+  "winners": 2,
+  "value_yen": 3000,
+  "avg_value_yen": 1650,
+  "score": 8.3,
   "excluded_reason": "",
-  "first_seen": "2027-01-01",
+  "first_seen": "2027-01-02",
   "notified": false
  },
  {
